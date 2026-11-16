@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "researchVersion": "v14",
+  "checkedAtUtc": "2026-11-16T16:46:11.645104+00:00",
+  "purpose": "Read-only feasibility for automatic calendar and exhibition updates on the MUJEEN public homepage.",
+  "scope": {
+    "appCodeChanged": false,
+    "published": false,
+    "installedPackages": false,
+    "accountsCreated": false,
+    "billingCreated": false,
+    "apiKeysUsed": false,
+    "cookiesUsed": false,
+    "testOrigin": "https://www.mujeen.com",
+    "dataRequestCounts": {
+      "HKO": 2,
+      "Taiwan MOC": 2,
+      "Nager.Holidays": 0,
+      "KASI": 1
+    },
+    "browserPageFetchTested": false,
+    "corsVerification": "Actual GET responses with an Origin header; successful endpoints returned Access-Control-Allow-Origin: *. Site CSP and the final deployed browser flow remain for root to verify.",
+    "initialProbeCorrection": "Windows Thai culture formatted yyyy as Buddhist year 2569. The first HKO request therefore used an unsupported year and the first MOC local date filter was invalid. Corrected with invariant Gregorian formatting, within the two-request cap. Both attempts are retained privately."
+  },
+  "validatedServices": [
+    {
+      "id": "hko-lunar-calendar",
+      "provider": "Hong Kong Observatory",
+      "officialGovernmentSource": true,
+      "recommendedForHomepage": true,
+      "capability": "Gregorian-to-lunar date conversion in Traditional Chinese; lunar YEAR Gan-Zhi and zodiac.",
+      "notProvided": [
+        "day Gan-Zhi",
+        "day zodiac",
+        "auspicious or inauspicious activities",
+        "fortune predictions",
+        "live events"
+      ],
+      "endpointTemplate": "https://data.weather.gov.hk/weatherAPI/opendata/lunardate.php?date=YYYY-MM-DD",
+      "method": "GET",
+      "authentication": "none",
+      "dateRangeDocumented": "2023-01-01 through December 31 of current year + 2; valid Gregorian YYYY-MM-DD required.",
+      "documentation": [
+        "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf",
+        "https://data.gov.hk/en-data/dataset/hk-hko-rss-gregorian-lunar-calendar-conversion-table",
+        "https://data.gov.hk/en-data/dataset/hk-hko-rss-gregorian-lunar-calendar-conversion-table/resource/97247c6d-87e6-4043-99dc-c9e403c76c4e"
+      ],
+      "documentationVersion": "1.13, September 2025; section 4, printed page 38 / PDF page 40.",
+      "liveCheck": {
+        "url": "https://data.weather.gov.hk/weatherAPI/opendata/lunardate.php?date=2026-11-17",
+        "requestedAtUtc": "2026-11-16T16:42:36.8508415Z",
+        "status": 200,
+        "headers": {
+          "Content-Type": "text/html; charset=UTF-8",
+          "Content-Length": "",
+          "Date": "Mon, 16 Nov 2026 16:42:38 GMT",
+          "Cache-Control": "",
+          "Expires": "",
+          "Last-Modified": "",
+          "ETag": "",
+          "Age": "",
+          "Access-Control-Allow-Origin": "*",
+          "Access-Control-Allow-Credentials": "",
+          "Access-Control-Allow-Methods": "GET",
+          "Access-Control-Expose-Headers": "",
+          "Vary": "Accept-Encoding"
+        },
+        "bodyUtf8Bytes": 58,
+        "payload": {
+          "LunarYear": "丙午年，馬",
+          "LunarDate": "十月初九"
+        },
+        "bodySha256": "2c1202febe396f882255a8cc32feb9ce62704016a5e8a61cdf40a43ea20132d6",
+        "note": "Valid JSON text was returned under Content-Type text/html; validate parse and required fields instead of trusting status or MIME alone."
+      },
+      "responseShape": {
+        "LunarYear": "string: lunar year Gan-Zhi and zodiac",
+        "LunarDate": "string: lunar month/day"
+      },
+      "refresh": {
+        "sourceFrequency": "Yearly (official catalog); conversion data is not newly authored daily.",
+        "homepageDateZone": "Asia/Hong_Kong (UTC+08:00); Asia/Taipei shares this offset.",
+        "implementationSuggestion": "Choose today in UTC+08 with Gregorian digits, request on initial load, re-request when that date changes at midnight. Do not use Bangkok/device timezone by accident.",
+        "serverCacheHeaders": "No Cache-Control, Expires, Last-Modified or ETag observed.",
+        "displayFreshness": "Show the requested Gregorian date and source. retrievedAt is an application fetch timestamp, not a source publication date."
+      },
+      "commercialReuse": {
+        "status": "supported_for_this_catalog_listed_open_dataset_with_attribution",
+        "licenseUrl": "https://data.gov.hk/en/terms-and-conditions",
+        "supportingOfficialStatement": "https://www.hko.gov.hk/en/education/weather/data-and-technology/00740-Open-Data-of-Hong-Kong-Observatory.html",
+        "basis": "DATA.GOV.HK terms v1.2 (26 May 2025) expressly allow free commercial reuse with source and ownership attribution. HKO September 2025 article independently confirms commercial and non-commercial reuse of its machine-readable datasets through that platform.",
+        "scopeLimit": "This conclusion applies to the catalog-listed lunar API data. General HKO website content has different terms; it does not authorize reuse of other HKO photos, publications or branding.",
+        "generalWebsiteTerms": "https://www.hko.gov.hk/en/readme/readme.htm",
+        "attributionSuggestedZhHant": "資料來源：香港天文台／DATA.GOV.HK。資料版權為香港特別行政區政府所有。",
+        "linkAttributionTo": "https://data.gov.hk/en-data/dataset/hk-hko-rss-gregorian-lunar-calendar-conversion-table"
+      },
+      "uiLabelsZhHant": {
+        "date": "今日農曆",
+        "year": "農曆年干支與生肖",
+        "source": "香港天文台"
+      },
+      "failureBehavior": "Hide unavailable values or show a source link. Never replace an API failure with an invented daily zodiac or prediction."
+    },
+    {
+      "id": "taiwan-moc-exhibitions",
+      "provider": "Taiwan Ministry of Culture",
+      "officialGovernmentSource": true,
+      "recommendedForHomepage": true,
+      "capability": "Current/upcoming exhibition listings in Traditional Chinese, aggregated from public and private cultural organizers.",
+      "notProvided": [
+        "global coverage",
+        "predictions",
+        "real-time attendance",
+        "guaranteed event cancellation alerts"
+      ],
+      "endpoint": "https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJ&category=6",
+      "method": "GET",
+      "authentication": "none",
+      "documentation": [
+        "https://data.gov.tw/dataset/6012",
+        "https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJOpenApi&category=6"
+      ],
+      "documentationVersion": "OpenAPI 3.0.1; dataset/API model version 1.4.",
+      "documentedQuery": {
+        "method": "doFindTypeJ",
+        "category": "6 (exhibitions)"
+      },
+      "pagination": "No paging or maximum-results parameter is documented in the category-6 OpenAPI specification. One category request returns an array; filter and limit display locally.",
+      "liveCheck": {
+        "requestedAtUtc": "2026-11-16T16:42:37.3561362Z",
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json; charset=UTF-8",
+          "Content-Length": "",
+          "Date": "Mon, 16 Nov 2026 16:42:39 GMT",
+          "Cache-Control": "no-cache",
+          "Expires": "",
+          "Last-Modified": "",
+          "ETag": "",
+          "Age": "",
+          "Access-Control-Allow-Origin": "*",
+          "Access-Control-Allow-Credentials": "",
+          "Access-Control-Allow-Methods": "GET",
+          "Access-Control-Expose-Headers": "",
+          "Vary": ""
+        },
+        "bodyUtf8Bytes": 443922,
+        "bodySha256": "30aee42a8dabf77e689020fccb9c67eceb85718820a7d2117acc5baadaca88b6",
+        "recordCount": 274,
+        "nonExpiredRecordCount": 274,
+        "nonExpiredBoundaryTaipeiDate": "2026-11-17",
+        "latestNonEmptyEditModifyDatesObserved": [
+          "2026/11/09 11:04:34",
+          "2026/11/05 18:29:13",
+          "2026/11/02 19:09:51"
+        ],
+        "examples": [
+          {
+            "version": "1.4",
+            "UID": "6acbc40226b324165c32e5da",
+            "title": "寶可夢 × 工藝展：美與匠心的綺趣相遇",
+            "category": "6",
+            "startDate": "2027/02/08",
+            "endDate": "2027/05/02",
+            "editModifyDate": "",
+            "sourceWebName": "OPENTIX兩廳院文化生活",
+            "sourceWebPromote": "https://www.opentix.life/program/2105226400121249793",
+            "imageUrlPresent": false,
+            "showInfo": [
+              {
+                "time": "2027/02/08 10:00:00",
+                "endTime": "2027/05/02 18:00:00",
+                "locationName": "松山文創園區 5號倉庫",
+                "onSales": "Y"
+              }
+            ]
+          },
+          {
+            "version": "1.4",
+            "UID": "6ae4d18726b3245efc753752",
+            "title": "流光藝境",
+            "category": "6",
+            "startDate": "2027/01/30",
+            "endDate": "2027/04/18",
+            "editModifyDate": "",
+            "sourceWebName": "OPENTIX兩廳院文化生活",
+            "sourceWebPromote": "https://www.opentix.life/program/2112542232877936641",
+            "imageUrlPresent": false,
+            "showInfo": [
+              {
+                "time": "2027/01/30 10:00:00",
+                "endTime": "2027/04/18 18:00:00",
+                "locationName": "松山文創園區 1號倉庫",
+                "onSales": "Y"
+              }
+            ]
+          }
+        ]
+      },
+      "responseShape": {
+        "root": "array of objects",
+        "recordFields": [
+          "version",
+          "UID",
+          "title",
+          "category",
+          "showInfo",
+          "showUnit",
+          "discountInfo",
+          "descriptionFilterHtml",
+          "imageUrl",
+          "masterUnit",
+          "subUnit",
+          "supportUnit",
+          "otherUnit",
+          "webSales",
+          "sourceWebPromote",
+          "comment",
+          "editModifyDate",
+          "sourceWebName",
+          "startDate",
+          "endDate",
+          "hitRate"
+        ],
+        "showInfo": "array of event sessions",
+        "sessionFields": [
+          "time",
+          "location",
+          "locationName",
+          "onSales",
+          "price",
+          "latitude",
+          "longitude",
+          "endTime"
+        ],
+        "importantCasing": [
+          "title",
+          "imageUrl",
+          "showInfo",
+          "showInfo[].price"
+        ],
+        "dateFormats": {
+          "startDate": "YYYY/MM/DD",
+          "endDate": "YYYY/MM/DD",
+          "editModifyDate": "YYYY/MM/DD HH:mm:ss or empty string",
+          "showInfo[].time": "YYYY/MM/DD HH:mm:ss",
+          "showInfo[].endTime": "YYYY/MM/DD HH:mm:ss"
+        },
+        "nullableFields": "Links, imageUrl and editModifyDate may be empty. Coordinates may be missing. Treat values as untrusted data and render plain text, not raw description HTML."
+      },
+      "refresh": {
+        "sourceFrequency": "Every 1 day, stated by the official catalog.",
+        "metadataUpdatedAt": "2026-05-29 09:34 (catalog metadata timestamp, not the latest event update).",
+        "eventDates": "startDate/endDate describe event dates, not publication dates.",
+        "serverCacheHeaders": "Cache-Control: no-cache; no validators observed. Validate against network before treating stored data as current.",
+        "implementationSuggestion": "Fetch on page load and on a bounded refresh interval while open; filter endDate >= current Asia/Taipei date. Rank ongoing and soonest upcoming events, deduplicate by UID, display 3–6 cards. A server-side cache can reduce repeated payload cost if root later adds a backend.",
+        "displayFreshness": "Show last successful retrieval separately from any non-empty editModifyDate. Do not call an item newly published merely because its event start date is in the future."
+      },
+      "commercialReuse": {
+        "status": "allowed_with_attribution",
+        "license": "Open Government Data License, version 1.0",
+        "licenseUrl": "https://data.gov.tw/license",
+        "providerTerms": "https://opendata.culture.tw/cms/1958862",
+        "basis": "The dataset and its own OpenAPI license field both select this license; it permits reuse and adaptation without purpose, time or territory restrictions or separate permission. Attribution is mandatory; patent/trademark rights are outside the license.",
+        "attributionSuggestedZhHant": "文化部 2026《展覽資訊》v1.4；依「政府資料開放授權條款－第1版」提供。",
+        "linkAttributionTo": "https://data.gov.tw/dataset/6012",
+        "contentScope": "Use the licensed API fields with source attribution. External publisher pages and image assets have their own rights; do not infer an image license merely from a linked URL.",
+        "noEndorsement": "Listing or attribution must not imply Ministry or organizer endorsement of MUJEEN."
+      },
+      "uiLabelsZhHant": {
+        "section": "台灣展覽與藝文",
+        "source": "文化部開放資料",
+        "updated": "資料擷取時間"
+      },
+      "failureBehavior": "Show a clearly dated last-successful list or source link; do not label stale fallback cards as a successful fresh API update."
+    }
+  ],
+  "additionalCandidates": [
+    {
+      "id": "nager-holidays",
+      "officialGovernmentSource": false,
+      "status": "not_eligible_for_requested_free_commercial_use",
+      "documentation": "https://nagerholidays.com/api",
+      "terms": "https://nagerholidays.com/legal/termsofservice",
+      "documentedEndpointTemplate": "https://nagerholidays.com/api/v4/Holidays/{CountryCode}/{Year}",
+      "reason": "Current service terms require active sponsorship for commercial use and prohibit operating a holiday portal from the data. The repository MIT software license does not remove hosted API service terms.",
+      "cors": "Provider documents CORS enabled; no live data request made because terms already exclude the requested free commercial deployment.",
+      "versionNote": "Official README lists v4 released 2026-06-30 and v3 end-of-life 2027-01-31.",
+      "versionSource": "https://github.com/nager/Nager.Date/blob/main/README.md",
+      "semantics": "Public holidays/observances are not event listings or astrology predictions.",
+      "accountsOrBillingCreated": false
+    },
+    {
+      "id": "kasi-lunisolar-calendar",
+      "provider": "Korea Astronomy and Space Science Institute",
+      "officialGovernmentSource": true,
+      "status": "unavailable_without_service_key",
+      "documentation": [
+        "https://www.data.go.kr/data/15012679/openapi.do",
+        "https://astro.kasi.re.kr/information/pageView/31"
+      ],
+      "candidateCapability": "Official schema includes day Gan-Zhi (lunIljin), month Gan-Zhi (lunWolgeon) and year Gan-Zhi (lunSecha), with Korean/Chinese labels.",
+      "termsObserved": "Official catalog marks free and unrestricted use; developer/production application approval is listed. No account or key was requested or created.",
+      "liveNoAuthCheck": {
+        "service": "KASI lunar calendar",
+        "url": "https://apis.data.go.kr/B090041/openapi/service/LrsrCldInfoService/getLunCalInfo?solYear=2026&solMonth=11&solDay=17",
+        "requestedAtUtc": "2026-11-16T16:44:05.1562728Z",
+        "origin": "https://www.mujeen.com",
+        "authentication": "none",
+        "cookies": "none",
+        "status": 401,
+        "contentType": "application/xml",
+        "cors": "https://www.mujeen.com",
+        "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NULL</errMsg>\n  <returnAuthMsg>서비스 접근거부</returnAuthMsg>\n  <returnReasonCode>20</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n"
+      },
+      "conclusion": "No-key GET returned HTTP 401 and SERVICE_KEY_IS_NULL. CORS alone does not make the service usable. No daily Gan-Zhi or zodiac value was retrieved.",
+      "calendarScope": "Korean calendrical source; applicability/time-zone conventions for HK/TW would need explicit evaluation before substituting it.",
+      "predictions": "No fortune or auspicious-activity fields in the reviewed schema."
+    }
+  ],
+  "integrationSummary": {
+    "connectableWithoutKey": [
+      "HKO lunar date/year zodiac",
+      "Taiwan MOC exhibition listings"
+    ],
+    "notVerifiedAvailable": [
+      "daily Gan-Zhi/day zodiac without a key",
+      "licensed no-key fortune predictions",
+      "free commercial global holiday API"
+    ],
+    "frontendFetch": "Simple HTTPS GET; credentials omit; no unnecessary custom headers or Content-Type. Both successful services returned ACAO * for the test Origin, so a proxy is not required by these observed CORS responses.",
+    "remainingVerificationForRoot": [
+      "Add/document deployed connect-src if a CSP is used.",
+      "Verify fetch, date rollover, rendering and failure state in the actual Site browser.",
+      "Keep source attribution and correct date/year labels visible."
+    ],
+    "notConnectedYet": true
+  },
+  "privateEvidenceDirectory": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/.sites-local/research-cultural-v14",
+  "evidenceFiles": [
+    {
+      "name": "hko-lunar-corrected-http-evidence.json",
+      "bytes": 1285,
+      "sha256": "f6caa35bbe3303cb4fd9df360bcf15f324903ae600b93207cc9537168d9a995e"
+    },
+    {
+      "name": "hko-lunar-http-evidence.json",
+      "bytes": 1020,
+      "sha256": "cb7f50c83f2e44a4220a1823f034dc9ad3f345152a2c650efddab0a7f70de615"
+    },
+    {
+      "name": "kasi-noauth-evidence.json",
+      "bytes": 691,
+      "sha256": "cc541104fd7c287d9c85f87d262594c2191b247965d4e44b562c4124567b7d9f"
+    },
+    {
+      "name": "moc-openapi-docs.txt",
+      "bytes": 3122,
+      "sha256": "7bff54d3f25cb410d284059284a6d9cef4309cb41a395fff1682b9fbf40d458d"
+    },
+    {
+      "name": "probe-cultural.ps1",
+      "bytes": 3747,
+      "sha256": "9335798df5381bd1779a1d7a4ef40c2b704963940fd608a22976957b79ced3d4"
+    },
+    {
+      "name": "taiwan-moc-exhibitions-corrected-http-evidence.json",
+      "bytes": 4394,
+      "sha256": "a25c7a84f991620b4d6d8fa1ebdf03b5c8ecaf5d5028b9d2a87fd3743b142e07"
+    },
+    {
+      "name": "taiwan-moc-exhibitions-http-evidence.json",
+      "bytes": 1810,
+      "sha256": "3afe9e5219f0979eb96b5aa1b7ba4ce0e5003508986ff53883c9c5e435474963"
+    }
+  ]
+}

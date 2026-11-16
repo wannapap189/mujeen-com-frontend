@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "mode": "built-in image_gen",
+  "generatedDate": "2026-11-17",
+  "agent": "tarot_c_recovery",
+  "outputDirectory": "dist/assets/cards-v18",
+  "scope": "Seven Major Arcana card faces (14,15,16,18,19,20,21) plus one common card back; card 17 owned by root.",
+  "sourceComposition": "1909 public-domain Rider-Waite symbolism adapted to original layered paper Sihuhata art.",
+  "referenceImages": [
+    "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/collection-v10/sihuhata.webp",
+    "C:/Users/User/.codex/generated_images/01a1dff9-4987-7df2-b390-14c3977124a8/exec-c8218a24-48bd-4e33-8172-fc61c43650ad.png"
+  ],
+  "generationCount": 8,
+  "originalsRetained": true,
+  "assets": [
+    {
+      "id": 14,
+      "name": "Temperance",
+      "file": "dist/assets/cards-v18/card-14.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-e9e9a251-e679-4a17-abf5-cfa92d989fb0.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: TEMPERANCE. Sihuhata is a standing winged angel with open petal-pink and cream wings, full body. Both hands each hold one gold cup; a graceful visible continuous stream of water pours from the higher cup into the lower cup. Exactly TWO cups. One bare foot stands in a small cobalt pool, the other bare foot rests on cream earth. A gently winding gold pathway leads from the shore between low hills to distant gold sunrise mountains. Keep these symbols unmistakable; the water stream and both feet are unobscured. Serene harmony, balance, warm light. Distinctive friendly Sihuhata anatomy remains the main focus.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible.",
+        "symbols": "Two cups with connecting water stream; one foot in cobalt water and one on cream land; winding gold path to mountains; wings.",
+        "framing": "Full body and both feet contained inside ornate frame.",
+        "notes": [],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "A1A70646BF3DA1AC9D099980005DEB9D95BF2F3A6E0B4131588BF01A8203C53A",
+      "bytes": 3510241
+    },
+    {
+      "id": 15,
+      "name": "The Devil",
+      "file": "dist/assets/cards-v18/card-15.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-6899cec1-cb6e-48e3-a1d4-201e040727c2.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: THE DEVIL reimagined as a friendly theatrical tarot paper tableau without horror. Main Sihuhata sits full-body on a low cream stone pedestal with dark wine and gold bat-like paper wings spreading behind, one hand raised open and the other holding a small gold torch pointed down. A small geometric five-point paper star floats above, no writing. TWO tiny adult human-like figures, both FULLY CLOTHED in pink and cobalt tunics/trousers, stand at the foot of the pedestal. Their loose gold paper chain loops are visibly oversized and open, symbolizing freedom to leave; chains attach loosely to the pedestal. They look calm and friendly. The main deity has its exact five eyes, four ears, three burgundy buns, red bib, gold cuffs, peach skin. Visible full figures and feet. No nudity, no threat, no violence, no scary imagery; warm symbolic transformation.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible.",
+        "symbols": "Winged main figure on pedestal, open loose gold chains, two fully clothed supporting figures, downward torch.",
+        "framing": "Entire main figure and both supporting figures contained.",
+        "notes": [],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "991FD1762CCC0C433981872BE7E23E6C77080FF1B78F85DF0AE851AB1A4C637D",
+      "bytes": 3561946
+    },
+    {
+      "id": 16,
+      "name": "The Tower",
+      "file": "dist/assets/cards-v18/card-16.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-256d7325-d96a-4383-9752-64e8d7a255f4.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: THE TOWER. A tall cream paper masonry tower rises diagonally behind the main deity, on a rocky cobalt mount. A dramatic angular gold lightning bolt strikes its top. A gold crown pops clear of the tower, visibly falling sideways in the sky; disconnected wine/pink/cream paper fragments flutter down like confetti. Small stylized gold flame paper shapes emerge at the roof. Keep tower, lightning and displaced crown highly visible. Friendly full-body Sihuhata stands safely on the foreground ground, feet entirely shown, turned forward to viewer with both palms open in a surprised but optimistic expression. The deity has no wings, no torch, no cups. Distant swirling clouds, a burst of light suggesting an old structure giving way to new possibilities. No human falling, no injury, no horror, no destruction of people; falling pieces are ONLY paper fragments. Deity exactly five eyes, four ears, three burgundy buns, peach skin, plain red bib and gold cuffs.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible.",
+        "symbols": "Lightning bolt, tower, displaced crown and falling paper pieces. Sihuhata stands safely on foreground.",
+        "framing": "Full body, both palms and feet visible; tower and crown inside frame.",
+        "notes": [],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "594CFFCEEF650B32C62D19C5AC23C9BE3F74938A1F395FF8D0A30652EA5A7757",
+      "bytes": 3507899
+    },
+    {
+      "id": 18,
+      "name": "The Moon",
+      "file": "dist/assets/cards-v18/card-18.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-508bad20-603c-40e5-8316-f7886bf5e893.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: THE MOON. Main Sihuhata stands full-body frontally on the winding gold path with both feet visible, holding palms gently open in quiet wonder; exactly five eyes, four ears, three burgundy buns. A large radiant gold full moon with a crescent inset shines high above the deity in the cobalt night sky, framed by pink/cream clouds. TWO distinct cream towers, one on each side in the middle distance, guard the path as it winds between them to distant mountains. A small friendly cream dog at the lower left and a cobalt/wine wolf at the lower right look upward. At the very bottom foreground a small cobalt pond contains one unmistakable peach/pink crayfish with TWO claws visible rising from the water. Keep the deity's feet, both animal silhouettes, the two towers, the winding path and the crayfish entirely inside the safe margins. Mysterious gentle calm and intuition, no horror. Main Sihuhata has red bib trimmed in gold, gold cuffs and peach skin, no wings and no cups.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible.",
+        "symbols": "Moon, two towers, dog and wolf, winding path, pond and two-clawed crayfish.",
+        "framing": "Full deity, both animals and crayfish contained.",
+        "notes": [],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "49A538EB8E0F12BB618B6D0A6779612406FE8FC7D8AED879F704ED37607A4DD4",
+      "bytes": 3642521
+    },
+    {
+      "id": 19,
+      "name": "The Sun",
+      "file": "dist/assets/cards-v18/card-19.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-e999f258-301a-49f8-a67e-24923773867f.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: THE SUN. Joyful Sihuhata rides a noble small WHITE HORSE in a bright garden, echoing the public-domain Sun tarot composition. The deity's face is shown frontally with exactly five eyes, four ears and three burgundy hair buns, gold cuffs, peach skin, plain red bib and cream shorts so fully clothed. One hand holds a long unfurling plain RED/WINE BANNER on a slim gold pole; no emblems or writing on the banner. A large radiant GOLD SUN shines clearly at the top. Several tall GOLD SUNFLOWERS with burgundy centers rise behind a low cream garden wall. Show the entire white horse from ears through tail and all four hooves, with correct four-leg anatomy, and all visible deity limbs. Friendly, confident and celebratory. Full subject inside generous border safety margin, no crop. No wings, no cups, no moon, no extra animals. The white horse, red banner, sun disk and sunflowers must all read immediately.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible. White horse has four visible legs.",
+        "symbols": "White horse, plain red banner, gold sun disk, sunflowers and low wall.",
+        "framing": "Full horse including all four hooves. One deity leg is naturally occluded on far side of horse.",
+        "notes": [
+          "Small green foliage accents appear despite requested core palette."
+        ],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "FC373D1B9A9F2EA6D3E2FF96A9D502FA3C9D1F2D7501DB4E231C07E555E3A84A",
+      "bytes": 3649005
+    },
+    {
+      "id": 20,
+      "name": "Judgement",
+      "file": "dist/assets/cards-v18/card-20.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-b330a652-8935-4224-8253-0c05433fbecd.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: JUDGEMENT as a gentle scene of renewal. The main five-eyed, four-eared, three-bun Sihuhata is a full-body winged angel in the upper center, floating among curling cream and pink clouds, wearing the red bib and gold cuffs. The deity blows a long GOLD TRUMPET angled down toward the lower scene; attach a small plain cream pennant with a simple red paper cross made of two solid rectangular strips (no letters, no typography). Trumpet does not hide any eyes or ears. Below, THREE small FULLY CLOTHED adult figures in cream/cobalt/pink robes rise joyfully with raised open hands from three low open cream rectangular renewal boxes, with their entire bodies visible and no death imagery. Their faces each have ordinary two eyes. Quiet cobalt water lies behind them; layered distant cobalt mountains catch gold dawn light. Keep all key symbols visible: trumpet call, rising clothed figures, mountains, renewal. Reassuring, hopeful, clear composition. No nudity, no corpses, no frightening imagery. Main deity exact five eyes, four ears, three buns and fully visible feet.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible.",
+        "symbols": "Winged Sihuhata with trumpet and geometric cross pennant, three clothed rising figures, mountains, water and dawn.",
+        "framing": "Full deity and both feet visible; all three supporting figures inside frame.",
+        "notes": [],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "B69DB2AB7CB77939F9A1C4737E79E1C3030A453BB8B294C6CE9A90F289B71FD5",
+      "bytes": 3506717
+    },
+    {
+      "id": 21,
+      "name": "The World",
+      "file": "dist/assets/cards-v18/card-21.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-b8c6032d-f21d-43a8-b0d5-2d46e2bec0ef.png",
+      "prompt": "Use case: illustration-story. Asset type: final portrait tarot card illustration for a website, one image, 3:4 aspect ratio. New original illustration based on the 1909 public-domain Rider-Waite card's composition and symbolic objects, adapted into the visible layered cut-paper Sihuhata reference. Style: exquisitely tactile cut-paper collage with real paper fibers, curled paper edges, layered shallow shadows, crisp contours, premium magical warmth. Palette ONLY deep wine burgundy, vivid cobalt, petal pink, coral/peach, warm ivory cream and rich gold. Match the visible reference's friendly peach deity, gold cuffs and collar, plain red bib trimmed in gold, exactly THREE rounded burgundy hair buns (left, middle, right). Main Sihuhata MUST have exactly FIVE distinct black eyes arranged as one forehead eye + two eyes on next row + two eyes on bottom row; exactly FOUR peach ears (two distinct ears on each side of face). No additional human eyes; no hidden ears; do not merge the ear pairs. Friendly joyful expression, full face shown frontally for exact anatomy, uncluttered facial features. Exactly two arms and two legs. Composition: full-body scene readable as a tarot archetype, central main figure, 8 percent safety margin around all important forms and limbs, ornate wine/gold paper portal frame around scene. Portrait 3:4 canvas. No typography, no title, no number, no letters, no logos, no signatures, no watermarks, no written marks anywhere. Do not reproduce any existing branding. Scene: THE WORLD. Full-body joyful Sihuhata dances lightly at the CENTER of a large completely closed OVAL WREATH made of layered burgundy, pink and gold laurel paper leaves with red ribbon ties at top and bottom. Both feet fully visible; one knee bends gracefully, two hands each hold a short simple gold wand. Main deity is fully clothed in a plain red bib edged in gold with cream shorts and a flowing pink scarf, exactly five eyes in 1+2+2, four distinct ears, three burgundy buns, peach skin and gold cuffs. The wreath entirely fits within frame with ample safety margin. Place FOUR distinct symbolic cameo heads in the outside corners, each floating within its own cream/pink cloud: a human ANGEL head with cream wings in upper left, an EAGLE head with unmistakable curved gold beak in upper right, a LION head with golden mane in lower left, and a BULL head with two ivory horns in lower right. These four symbolic corner beings have ordinary two eyes; only main deity has five. Vivid cobalt star field behind; sense of joyful completion, harmony and wholeness. No extra figures, no moon, no horse, no tower. Clear four corner symbol silhouettes with no crop. No text or numbers.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "Five eyes (1+2+2), four ears (two per side), three burgundy buns visible.",
+        "symbols": "Deity dancing in closed oval laurel wreath with two wands; angel/eagle/lion/bull in four corners.",
+        "framing": "Both deity feet, complete wreath and all four corner cameos contained.",
+        "notes": [],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "583282172DBAFB2F7DC9CA051483A69A59E044CE574A814CE34D555C6B6EDBF1",
+      "bytes": 3549477
+    },
+    {
+      "id": "back",
+      "name": "Common card back",
+      "file": "dist/assets/cards-v18/card-back.png",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-e296-7bc2-9817-1180189f6317/exec-bb6145ea-7c6f-405b-b0e2-44434ae6c42c.png",
+      "prompt": "Use case: illustration-story. Asset type: one final portrait tarot CARD BACK, exact 3:4 aspect ratio, full canvas. Create an ornate, premium tactile layered-cut-paper card back matching the visible wine/burgundy, petal pink, cobalt, rich gold and warm cream paper-cut Sihuhata tarot deck. This is a design with NO CHARACTERS and NO FACE. Rich cobalt inner field; layered wine and gold arched paper portals nested symmetrically, curling cream and pink auspicious cloud forms, small gold sun disks and gold stars around the perimeter. Bilaterally symmetrical and preferably 180-degree rotationally balanced. Crisp cut edges, visible paper fibers, believable shallow dimensional shadows, exquisite craft. CENTER MUST REMAIN A LARGE CLEAR OPEN OVAL PANEL OF PLAIN DEEP WINE PAPER, at least 40 percent of total card width and 25 percent of total card height, so an exact real brand logo can later be overlaid. No motif, star, cloud or sun may cross that central blank panel. A delicate gold outline around the empty central oval is welcome. Elegant border, with all ornamental motifs comfortably inside 8 percent safety margins. Palette deep wine, pink, cobalt, gold, cream only. No lettering, NO invented logo, NO typography, NO numbers, no watermark, no deity, no figure, no animals, no eyes. Single portrait card back only, not a mockup, no table, no surrounding objects.",
+      "qa": {
+        "method": "Visual inspection of the generated image at full portrait size.",
+        "status": "accepted",
+        "anatomy": "No character, face or eyes.",
+        "symbols": "Ornate layered portals, clouds, stars and sun disks; large plain wine central oval reserved for deterministic logo overlay.",
+        "framing": "Portrait with complete border; bilateral balance and approximate rotational balance.",
+        "notes": [
+          "Generated back has rounded outer corners with tiny muted green corner fill; no text/logo present.",
+          "Symmetry is visually balanced rather than pixel-exact."
+        ],
+        "textCheck": "No words, numerals, logos or watermarks detected."
+      },
+      "width": 1086,
+      "height": 1448,
+      "sha256": "99B89B0609B0F1969D1F419164402265338E4E9647FCAA77D17FF49D773EEF0C",
+      "bytes": 3439253
+    }
+  ]
+}

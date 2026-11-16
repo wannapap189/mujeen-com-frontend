@@ -1,0 +1,186 @@
+{
+  "mode": "built-in image_gen",
+  "useCase": "illustration-story",
+  "referenceImages": [
+    "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/collection-v10/sihuhata.webp",
+    "C:/Users/User/.codex/generated_images/01a1dff9-4987-7df2-b390-14c3977124a8/exec-c8218a24-48bd-4e33-8172-fc61c43650ad.png"
+  ],
+  "cards": [
+    {
+      "card": "00",
+      "title": "The Fool",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 00 THE FOOL: The full-body Sihuhata traveler stands at the unmistakable edge of a high jagged cream cliff, one small bare foot raised in a carefree forward step above the drop, face forward and smiling. A long walking stick rests diagonally over one shoulder with a burgundy patterned bundle tied to its far end, clearly visible. Other hand holds a single upright white flower. A small friendly white dog jumps beside the traveler's ankle, calling attention to the cliff. A large golden sun shines in the upper sky, distant blue mountains and a pink valley far below emphasize the journey and cliff drop. Keep whole figure and both feet within frame. The character wears the red bib and a very simple short cobalt travel tunic underneath. Compose as a faithful joyful Fool story with distinct cliff, white rose, bindle staff, dog, sun; no crowns or seated pose.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-2719b16c-1021-4faf-9853-b9a99155fe3c.png",
+      "outputPath": "dist/assets/cards-v18/card-00.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "cliff edge",
+          "white rose",
+          "bundle on staff",
+          "white dog",
+          "sun"
+        ],
+        "notes": "Both feet visible; raised step above cliff edge; all requested classical symbols distinct."
+      }
+    },
+    {
+      "card": "01",
+      "title": "The Magician",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 01 THE MAGICIAN: Full-body standing Sihuhata is a confident magical conductor in the classical Rider-Waite pose: the right hand on viewer-left raised above the head holding a slim ceremonial golden wand straight upward, and the left hand on viewer-right extended clearly downward with the index finger pointing at the earth. EXACTLY TWO arms and hands. A gold horizontal infinity symbol floats above the head, separated from all three hair buns. Directly in front of the character at waist height stands a narrow elegant altar table with four clearly separate symbolic objects: one small wooden wand, one ornate golden cup, one silver sword laid across the surface, and one large golden coin bearing a five-pointed pentacle star. The table is offset/lower narrow enough that the character's legs and both bare feet are completely visible beneath, red bib above table. Garden of red roses and white lilies grows at bottom, cobalt sky and gold glow behind. A wine-red open cape can fall behind the body without obscuring either hand. All five eyes and four ears clearly visible. Faithful Magician narrative: upward wand, downward pointing finger, infinity, four suits on altar. No gibberish, writing, labels or numbers.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-410b5294-6b9c-4768-887a-f32b7d796d7c.png",
+      "outputPath": "dist/assets/cards-v18/card-01.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "raised wand",
+          "downward pointing hand",
+          "altar with wand/cup/sword/pentacle coin",
+          "infinity"
+        ],
+        "notes": "Both feet visible beneath altar; clear two-arm pose and four suit objects."
+      }
+    },
+    {
+      "card": "02",
+      "title": "The High Priestess",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 02 THE HIGH PRIESTESS: Full-body Sihuhata sits upright on an ivory throne, facing the viewer serenely, between two monumental temple pillars. Viewer-left pillar is unmistakably nearly BLACK burgundy/charcoal paper; viewer-right pillar is WHITE ivory paper. Neither pillar has text or symbols resembling letters. A decorated wine-red veil of stylized pomegranates and palm leaves stretches between pillars behind the figure. An open ivory book with completely blank pages rests visibly across the lap, hands gently holding its edges. A large GOLD crescent moon stands at the foot of the throne, placed to one side so BOTH bare feet remain visibly resting on an ivory step. Cobalt-blue open ceremonial robes frame the red gold-trimmed bib without covering eyes, ears, three buns, hands or feet. A small gold crescent diadem sits above the forehead without covering the top eye or hair buns. Behind veil subtle ocean and stars. Classical symbolism clear: black/white pillars, book, veil, moon. Calm symmetrical sacred composition with small friendly smile, full body, all five eyes and four ears plainly visible. No text, numbers, inscriptions, logos, or writing in the book.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-74bd10a2-e728-46cb-94d8-ab16b336c9b6.png",
+      "outputPath": "dist/assets/cards-v18/card-02.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "near-black burgundy pillar",
+          "white ivory pillar",
+          "crescent moon",
+          "open blank book",
+          "pomegranate veil"
+        ],
+        "notes": "Seated full body; both bare feet on step; moon beside feet avoids occlusion."
+      }
+    },
+    {
+      "card": "03",
+      "title": "The Empress",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 03 THE EMPRESS: Full-body Sihuhata inhabits the Empress role, seated in a luxurious low cushioned throne outdoors in a lush fertile garden. A delicate gold crown composed of twelve small stars curves just above and behind the three burgundy buns, never concealing any bun, forehead eye or ear. Cushions are soft wine-red layered paper with gold edges, clearly visible under and beside the body. The figure wears the characteristic red bib over a cream and pink draped robe and holds a short gold sceptre crowned by a small orb in one hand. All five eyes, all four ears and both bare feet clearly visible; both feet rest naturally on the garden ground, not hidden under robes. A thick field of golden ripe wheat fills the lower foreground to either side without covering feet. Behind the throne, lush green leaves, pink roses, fruit trees, and a small winding blue stream create the classical abundant garden. A gold Venus sign appears on a heart-shaped cream shield leaning beside the chair. Warm nurturing regal mood, no generic clouds replacing the garden. Strong clear symbols: star crown, wheat, cushioned seat, lush garden. No text, numerals, letters, logo or watermark.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-1a9090ed-7a2e-460a-a724-e560b281efa3.png",
+      "outputPath": "dist/assets/cards-v18/card-03.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "star crown",
+          "gold wheat",
+          "lush garden",
+          "cushioned throne",
+          "Venus shield",
+          "sceptre"
+        ],
+        "notes": "Both feet visible; wheat frames feet without obscuring them. Crown rendered as a stylized arc of stars."
+      }
+    },
+    {
+      "card": "04",
+      "title": "The Emperor",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 04 THE EMPEROR: Full-body Sihuhata occupies a monumental square stone throne high in a rugged mountain landscape, upright and commanding but friendly. The throne has FOUR large carved ram heads: two near the top corners of the high back and two on the ends of the armrests; their curled horns are clearly legible, stylized stone rams without affecting the character's anatomy. The character's own head must retain all three burgundy buns, exactly five eyes and four ears fully visible. A slim gold royal circlet with tiny points can sit around the hairline without occluding them. One hand holds an upright gold ankh-shaped sceptre, the other rests on a gold orb. A burgundy open mantle frames the red bib, and simple pale gold leg armor ends above the ankles so BOTH peach bare feet are visible on an ivory stone dais. Behind throne are bare layered jagged cobalt and warm pink mountains, a small winding stream far below, and clear cobalt sky. Strong architectural and mountainous composition, no lush flower garden, no generic cloud pedestal. Key symbols are unmistakable ram-carved throne, rugged mountains, sceptre and orb. Full body safely inside border. No text, numerals, letters, logo or watermark.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-a6789efb-59c3-4dcb-8209-6b823a0d47fb.png",
+      "outputPath": "dist/assets/cards-v18/card-04.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "ram-carved stone throne",
+          "rugged mountains",
+          "ankh sceptre",
+          "orb"
+        ],
+        "notes": "Four ram carvings are separate from character; both bare feet visible on dais."
+      }
+    },
+    {
+      "card": "05",
+      "title": "The Hierophant",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 05 THE HIEROPHANT: Full-body Sihuhata sits frontally on a formal ivory temple throne between TWO tall ivory-gold pillars. The right hand on viewer-left is raised in a clear traditional blessing gesture, palm forward with two fingers extended upward, while the left hand on viewer-right holds a tall gold ceremonial staff topped by three horizontal crossbars. Exactly two arms, two hands. A red and cream open ceremonial robe frames the characteristic red bib and gold cuffs; all three burgundy buns, all five eyes and all four ears remain fully unobscured. A small floating or raised gold triple-tier ceremonial crown is behind/above the central hair bun, never replacing the three buns. Both bare feet rest visibly on a raised ivory step. On the lower step immediately below the feet are TWO large golden keys crossed into an X, clearly separated and unmistakable. Two SMALL fully clothed human disciples, one at each lower corner, kneel facing the throne with backs to the viewer, one in cobalt robe and one in pale pink robe; they must not obscure the central figure's feet or crossed keys. Temple setting in cobalt and burgundy, balanced formal composition. Key symbols: two pillars, blessing hand, triple-cross staff, crossed keys. No text, numbers, letters, book writing, logos or watermark.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-53aaa42f-6d3b-4cc0-8731-5c8ba823185a.png",
+      "outputPath": "dist/assets/cards-v18/card-05.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "two pillars",
+          "two-finger blessing gesture",
+          "triple-cross staff",
+          "crossed keys",
+          "two clothed disciples"
+        ],
+        "notes": "Both bare feet unobscured; two keys distinctly crossed below feet; followers are separate human figures."
+      }
+    },
+    {
+      "card": "06",
+      "title": "The Lovers",
+      "prompt": "Use case: illustration-story. Asset: premium Major Arcana tarot card front, a single portrait 3:4 artwork. Transform the two supplied reference images into a new tarot scene. Image 1 is the fixed Sihuhata character identity; image 2 is the exact rich layered cut-paper material/style reference. Preserve the character's friendly peach face with EXACTLY FIVE separate open eyes arranged in THREE rows: ONE centered forehead eye, TWO eyes below it, TWO eyes below those; EXACTLY FOUR large ears, TWO stacked ears visibly outside EACH side of the head; exactly THREE burgundy hair buns. No extra facial eyes or ears. Peach skin, smiling small mouth with friendly tiny teeth, burgundy-red bib with gold trim, gold arm and wrist cuffs. Make the entire character visible, head through both bare feet, no crop or hidden feet. Maintain premium handcrafted dimensional paper sculpture: fibrous matte paper, stacked cut edges, soft real paper shadows, dark wine-red, soft pink, rich cobalt-blue, warm gold, ivory cream. Border is an elegant thin gold and burgundy tarot frame with balanced safe margins, no text or lettering anywhere, no logos, no numerals, no lettering on costume or props, no blank title block. Classical Rider-Waite symbolism must be clearly integrated into the narrative composition, not merely a generic character surrounded by trinkets. Character face looks toward viewer so all five eyes and all four ears are unobstructed. Keep important scene, body, and symbols comfortably inside the frame. Render a cohesive collectible art card, not a photograph or a 3D toy.\nCARD 06 THE LOVERS: Compose the classical Rider-Waite Lovers scene adapted with Sihuhata as its large principal guardian angel. The full-body Sihuhata floats centered in the upper two-thirds, with two sweeping ivory and gold feather-paper wings extended behind the shoulders, two arms open in a gentle blessing, BOTH legs and BOTH bare feet visible below the red bib and short cream robe. All five eyes, four ears and three burgundy buns remain unmistakable and unobstructed; wings begin below the ears, never substitute for ears. A large radiant golden sun shines above the head. Below are a PAIR of small clearly adult human lovers standing on green garden ground, a woman in a long modest pale-pink draped dress at viewer-left and a man in a modest cobalt tunic and trousers at viewer-right, facing each other, their whole bodies and feet visible. These two secondary humans have normal two-eyed human faces. Behind the woman grows a leafy APPLE TREE with red fruits and a small serpent curled around its trunk; behind the man grows a tree with golden flame-like leaves. Between them a distant pointed pink mountain rises. The lovers are separated by a small space in the classical composition and look toward one another, hands open, no extra heart icon or modern wedding props. Clearly visible scene symbols: adult pair, tree, large winged guardian Sihuhata, sun. Sihuhata must remain the dominant character, not be cropped to a face or bust. Rich layered cut-paper with the reference wine/pink/cobalt/gold/cream palette. No text, numbers, letters, logos, inscriptions or watermark.",
+      "originalPath": "C:/Users/User/.codex/generated_images/01a1e58e-a80d-7a62-9e85-18e83d4b53ae/exec-198bb87c-1160-4c16-81c8-386c2ec85b90.png",
+      "outputPath": "dist/assets/cards-v18/card-06.png",
+      "qa": {
+        "accepted": true,
+        "eyes": 5,
+        "eyeRows": "1+2+2",
+        "ears": 4,
+        "earsPerSide": 2,
+        "hairBuns": 3,
+        "fullBody": true,
+        "noText": true,
+        "symbols": [
+          "adult pair",
+          "apple tree and serpent",
+          "flame-leaf tree",
+          "winged Sihuhata guardian",
+          "sun",
+          "distant mountain"
+        ],
+        "notes": "Full-body Sihuhata is dominant angelic figure; both feet visible. Secondary adult pair is fully clothed and full-body."
+      }
+    }
+  ]
+}
+

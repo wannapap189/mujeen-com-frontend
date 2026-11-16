@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "tarot": {"launchUrl": null, "apiBaseUrl": null},
+  "lottery": {"launchUrl": null, "apiBaseUrl": null},
+  "library": {"launchUrl": null, "apiBaseUrl": null},
+  "membership": {"launchUrl": null, "apiBaseUrl": null},
+  "note": "Owner systems exist, but their URLs and API contracts have not been supplied. Never store credentials in this public frontend. A launchUrl connects by navigation; API integration requires its actual schema/authentication and server-side verification."
+}

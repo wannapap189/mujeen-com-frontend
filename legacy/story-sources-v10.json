@@ -1,0 +1,292 @@
+{
+  "version": 10,
+  "checkedAtUTC": "2026-11-16T16:24:09.663768+00:00",
+  "officialChannel": {
+    "handle": "@muntrasiam",
+    "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+    "url": "https://www.youtube.com/@muntrasiam"
+  },
+  "recommendedCardIds": [
+    "HqPMff5AFe8",
+    "EkBDjptZPTQ",
+    "OZqXyaYPPLM"
+  ],
+  "selectionResult": "Four caption-verified clips: two distinct personal accounts, one community reportage clip, and one longer version of the same Jeab-family account. Do not present these as four independent testimonials.",
+  "displayLabels": {
+    "personalAccount": {
+      "th": "เรื่องเล่าส่วนบุคคล",
+      "en": "Personal account",
+      "zhHant": "個人經驗分享"
+    },
+    "community": {
+      "th": "บทสนทนาในชุมชน",
+      "en": "Community conversation",
+      "zhHant": "社群交流"
+    },
+    "watchOriginal": {
+      "th": "ชมคลิปต้นฉบับ",
+      "en": "Watch the original",
+      "zhHant": "觀看原片"
+    }
+  },
+  "editorialRules": [
+    "These are historical official-channel accounts, not independent proof that rituals cause lottery wins or other outcomes.",
+    "None of the reviewed interviews is a MUJEEN customer testimonial; do not relabel it as one.",
+    "Use the short attributed summaries, with no invented quotations, lottery-number guidance, or promise of financial results.",
+    "Distinguish upload dates from event dates. Historical event invitations must not be presented as upcoming.",
+    "Use Latin names MUJEEN, Ajarn Khaek and Muntra Siam in Traditional Chinese; no unofficial Chinese names.",
+    "Link/embed the original public YouTube video; no media was downloaded or reuploaded. Thumbnails remain remote references.",
+    "Keep the short three-language summaries together within each source budget; do not copy the long promotional descriptions."
+  ],
+  "excludedCandidates": [
+    {
+      "id": "3rcmxBnO75o",
+      "reason": "Reviewed captions contain teacher/host explanations and ceremony promotion, not a verified standalone student interview."
+    },
+    {
+      "id": "ejXk_pgsxpQ",
+      "reason": "Teacher presentation of temple concepts, not a disciple interview."
+    },
+    {
+      "id": "lzA4sI1n2PY",
+      "reason": "No Thai captions available; class footage/title alone does not verify interview content."
+    },
+    {
+      "id": "c4V47X_JMv8",
+      "reason": "No Thai captions available; not included based on title alone."
+    },
+    {
+      "id": "iM4SkDF5nLY",
+      "reason": "No Thai captions available; not included based on title alone."
+    }
+  ],
+  "clips": [
+    {
+      "id": "HqPMff5AFe8",
+      "caseId": "jeab-family-2025",
+      "kind": "personal-account",
+      "recommendedStoryCard": true,
+      "sourceTitle": "✨ ปาฏิหาริย์ 30 ล้าน! พลิกชีวิตด้วยศรัทธา",
+      "title": {
+        "th": "คุณเจี๊ยบกับเรื่องราวของครอบครัว",
+        "en": "Khun Jeab and her family’s story",
+        "zhHant": "Khun Jeab 的家庭故事"
+      },
+      "summary": {
+        "th": "คุณเจี๊ยบเล่าถึงความยินดีของครอบครัว หลังคุณแม่ถูกรางวัลตามที่ครอบครัวรายงาน พร้อมความตั้งใจร่วมทำบุญที่วิหารเซียนมันตระสยาม",
+        "en": "Khun Jeab recalls her family’s joy after her mother’s reported lottery win and their intention to support merit-making at Muntra Siam.",
+        "zhHant": "Khun Jeab 分享母親據報中獎後的家庭喜悅，以及一家人參與 Muntra Siam 善事的心願。"
+      },
+      "sourceURL": "https://www.youtube.com/watch?v=HqPMff5AFe8",
+      "embedURL": "https://www.youtube-nocookie.com/embed/HqPMff5AFe8",
+      "thumbnailURL": "https://i.ytimg.com/vi/HqPMff5AFe8/hqdefault.jpg",
+      "uploadDate": "2025-11-19",
+      "eventDate": "2025-11-01",
+      "eventDateNote": "Lottery draw date reported by Daily News; not the video upload or filming date.",
+      "filmingDate": null,
+      "durationSeconds": 92,
+      "subject": {
+        "displayName": "Khun Jeab",
+        "nameThai": "คุณเจี๊ยบ",
+        "role": "Daughter speaking about the family; do not identify her as the individual winning ticket holder.",
+        "identityBasis": "Video description names Jeab. Daily News identifies her as the daughter and identifies her mother as the reported winner."
+      },
+      "reviewedSpans": [
+        {
+          "startSeconds": 9,
+          "endSeconds": 48,
+          "paraphrase": "Family reports five first-prize tickets totaling THB30 million and collecting the prize together."
+        },
+        {
+          "startSeconds": 64,
+          "endSeconds": 81,
+          "paraphrase": "The edited clip turns to a planned Phra Upakhut celebration and rice donation."
+        }
+      ],
+      "verification": {
+        "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+        "channelHandle": "@muntrasiam",
+        "method": "Official public video metadata and Thai automatic captions reviewed; no video/audio downloaded and no claim of full audiovisual review.",
+        "captionType": "Thai automatic speech recognition; names and exact wording can be imperfect.",
+        "metadataFile": "research-stories-v10/HqPMff5AFe8.info.json",
+        "metadataSHA256": "747b11c96b1b0235cb6c071af17fcf14d8005f25a64d08808e0a8b80826c9899",
+        "captionFile": "research-stories-v10/HqPMff5AFe8.th.vtt",
+        "captionSHA256": "565f0508d483624d253a3b0c71ccb63612410da1787db91f5f9555ed5574ad0a"
+      },
+      "relatedVideoIds": [
+        "h0FL0AioUU8"
+      ],
+      "secondarySources": [
+        {
+          "url": "https://www.dailynews.co.th/news/5278340/",
+          "publisher": "Daily News",
+          "publicationDate": "2025-11-07",
+          "supports": "Names and family relationship, reported November 1 draw, and the reported contribution.",
+          "identityDetails": {
+            "daughterThai": "วรรณนภา ประจักษ์ทิพย์",
+            "daughterNicknameThai": "เจี๊ยบ",
+            "motherThai": "ศิริวรรณ คำภา"
+          },
+          "editorialNote": "The report contains inconsistent ticket-count phrasing; use the five first-prize tickets stated in its detailed account and in the video, not 98 winning tickets."
+        }
+      ]
+    },
+    {
+      "id": "EkBDjptZPTQ",
+      "caseId": "khun-a-learning",
+      "kind": "student-interview",
+      "recommendedStoryCard": true,
+      "sourceTitle": "บทสัมภาษณ์คุณเอ ผู้เล่าประสบการณ์ตรง เรียนฮวงจุ้ยกับอาจารย์แขกแค่ 10 นาที ได้อะไรมากกว่าที่คิด!",
+      "title": {
+        "th": "คุณเอกับบทเรียนฮวงจุ้ยครั้งแรก",
+        "en": "Khun A remembers a first feng shui lesson",
+        "zhHant": "Khun A 回憶初次學習風水"
+      },
+      "summary": {
+        "th": "คุณเอเล่าว่าอาจารย์แขกเริ่มสอนจากนักษัตรบนหล่อแก และให้ลองวัดทิศทางที่บ้าน เป็นความทรงจำจากประสบการณ์เรียนของผู้เล่า",
+        "en": "Khun A recalls Ajarn Khaek introducing zodiac signs on a luopan, then asking him to try measuring directions at home.",
+        "zhHant": "Khun A 回憶 Ajarn Khaek 以羅盤上的生肖入門，再請他回家嘗試測量方位。"
+      },
+      "sourceURL": "https://www.youtube.com/watch?v=EkBDjptZPTQ",
+      "embedURL": "https://www.youtube-nocookie.com/embed/EkBDjptZPTQ",
+      "thumbnailURL": "https://i.ytimg.com/vi/EkBDjptZPTQ/hqdefault.jpg",
+      "uploadDate": "2017-02-21",
+      "eventDate": null,
+      "eventDateNote": "The lesson and interview dates are not established. Use the upload date only.",
+      "filmingDate": null,
+      "durationSeconds": 979,
+      "subject": {
+        "displayName": "Khun A",
+        "nameThai": "คุณเอ",
+        "role": "Interviewee discussing his learning experience.",
+        "identityBasis": "Named in the official title and introduced in the opening captions; full legal name not established."
+      },
+      "reviewedSpans": [
+        {
+          "startSeconds": 30,
+          "endSeconds": 143,
+          "paraphrase": "He describes a brief introductory lesson using zodiac positions on a luopan."
+        },
+        {
+          "startSeconds": 143,
+          "endSeconds": 190,
+          "paraphrase": "He recalls being asked to take the compass home and try it."
+        }
+      ],
+      "verification": {
+        "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+        "channelHandle": "@muntrasiam",
+        "method": "Official public video metadata and Thai automatic captions reviewed; no video/audio downloaded and no claim of full audiovisual review.",
+        "captionType": "Thai automatic speech recognition; names and exact wording can be imperfect.",
+        "metadataFile": "research-stories-v10/EkBDjptZPTQ.info.json",
+        "metadataSHA256": "29912339e4f843916225ca037080e669c257c95cb16fa0dd65f69a6124f5bdfc",
+        "captionFile": "research-stories-v10/EkBDjptZPTQ.th.vtt",
+        "captionSHA256": "4f4f9650aaaba8586651a6df510c8b142bb554b7110dc6c16dcc3267ab374d8c"
+      }
+    },
+    {
+      "id": "OZqXyaYPPLM",
+      "caseId": "wai-khru-community-2018",
+      "kind": "community-conversations",
+      "recommendedStoryCard": true,
+      "sourceTitle": "รายการมันตระสยาม - งานไหว้ครูประจำปี 2561 ณ. สำนักอาจารย์แขก รือเสาะ  ตอนที่ 1",
+      "title": {
+        "th": "พบสมาชิกในงานไหว้ครูปี 2561",
+        "en": "Meeting the community at Wai Khru in 2018",
+        "zhHant": "2018 年拜師敬師活動中的社群相聚"
+      },
+      "summary": {
+        "th": "ผู้ดำเนินรายการทักทายสมาชิกและผู้ดูแลเพจจากหลายพื้นที่ รวมถึงสงขลา คลิปบันทึกการพบปะในงานไหว้ครูของอาจารย์แขก",
+        "en": "Hosts meet members and page administrators from local groups, including Songkhla, during Ajarn Khaek’s annual Wai Khru gathering.",
+        "zhHant": "主持人在 Ajarn Khaek 的年度敬師聚會中，與包括宋卡在內的地區社群成員及專頁管理員交流。"
+      },
+      "sourceURL": "https://www.youtube.com/watch?v=OZqXyaYPPLM",
+      "embedURL": "https://www.youtube-nocookie.com/embed/OZqXyaYPPLM",
+      "thumbnailURL": "https://i.ytimg.com/vi/OZqXyaYPPLM/hqdefault.jpg",
+      "uploadDate": "2018-08-11",
+      "eventDate": null,
+      "eventDateNote": "The title identifies the 2018 event. The exact event date is unverified; 2018-08-11 is the stated broadcast/upload date.",
+      "filmingDate": null,
+      "durationSeconds": 445,
+      "subject": {
+        "displayName": "Muntra Siam community participants",
+        "nameThai": "สมาชิกและผู้ดูแลเพจในชุมชนมันตระสยาม",
+        "role": "Brief participant introductions; this is community reportage, not an efficacy testimonial.",
+        "identityBasis": "Roles and local groups are stated in captions. Individual names are not confidently established."
+      },
+      "reviewedSpans": [
+        {
+          "startSeconds": 147,
+          "endSeconds": 171,
+          "paraphrase": "Hosts introduce local page representatives."
+        },
+        {
+          "startSeconds": 183,
+          "endSeconds": 205,
+          "paraphrase": "Participants identify themselves with the Songkhla group."
+        }
+      ],
+      "verification": {
+        "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+        "channelHandle": "@muntrasiam",
+        "method": "Official public video metadata and Thai automatic captions reviewed; no video/audio downloaded and no claim of full audiovisual review.",
+        "captionType": "Thai automatic speech recognition; names and exact wording can be imperfect.",
+        "metadataFile": "research-stories-v10/OZqXyaYPPLM.info.json",
+        "metadataSHA256": "7e30712ff69bdf6e3050d1198c8b0f96405479717b0e9f8f62cebfbeb61f589c",
+        "captionFile": "research-stories-v10/OZqXyaYPPLM.th.vtt",
+        "captionSHA256": "a6f1fa6099a12c65e519c33a320ea28a4b961d7fc09a9309c858308f962129ae"
+      }
+    },
+    {
+      "id": "h0FL0AioUU8",
+      "caseId": "jeab-family-2025",
+      "kind": "extended-personal-account",
+      "recommendedStoryCard": false,
+      "sourceTitle": "เคล็ดเหมาซานให้โชค 30 ล้าน!! ฉลองวันสร้าง พระอุปคุตมันตระสยาม  - อาจารย์แขกมันตระสยาม",
+      "title": {
+        "th": "บทสนทนาฉบับยาว: ความตั้งใจส่งต่อ",
+        "en": "Extended conversation: an intention to give back",
+        "zhHant": "完整訪談：回饋的心意"
+      },
+      "summary": {
+        "th": "ในบทสนทนาฉบับยาว คุณเจี๊ยบกล่าวถึงคำสอนเรื่องความเข้มแข็งและการทำงาน พร้อมเล่าความตั้งใจของครอบครัวที่จะนำเงินไปทำประโยชน์",
+        "en": "In the longer conversation, Jeab discusses encouragement to persevere and work, alongside her family’s wish to put their money to useful purposes.",
+        "zhHant": "在較長的訪談中，Jeab 談到堅持與工作的勉勵，也分享家人希望善用金錢、回饋他人的心意。"
+      },
+      "sourceURL": "https://www.youtube.com/watch?v=h0FL0AioUU8",
+      "embedURL": "https://www.youtube-nocookie.com/embed/h0FL0AioUU8",
+      "thumbnailURL": "https://i.ytimg.com/vi/h0FL0AioUU8/hqdefault.jpg",
+      "uploadDate": "2025-11-07",
+      "eventDate": "2025-11-01",
+      "eventDateNote": "Reported lottery draw date; the interview and contribution dates are not established.",
+      "filmingDate": null,
+      "durationSeconds": 907,
+      "subject": {
+        "displayName": "Khun Jeab",
+        "nameThai": "คุณเจี๊ยบ",
+        "role": "The same family account as HqPMff5AFe8; do not count as a second independent outcome.",
+        "identityBasis": "Her nickname is spoken in the later narration; family account matches the short clip and Daily News report."
+      },
+      "reviewedSpans": [
+        {
+          "startSeconds": 124,
+          "endSeconds": 194,
+          "paraphrase": "She reports a THB3 million contribution, discusses perseverance and work, and says the family wants the money to benefit others."
+        }
+      ],
+      "verification": {
+        "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+        "channelHandle": "@muntrasiam",
+        "method": "Official public video metadata and Thai automatic captions reviewed; no video/audio downloaded and no claim of full audiovisual review.",
+        "captionType": "Thai automatic speech recognition; names and exact wording can be imperfect.",
+        "metadataFile": "research-stories-v10/h0FL0AioUU8.info.json",
+        "metadataSHA256": "7b0ca3ad932f4c575b660df9c72f89194280773aff18b70bac6c16e8229849b8",
+        "captionFile": "research-stories-v10/h0FL0AioUU8.th.vtt",
+        "captionSHA256": "0b51b52a6410f0dd4a236b137c693327a6db5a8d9c8d5fda9f53e4b270af310e"
+      },
+      "relatedVideoIds": [
+        "HqPMff5AFe8"
+      ]
+    }
+  ]
+}

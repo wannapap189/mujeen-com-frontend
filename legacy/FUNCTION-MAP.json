@@ -1,0 +1,286 @@
+{
+  "scope": "Public navigation and featured routes observed 16 November 2026; authenticated behavior not audited",
+  "legacy": [
+    {
+      "legacy_url": "https://www.mujeen.com/landing",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/landing",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/about",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/about",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/about#story",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/about#story",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/about#temple",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/about#temple",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/about#philosophy",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/about#philosophy",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/contact",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/contact",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles?tag=เหมาซาน",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles?tag=เหมาซาน",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles?tag=องค์เทพ",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles?tag=องค์เทพ",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles?tag=ธุรกิจ",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles?tag=ธุรกิจ",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles?tag=Journal",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles?tag=Journal",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/services",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/services",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/temple",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/temple",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/temple#daily",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Implemented in the selected pink temple page",
+      "current_url": "/temple/#daily",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/temple#mantra",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Implemented in the selected pink temple page",
+      "current_url": "/temple/#mantra",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/ai-chat",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/ai-chat",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/products",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/products",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/products?q=มงคล",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/products?q=มงคล",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/products?q=หนังสือ",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/products?q=หนังสือ",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/cart",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/cart",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/experiences",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/experiences",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/experiences?type=ritual",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/experiences?type=ritual",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/experiences?type=workshop",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/experiences?type=workshop",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/experiences?type=culture",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/experiences?type=culture",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/circle",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/circle",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/gifts",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/gifts",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/history",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/history",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/faq",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/faq",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/terms",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/terms",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/privacy",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/privacy",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/register",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/register",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/login",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/login",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/recommendations/finance/trade",
+      "placement": "Finance recommendation results",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/recommendations/finance/trade",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles/recommendations/finance/trade/five-ways-to-attract-customers",
+      "placement": "Related article sources / Temple hub",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles/recommendations/finance/trade/five-ways-to-attract-customers",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles/guide-deity-guanyu-finance",
+      "placement": "Related article sources / Temple hub",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles/guide-deity-guanyu-finance",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/products/gambling-immortal",
+      "placement": "Global Explore MUJEEN menu / relevant section",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/products/gambling-immortal",
+      "link_present": true
+    },
+    {
+      "legacy_url": "https://www.mujeen.com/articles/mantra-siam-temple",
+      "placement": "Related article sources / Temple hub",
+      "preservation": "Link to existing live service; backend not migrated",
+      "current_url": "https://www.mujeen.com/articles/mantra-siam-temple",
+      "link_present": true
+    }
+  ],
+  "new_routes": [
+    "/world/",
+    "/deities/",
+    "/temple/",
+    "/library/",
+    "/my-mujeen/",
+    "/rewards/",
+    "/discover/",
+    "/collection-services/",
+    "/passport/",
+    "/rituals/",
+    "/stories/",
+    "/lottery/",
+    "/rewards/#play",
+    "/discover/#cards",
+    "/compare/"
+  ],
+  "languages": [
+    "th",
+    "en",
+    "zh-Hans"
+  ]
+}

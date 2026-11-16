@@ -1,0 +1,44 @@
+[
+  {
+    "id": "guanyin",
+    "prompt": "Use case: illustration-story. A premium portrait 4:5 blessing postcard illustration for MUJEEN. Subject: Guanyin in flowing ivory and gold robes, serene compassionate face, ornate golden halo, seated on a pink lotus, holding a delicate willow sprig and a small white vase, bamboo and soft water ripples. All figures and landscape made of exquisite layered cut paper, visible handmade paper fibers, finely cut edges, bevels and dimensional soft shadows. Vivid wine red, luminous gold, cobalt blue, rose pink and ivory. Sophisticated joyful East Asian decorative composition with scalloped paper clouds and botanical details. Keep all essential head/body/hands and attributes visible inside the middle 62% of the image. Reserve the top 14% as calm wine-colored sky for a large greeting added later, and bottom 19% as pale cream clouds for a brief wish. No text, letters, logo or watermark. Not a photograph or glossy plastic. Opaque background. A beautiful artwork someone would proudly send to friends as a good-morning card.",
+    "method": "built-in image_gen",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-569eca78-7925-46c1-8157-9fe94c20f688.png",
+    "output": "dist/assets/greetings-v18/guanyin.png"
+  },
+  {
+    "id": "guanyu",
+    "prompt": "Use case: illustration-story. A premium portrait 4:5 blessing postcard illustration for MUJEEN. Subject: Guan Yu, majestic red face and long flowing black beard, green robe with gold armor details, holding his long crescent-bladed polearm safely upright, dignified gentle expression, pine branches and cloud mountains. All figures and landscape made of exquisite layered cut paper, visible handmade paper fibers, finely cut edges, bevels and dimensional soft shadows. Vivid wine red, luminous gold, cobalt blue, rose pink and ivory. Sophisticated joyful East Asian decorative composition with scalloped paper clouds and botanical details. Keep all essential head/body/hands and attributes visible inside the middle 62% of the image. Reserve the top 14% as calm wine-colored sky for a large greeting added later, and bottom 19% as pale cream clouds for a brief wish. No text, letters, logo or watermark. Not a photograph or glossy plastic. Opaque background. A beautiful artwork someone would proudly send to friends as a good-morning card.",
+    "method": "built-in image_gen",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-bc88b21e-d835-4e0d-b973-7d7028a5e1c7.png",
+    "output": "dist/assets/greetings-v18/guanyu.png"
+  },
+  {
+    "id": "caishen",
+    "prompt": "Use case: illustration-story. A premium portrait 4:5 blessing postcard illustration for MUJEEN. Subject: Caishen, kindly mature Chinese god of wealth with black mustache and beard, red and gold official hat and brocade robes, seated holding a single golden sycee, orange branches and abundant peonies, elegant and welcoming. All figures and landscape made of exquisite layered cut paper, visible handmade paper fibers, finely cut edges, bevels and dimensional soft shadows. Vivid wine red, luminous gold, cobalt blue, rose pink and ivory. Sophisticated joyful East Asian decorative composition with scalloped paper clouds and botanical details. Keep all essential head/body/hands and attributes visible inside the middle 62% of the image. Reserve the top 14% as calm wine-colored sky for a large greeting added later, and bottom 19% as pale cream clouds for a brief wish. No text, letters, logo or watermark. Not a photograph or glossy plastic. Opaque background. A beautiful artwork someone would proudly send to friends as a good-morning card.",
+    "method": "built-in image_gen",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-859a0c4e-d96b-4de6-adfd-23f54842b039.png",
+    "output": "dist/assets/greetings-v18/caishen.png"
+  },
+  {
+    "id": "mazu",
+    "prompt": "Use case: illustration-story. A premium portrait 4:5 blessing postcard illustration for MUJEEN. Subject: Mazu, serene Chinese sea goddess in an ornate red and gold ceremonial robe and distinctive beaded imperial headdress, sitting calmly above stylized cobalt waves, small faraway sailing boat and pink clouds, caring expression. All figures and landscape made of exquisite layered cut paper, visible handmade paper fibers, finely cut edges, bevels and dimensional soft shadows. Vivid wine red, luminous gold, cobalt blue, rose pink and ivory. Sophisticated joyful East Asian decorative composition with scalloped paper clouds and botanical details. Keep all essential head/body/hands and attributes visible inside the middle 62% of the image. Reserve the top 14% as calm wine-colored sky for a large greeting added later, and bottom 19% as pale cream clouds for a brief wish. No text, letters, logo or watermark. Not a photograph or glossy plastic. Opaque background. A beautiful artwork someone would proudly send to friends as a good-morning card.",
+    "method": "built-in image_gen",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-167213f9-691f-4958-9623-1ba987bb4d40.png",
+    "output": "dist/assets/greetings-v18/mazu.png"
+  },
+  {
+    "id": "nezha",
+    "prompt": "Use case: illustration-story. A premium portrait 4:5 blessing postcard illustration for MUJEEN. Subject: Nezha, youthful Chinese mythic deity with two hair buns, red silk sash, lotus inspired armor, holding a gold ring and a spear pointed safely upward, standing on two wind-fire wheels rendered as decorative gold paper swirls, confident cheerful expression. All figures and landscape made of exquisite layered cut paper, visible handmade paper fibers, finely cut edges, bevels and dimensional soft shadows. Vivid wine red, luminous gold, cobalt blue, rose pink and ivory. Sophisticated joyful East Asian decorative composition with scalloped paper clouds and botanical details. Keep all essential head/body/hands and attributes visible inside the middle 62% of the image. Reserve the top 14% as calm wine-colored sky for a large greeting added later, and bottom 19% as pale cream clouds for a brief wish. No text, letters, logo or watermark. Not a photograph or glossy plastic. Opaque background. A beautiful artwork someone would proudly send to friends as a good-morning card.",
+    "method": "built-in image_gen",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-53fba70f-01bf-4627-bd2d-5b7e1872df09.png",
+    "output": "dist/assets/greetings-v18/nezha.png"
+  },
+  {
+    "id": "eight-immortals",
+    "prompt": "Use case: illustration-story. A premium portrait 4:5 blessing postcard illustration for MUJEEN. Subject: Exactly EIGHT distinct Daoist immortals as a balanced friendly ensemble across a small pink and gold cloud bridge: elder with gourd and crutch, official with castanets, scholar with sword, elder with fan, woman holding lotus, youth with flute, elder with bamboo drum, figure with flower basket. All eight faces distinct and visible, no extra people. All figures and landscape made of exquisite layered cut paper, visible handmade paper fibers, finely cut edges, bevels and dimensional soft shadows. Vivid wine red, luminous gold, cobalt blue, rose pink and ivory. Sophisticated joyful East Asian decorative composition with scalloped paper clouds and botanical details. Keep all essential head/body/hands and attributes visible inside the middle 62% of the image. Reserve the top 14% as calm wine-colored sky for a large greeting added later, and bottom 19% as pale cream clouds for a brief wish. No text, letters, logo or watermark. Not a photograph or glossy plastic. Opaque background. A beautiful artwork someone would proudly send to friends as a good-morning card.",
+    "method": "built-in image_gen",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-8a7764f4-ac2d-4610-a45b-3418dd2c9462.png",
+    "output": "dist/assets/greetings-v18/eight-immortals.png"
+  }
+]

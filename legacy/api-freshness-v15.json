@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "researchVersion": "v15",
+  "checkedAtUtc": "2026-11-16T16:56:13.754524+00:00",
+  "hongKongTaipeiDate": "2026-11-17",
+  "decision": {
+    "liveGlobalNews": "omit",
+    "reason": "No reviewed source meets all three conditions together: usable directly from the static browser, actual publication timestamp, and current relevant content. Do not represent any of these local feeds as global coverage.",
+    "conditionalLocalNews": "HK Press Release Search can be used only as a Hong Kong source with exact publication-DATE handling. Current-day count is zero, so hide its visible section now. If enabled later, require same-day results and hide on empty/error.",
+    "liveTaiwanEvents": "eligible for fresh API responses plus strict per-record period validation; six review fixtures supplied.",
+    "gdelt": "Do not use seendate as publication time. No new GDELT request made.",
+    "supersedesV14FallbackAdvice": "Under the latest user requirement, do not show saved fixtures or a stale last-successful feed when a fresh fetch fails. Omit the affected content."
+  },
+  "constraintsObserved": {
+    "newsCandidatesAssessed": 3,
+    "dataRequestsThisFollowup": {
+      "Taiwan MOC news": 1,
+      "HK Press Release Search": 1,
+      "HK ISD RSS": 1,
+      "Taiwan MOC exhibitions": 1
+    },
+    "auth": "none",
+    "cookies": "none",
+    "billingOrSignup": false,
+    "installedPackages": false,
+    "appCodeChanged": false,
+    "published": false,
+    "testOrigin": "https://www.mujeen.com",
+    "verificationLimit": "CORS checked on real HTTPS GET responses with Origin. No deployed browser/CSP integration test."
+  },
+  "newsCandidates": [
+    {
+      "id": "taiwan-moc-news",
+      "official": true,
+      "catalog": "https://data.gov.tw/dataset/7404",
+      "endpoint": "https://www.moc.gov.tw/OpenData.aspx?SN=154A1DF113F52308",
+      "publicationFieldDocumented": "上版日期 (publication date); 開始日期 is a separate field.",
+      "sourceRefreshDocumented": "Monthly, according to catalog.",
+      "commercialReuse": "Open Government Data License 1.0, with attribution; catalog explicitly selects this license.",
+      "license": "https://data.gov.tw/license",
+      "live": {
+        "requestedAtUtc": "2026-11-16T16:52:23.3257824Z",
+        "status": 403,
+        "headers": {
+          "Content-Type": "text/html; charset=UTF-8",
+          "Content-Length": "",
+          "Date": "Mon, 16 Nov 2026 16:52:25 GMT",
+          "Cache-Control": "",
+          "Expires": "",
+          "Last-Modified": "",
+          "ETag": "",
+          "Age": "",
+          "Access-Control-Allow-Origin": "",
+          "Access-Control-Allow-Credentials": "",
+          "Access-Control-Allow-Methods": "",
+          "Vary": ""
+        },
+        "bodyUtf8Bytes": 5742
+      },
+      "eligible": false,
+      "reason": "HTTP 403 managed challenge, HTML instead of data, no ACAO. Could not inspect live publication values. Not usable as a direct no-cookie browser API."
+    },
+    {
+      "id": "hk-culture-press-json",
+      "official": true,
+      "catalog": "https://data.gov.hk/en-data/dataset/hk-dpo-datagovhk1-pressrelease-search",
+      "documentation": "https://resource.data.one.gov.hk/opendata/pressrelease-search/pressrelease-search-data-specification.pdf",
+      "endpointTested": "https://api.data.gov.hk/v1/pressrelease/search?start=20261110&end=20261117&lang=tc&official=SCST&type=press",
+      "currentDayTemplate": "https://api.data.gov.hk/v1/pressrelease/search?start=YYYYMMDD&end=YYYYMMDD&lang=tc&official=SCST&type=press",
+      "sourceRefreshDocumented": "Every 15 minutes; all dates in HKT (UTC+08). Maximum 400 results.",
+      "scope": "Press releases concerning the Secretary for Culture, Sports and Tourism. Includes sports and government-policy material; strict topic filtering still required.",
+      "publicationSemantics": "date is the issue/publication date of the press release, format d.M.yyyy. No hour/minute/second is returned. Do not fabricate midnight as a precise publication timestamp.",
+      "shape": {
+        "total-count": "integer",
+        "returned-count": "integer",
+        "results": [
+          "title",
+          "link",
+          "date",
+          "description"
+        ]
+      },
+      "live": {
+        "requestedAtUtc": "2026-11-16T16:52:23.7475836Z",
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json",
+          "Content-Length": "15096",
+          "Date": "Mon, 16 Nov 2026 16:52:26 GMT",
+          "Cache-Control": "",
+          "Expires": "",
+          "Last-Modified": "",
+          "ETag": "",
+          "Age": "",
+          "Access-Control-Allow-Origin": "*",
+          "Access-Control-Allow-Credentials": "",
+          "Access-Control-Allow-Methods": "",
+          "Vary": ""
+        },
+        "bodyUtf8Bytes": 15096,
+        "totalCount": 3,
+        "examples": [
+          {
+            "title": "立法會八題：黃大仙及鑽石山的中華文化景點",
+            "sourceURL": "https://www.info.gov.hk/gia/general/202611/11/P2026111100242.htm",
+            "publicationDate": "2026-11-11",
+            "publicationDateRaw": "11.11.2026",
+            "isTodayInHongKong": false
+          },
+          {
+            "title": "立法會十題：改革藝團資助制度",
+            "sourceURL": "https://www.info.gov.hk/gia/general/202611/11/P2026111100229.htm",
+            "publicationDate": "2026-11-11",
+            "publicationDateRaw": "11.11.2026",
+            "isTodayInHongKong": false
+          },
+          {
+            "title": "文化體育及旅遊局局長恭賀何承謙贏得中國香港歷史上首面青奧劍擊金牌",
+            "sourceURL": "https://www.info.gov.hk/gia/general/202611/10/P2026111000316.htm",
+            "publicationDate": "2026-11-10",
+            "publicationDateRaw": "10.11.2026",
+            "isTodayInHongKong": false
+          }
+        ]
+      },
+      "commercialReuse": "Catalog-listed DATA.GOV.HK data permits commercial use with source/ownership attribution. This does not grant rights to unrelated external photos.",
+      "license": "https://data.gov.hk/en/terms-and-conditions",
+      "currentDayEligibleCount": 0,
+      "eligibleForTimestampedGlobalNews": false,
+      "eligibleForConditionalSameDayLocalNews": true,
+      "visibleAtTimeOfResearch": false,
+      "displayRule": "Fetch the current HK date only; require record date to equal that date and title/body to match the relevant cultural topic. Hide on zero qualifying records or any fetch/parse failure."
+    },
+    {
+      "id": "hk-isd-press-rss",
+      "official": true,
+      "catalog": "https://data.gov.hk/en-data/dataset/hk-isd-gnmis-gnmis/resource/68cd851b-703d-41cc-9da2-e63f8afb8fc0",
+      "schemaDocumentation": "https://www.isd.gov.hk/datagovhk/press_release_rss.xsd",
+      "endpoint": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "publicationSemantics": "Per-item pubDate contains an RFC-style publication timestamp with explicit +0800 offset; distinguish it from HTTP Last-Modified and channel build time.",
+      "shape": {
+        "format": "RSS/XML",
+        "itemFields": [
+          "title",
+          "guid",
+          "link",
+          "pubDate",
+          "description"
+        ]
+      },
+      "live": {
+        "requestedAtUtc": "2026-11-16T16:54:24.2351277Z",
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/xml",
+          "Date": "Mon, 16 Nov 2026 16:54:27 GMT",
+          "Cache-Control": "s-maxage=30",
+          "Expires": "Mon, 16 Nov 2026 17:54:27 GMT",
+          "Last-Modified": "Mon, 16 Nov 2026 16:52:05 GMT",
+          "ETag": "",
+          "Access-Control-Allow-Origin": "",
+          "Access-Control-Allow-Credentials": "",
+          "Access-Control-Allow-Methods": "",
+          "Vary": "Accept-Encoding, User-Agent"
+        },
+        "recordCount": 100,
+        "timestampExamples": [
+          {
+            "link": "https://www.info.gov.hk/gia/general/202611/16/P2026111600686.htm",
+            "pubDate": "Mon, 16 Nov 2026 21:35:00 +0800"
+          },
+          {
+            "link": "https://www.info.gov.hk/gia/general/202611/16/P2026111600715.htm",
+            "pubDate": "Mon, 16 Nov 2026 21:02:00 +0800"
+          },
+          {
+            "link": "https://www.info.gov.hk/gia/general/202611/16/P2026111600630.htm",
+            "pubDate": "Mon, 16 Nov 2026 20:04:12 +0800"
+          }
+        ]
+      },
+      "commercialReuse": "Catalog-listed feed under DATA.GOV.HK commercial-reuse terms with attribution.",
+      "license": "https://data.gov.hk/en/terms-and-conditions",
+      "eligible": false,
+      "reason": "No Access-Control-Allow-Origin observed. A static browser cannot read it cross-origin. Requires a same-origin backend, which is outside the user requirement for direct API use. Do not use a third-party CORS bypass."
+    }
+  ],
+  "eventReview": {
+    "endpoint": "https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJ&category=6",
+    "documentation": "https://data.gov.tw/dataset/6012",
+    "requestedAtUtc": "2026-11-16T16:52:25.0945381Z",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Content-Length": "",
+      "Date": "Mon, 16 Nov 2026 16:52:27 GMT",
+      "Cache-Control": "no-cache",
+      "Expires": "",
+      "Last-Modified": "",
+      "ETag": "",
+      "Age": "",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": "",
+      "Access-Control-Allow-Methods": "GET",
+      "Vary": ""
+    },
+    "recordCount": 274,
+    "bodyUtf8Bytes": 443922,
+    "bodySha256": "30aee42a8dabf77e689020fccb9c67eceb85718820a7d2117acc5baadaca88b6",
+    "initialStrictKeywordMatchCount": 41,
+    "keywordRule": "Match explicit faith, temple, ritual, folk performance or spiritual-art terms in title/description. Manually reject metaphorical/incidental matches. Do not treat all culture/art as spirituality.",
+    "keywordList": [
+      "宗教",
+      "信仰",
+      "寺廟",
+      "宮廟",
+      "廟宇",
+      "佛教",
+      "道教",
+      "佛像",
+      "神像",
+      "神明",
+      "媽祖",
+      "觀音",
+      "釋迦",
+      "羅漢",
+      "祭祀",
+      "祭儀",
+      "民俗",
+      "陣頭",
+      "乩童",
+      "遶境",
+      "布袋戲",
+      "皮影戲",
+      "傳統戲曲",
+      "禪",
+      "靈性",
+      "門神",
+      "紙錢",
+      "香火",
+      "祈福",
+      "剪黏"
+    ],
+    "selectedCount": 6,
+    "fixtureWarning": "These are evidence/test fixtures, not a production fallback. At runtime require a successful fresh response, the UID still present, valid dates and a non-expired session. They must disappear automatically when expired.",
+    "records": [
+      {
+        "UID": "694076d926b32416dc348cca",
+        "title": "temavelak 接手－承傳排灣族雙管口、鼻笛藝術行動展",
+        "startDate": "2026/11/11",
+        "endDate": "2026/12/31",
+        "sourceURL": "https://www.facebook.com/tipcp.tw",
+        "sourceWebName": "全國藝文活動資訊系統",
+        "type": "special exhibition",
+        "relevance": "Paiwan instrument craft, oral traditions and beliefs.",
+        "matchedKeywords": [
+          "信仰"
+        ],
+        "showInfo": [
+          {
+            "time": "2026/11/11 09:00:00",
+            "endTime": "2026/12/31 17:00:00",
+            "locationName": "原住民族委員會原住民族文化發展中心",
+            "onSales": "Y"
+          }
+        ],
+        "expiresAt": "2026-12-31T17:00:00+08:00",
+        "checkedAtUtc": "2026-11-16T16:52:25.0945381Z",
+        "statusAtCheck": "within listed exhibition period; venue opening hours not verified",
+        "fixtureOnly": true
+      },
+      {
+        "UID": "695053cf26b32416dc34915d",
+        "title": "元清觀民俗文物常態特展",
+        "startDate": "2026/01/01",
+        "endDate": "2026/12/31",
+        "sourceURL": "https://www.changhua.gov.tw/RowContent/140",
+        "sourceWebName": "全國藝文活動資訊系統",
+        "type": "standing exhibition",
+        "relevance": "Temple heritage, folk objects and traditional architectural art.",
+        "matchedKeywords": [
+          "寺廟",
+          "民俗"
+        ],
+        "showInfo": [
+          {
+            "time": "2026/01/01 09:00:00",
+            "endTime": "2026/12/31 17:00:00",
+            "locationName": "元清觀民藝館",
+            "onSales": "N"
+          }
+        ],
+        "expiresAt": "2026-12-31T17:00:00+08:00",
+        "checkedAtUtc": "2026-11-16T16:52:25.0945381Z",
+        "statusAtCheck": "within listed exhibition period; venue opening hours not verified",
+        "fixtureOnly": true
+      },
+      {
+        "UID": "695053d026b32416dc349163",
+        "title": "媽袓文物展",
+        "startDate": "2026/01/01",
+        "endDate": "2026/12/31",
+        "sourceURL": "https://www.facebook.com/ChanghuaMazu/?locale=zh_TW",
+        "sourceWebName": "全國藝文活動資訊系統",
+        "type": "standing exhibition",
+        "relevance": "Mazu history and religious cultural objects.",
+        "matchedKeywords": [
+          "宗教",
+          "媽祖"
+        ],
+        "showInfo": [
+          {
+            "time": "2026/01/01 09:00:00",
+            "endTime": "2026/12/31 17:00:00",
+            "locationName": "南瑤宮媽祖文化館",
+            "onSales": "N"
+          }
+        ],
+        "expiresAt": "2026-12-31T17:00:00+08:00",
+        "checkedAtUtc": "2026-11-16T16:52:25.0945381Z",
+        "statusAtCheck": "within listed exhibition period; venue opening hours not verified",
+        "fixtureOnly": true
+      },
+      {
+        "UID": "693dcdbc26b32416dc348c93",
+        "title": "三義木雕博物館常設展",
+        "startDate": "2026/01/01",
+        "endDate": "2026/12/31",
+        "sourceURL": "http://wood.mlc.gov.tw/",
+        "sourceWebName": "全國藝文活動資訊系統",
+        "type": "permanent exhibition",
+        "relevance": "Woodcarving collection includes a temple-deity sculpture section.",
+        "matchedKeywords": [
+          "寺廟",
+          "神像"
+        ],
+        "showInfo": [
+          {
+            "time": "2026/01/01 09:00:00",
+            "endTime": "2026/12/31 17:00:00",
+            "locationName": "三義木雕博物館",
+            "onSales": "Y"
+          }
+        ],
+        "expiresAt": "2026-12-31T17:00:00+08:00",
+        "checkedAtUtc": "2026-11-16T16:52:25.0945381Z",
+        "statusAtCheck": "within listed exhibition period; venue opening hours not verified",
+        "fixtureOnly": true
+      },
+      {
+        "UID": "6a022afe26b3243414ccc75f",
+        "title": "金鷹歸來：隆興閣掌中武林特展",
+        "startDate": "2026/04/23",
+        "endDate": "2026/12/31",
+        "sourceURL": "https://www.xzcac.ntpc.gov.tw/xmdoc/cont?xsmsid=0G286658855814597144&sid=0Q104505578179667774",
+        "sourceWebName": "全國藝文活動資訊系統",
+        "type": "special exhibition",
+        "relevance": "Traditional Taiwanese glove-puppet theatre heritage.",
+        "matchedKeywords": [
+          "布袋戲"
+        ],
+        "showInfo": [
+          {
+            "time": "2026/04/23 09:00:00",
+            "endTime": "2026/12/31 17:00:00",
+            "locationName": "新莊文化藝術中心",
+            "onSales": "N"
+          }
+        ],
+        "expiresAt": "2026-12-31T17:00:00+08:00",
+        "checkedAtUtc": "2026-11-16T16:52:25.0945381Z",
+        "statusAtCheck": "within listed exhibition period; venue opening hours not verified",
+        "fixtureOnly": true
+      },
+      {
+        "UID": "690ba12b26b324253c0dabb4",
+        "title": "國史館臺灣文獻館文物大樓常設展",
+        "startDate": "2026/01/01",
+        "endDate": "2026/12/31",
+        "sourceURL": "https://www.th.gov.tw/",
+        "sourceWebName": "全國藝文活動資訊系統",
+        "type": "permanent exhibition",
+        "relevance": "Taiwan folk belief, ritual, temple festivals and protective objects.",
+        "matchedKeywords": [
+          "信仰",
+          "神明",
+          "祭儀",
+          "民俗",
+          "陣頭"
+        ],
+        "showInfo": [
+          {
+            "time": "2026/01/01 09:00:00",
+            "endTime": "2026/12/31 17:00:00",
+            "locationName": "國史館臺灣文獻館",
+            "onSales": "N"
+          }
+        ],
+        "expiresAt": "2026-12-31T17:00:00+08:00",
+        "checkedAtUtc": "2026-11-16T16:52:25.0945381Z",
+        "statusAtCheck": "within listed exhibition period; venue opening hours not verified",
+        "fixtureOnly": true
+      }
+    ],
+    "notSelectedExamples": [
+      {
+        "UID": "6a3835b026b3243414ccd49a",
+        "title": "【特展】一座博物館的誕生：藝術化世十年探索與實踐",
+        "reason": "Structured endDate/session endTime say 2026-12-31; description says 2027-05-23. Excluded from strict fixture shortlist because dates conflict."
+      },
+      {
+        "UID": "6a1604ea26b3243414cccbc8",
+        "title": "2026-2027 工藝遶境展【不只是 工藝】",
+        "reason": "遶境 can be a craft-tour metaphor; keyword alone does not establish temple or faith content."
+      },
+      {
+        "UID": "6ae22db926b3245efc75373e",
+        "title": "《最強台灣媽——媽祖文化展》",
+        "reason": "Starts 2027-01-01; excluded from the current/ongoing shortlist, though it could later appear under an explicitly upcoming category."
+      }
+    ]
+  },
+  "runtimeFreshnessContract": [
+    "Use Gregorian dates and Asia/Hong_Kong / Asia/Taipei UTC+08 explicitly. Recompute current date on load, focus/visibility resume and midnight; never use a build-time date.",
+    "Do not display stored news/event records before successful fresh retrieval. Empty, invalid, timed-out or rejected responses hide the relevant section; no silent stale fallback.",
+    "For date-only news, require publicationDate == today in the source timezone. For true publication timestamps, apply an explicit short maximum age and reject future timestamps; fetchedAt and observation dates cannot substitute.",
+    "For current exhibitions, validate both startDate <= today <= endDate and at least one session whose endTime is later than now. Parse slash dates explicitly and apply UTC+08; do not rely on ambiguous browser Date parsing.",
+    "For upcoming exhibitions, use a separate label and bounded horizon. Do not label future or permanent exhibitions as newly published news.",
+    "Use the earliest authoritative expiration when duplicated structured fields disagree, or omit ambiguous records; do not extend an event from prose. The supplied shortlist avoids identified conflicts.",
+    "Set an expiry timer at each displayed item expiration and clear items on tab resume before refreshing. Also revalidate network data at a bounded interval; if the permitted freshness window lapses, hide content.",
+    "An exhibition period is not a live opening-hours signal. Use 展期中, never imply that a venue is open at this moment. API dates cannot prove an unreported cancellation; do not promise that they do.",
+    "Keep source attribution visible. Fixtures are for review/tests only and must never masquerade as a successful live update."
+  ],
+  "privateEvidenceDirectory": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/.sites-local/research-freshness-v15",
+  "evidenceFiles": [
+    {
+      "name": "hk-culture-press-http-evidence.json",
+      "bytes": 16202,
+      "sha256": "d947885197c9d14f7ea33be0de18124561f537a6be38e41045de93bebbec5b39"
+    },
+    {
+      "name": "hk-isd-rss-http-evidence.json",
+      "bytes": 1819,
+      "sha256": "fd7e2034345cfa105d870b9241b716828577d4ccc486a425e491345dafc3c254"
+    },
+    {
+      "name": "probe-freshness.ps1",
+      "bytes": 4278,
+      "sha256": "196d7d946efa1dc00e1e5cc30ffd59ec5b98fcc5a3ffa3cb1f5efef995be01e0"
+    },
+    {
+      "name": "taiwan-moc-events-http-evidence.json",
+      "bytes": 59814,
+      "sha256": "a93a4925967dc779f266a7b33b9c02a056f6d5e0b9eeac860a1a3bc67d32b8e9"
+    },
+    {
+      "name": "taiwan-moc-news-http-evidence.json",
+      "bytes": 1104,
+      "sha256": "27e5c6f9c65f27c81134446efa1baf0cd54c29b86c406d14a6000ed6010cc0b2"
+    }
+  ]
+}

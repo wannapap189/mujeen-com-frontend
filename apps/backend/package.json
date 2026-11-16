@@ -1,0 +1,24 @@
+{
+  "name": "@mujeen/backend",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "dev": "next dev --port 3101 --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --port 3101 --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@mujeen/content": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  },
+  "type": "module"
+}

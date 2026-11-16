@@ -1,0 +1,866 @@
+[
+  {
+    "id": "mazu-sea",
+    "article": "mazu",
+    "question": [
+      "มาจู่สัมพันธ์กับเรื่องใดเป็นพิเศษในประวัติศาสตร์ชุมชนชายฝั่ง?",
+      "What is Mazu especially associated with in coastal communities?",
+      "媽祖在沿海社群的歷史中，尤其與甚麼有關？"
+    ],
+    "choices": [
+      [
+        "ผู้เดินทางทางทะเล",
+        "Seafarers",
+        "航海者"
+      ],
+      [
+        "การสอบจอหงวน",
+        "Imperial examinations",
+        "科舉考試"
+      ],
+      [
+        "การเก็บเกี่ยวข้าวสาลีทุกแห่ง",
+        "Every wheat harvest",
+        "所有小麥收成"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "เรื่องเล่ามาจู่ผูกพันกับทะเลและผู้เดินทาง ธรรมเนียมแต่ละชุมชนยังมีรายละเอียดของตัวเอง",
+      "Mazu traditions are closely linked with the sea and those who travel on it; local customs still vary.",
+      "媽祖信俗與海洋及航海者關係密切，各地仍有自己的習俗。"
+    ]
+  },
+  {
+    "id": "guanyu-integrity",
+    "article": "guanyu-and-integrity",
+    "question": [
+      "เมื่ออ่านเรื่องกวนอู คำใดช่วยเปิดประเด็นเรื่องคุณธรรม?",
+      "Which quality opens a useful conversation about Guan Yu?",
+      "閱讀關公故事時，哪一種品格適合作為理解的起點？"
+    ],
+    "choices": [
+      [
+        "รับรองกำไร",
+        "Guaranteed profit",
+        "保證獲利"
+      ],
+      [
+        "ความซื่อตรง",
+        "Integrity",
+        "誠信"
+      ],
+      [
+        "การแข่งขันเสมอไป",
+        "Competition in every situation",
+        "任何情況都要競爭"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "ความซื่อตรงและการรักษาคำพูดเป็นประเด็นให้ทบทวนได้ โดยไม่เปลี่ยนเรื่องเล่าให้เป็นคำรับรองผลทางธุรกิจ",
+      "Integrity and keeping one’s word invite reflection without turning a cultural story into a promise of business results.",
+      "誠信與守諾值得反思，但文化故事不是商業成果的保證。"
+    ]
+  },
+  {
+    "id": "caishen-distinction",
+    "article": "caishen",
+    "question": [
+      "ทำไมควรถามชื่อและที่มาขององค์ไฉ่ซิงเอี๊ยก่อนอธิบาย?",
+      "Why ask which Caishen figure is represented?",
+      "為何解說財神像前，要先確認其名稱與來源？"
+    ],
+    "choices": [
+      [
+        "ทุกองค์มีประวัติเหมือนกัน",
+        "Every figure has the same story",
+        "每尊都有相同故事"
+      ],
+      [
+        "ดูสีทองอย่างเดียวพอ",
+        "Gold colour is enough",
+        "只看金色就夠了"
+      ],
+      [
+        "ชื่อ財神ครอบคลุมหลายคติ",
+        "Caishen includes several traditions",
+        "財神涵蓋多種傳統"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "คำว่าฉ่ายเสินหรือ財神อาจหมายถึงหลายองค์ การรู้ชื่อเฉพาะช่วยไม่ให้ปะปนเรื่องเล่า",
+      "Caishen can refer to several figures. A specific name helps keep different narratives distinct.",
+      "財神可指不同神祇，確認具體名稱有助避免混淆故事。"
+    ]
+  },
+  {
+    "id": "door-pair",
+    "article": "door-gods",
+    "question": [
+      "หากเห็นเทพประตูเป็นคู่ ควรอ่านรายละเอียดอย่างไร?",
+      "How should a pair of door guardians be approached?",
+      "看到一對門神時，適合如何認識細節？"
+    ],
+    "choices": [
+      [
+        "ดูชื่อ บุคลิก และบริบทของคู่นั้น",
+        "Read the names, attributes and context",
+        "了解名稱、形象特徵與脈絡"
+      ],
+      [
+        "ถือว่าทุกคู่เป็นบุคคลเดียวกัน",
+        "Assume all pairs depict the same people",
+        "假設每一對都是相同人物"
+      ],
+      [
+        "ตัดภาพออกหนึ่งองค์",
+        "Remove one figure from the image",
+        "把其中一位裁掉"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "เทพประตูมีหลายรูปแบบ รายละเอียดของคู่และแหล่งที่มาช่วยให้เข้าใจงานชิ้นนั้น",
+      "Door guardians have several forms; the pair’s attributes and provenance help explain the particular work.",
+      "門神有不同形式，成對的特徵與來源有助理解作品。"
+    ]
+  },
+  {
+    "id": "nezha-context",
+    "article": "ne-zha",
+    "question": [
+      "การตีความนาจาในงานศิลป์ควรเริ่มจากอะไร?",
+      "Where should a reading of Nezha in art begin?",
+      "解讀藝術中的哪吒，應從哪裡開始？"
+    ],
+    "choices": [
+      [
+        "นับจำนวนสีแล้วทำนายชีวิต",
+        "Predict a life from the colours",
+        "數顏色來預測人生"
+      ],
+      [
+        "สังเกตเครื่องประกอบและที่มาของเรื่อง",
+        "Observe the attributes and story source",
+        "觀察法器與故事來源"
+      ],
+      [
+        "ใช้ความหมายขององค์อื่นแทน",
+        "Borrow another deity’s meaning",
+        "直接套用別的神祇寓意"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "รูปแบบนาจาในวรรณกรรม ศาลเจ้า และงานร่วมสมัยอาจต่างกัน ควรระบุว่ากำลังอธิบายงานใด",
+      "Literary, temple and contemporary depictions can differ. Identify the work you are discussing.",
+      "文學、廟宇及當代作品中的形象可能不同，解說前應先確認對象。"
+    ]
+  },
+  {
+    "id": "eight-attributes",
+    "article": "eight-immortals",
+    "question": [
+      "อะไรช่วยแยกองค์ในภาพแปดเซียน?",
+      "What helps distinguish figures in an Eight Immortals image?",
+      "甚麼有助辨認八仙圖中的人物？"
+    ],
+    "choices": [
+      [
+        "ราคาของกรอบ",
+        "The frame’s price",
+        "畫框價格"
+      ],
+      [
+        "ขนาดภาพเพียงอย่างเดียว",
+        "Image size alone",
+        "只有畫面大小"
+      ],
+      [
+        "เครื่องประกอบเฉพาะของแต่ละองค์",
+        "Their individual attributes",
+        "各自的標誌性法器"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "เครื่องประกอบ เช่น กระบี่ พัด หรือดอกบัว เป็นเบาะแส ควรเทียบกับคำอธิบายของงานด้วย",
+      "Attributes such as a sword, fan or lotus offer clues; compare them with the work’s description.",
+      "劍、扇或蓮花等標誌提供線索，仍應對照作品說明。"
+    ]
+  },
+  {
+    "id": "yin-yang-relation",
+    "article": "yin-yang",
+    "question": [
+      "หยินหยางชวนให้มองสิ่งใด?",
+      "What does yin and yang invite us to notice?",
+      "陰陽觀念邀請我們留意甚麼？"
+    ],
+    "choices": [
+      [
+        "ความสัมพันธ์ของด้านที่ต่างกัน",
+        "Relationships between contrasting aspects",
+        "不同面向之間的關係"
+      ],
+      [
+        "แบ่งคนดีและคนไม่ดีตายตัว",
+        "Fixed categories of good and bad people",
+        "固定區分好人與壞人"
+      ],
+      [
+        "คำสั่งเลือกสีเพียงสีเดียว",
+        "A rule to use only one colour",
+        "只能選一種顏色的規則"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "หยินหยางอ่านผ่านความสัมพันธ์และบริบท จึงไม่ควรใช้เป็นป้ายตัดสินคนอย่างตายตัว",
+      "Yin and yang are read relationally and in context, rather than as fixed labels for judging people.",
+      "陰陽需要從關係與脈絡理解，不宜作為評判人的固定標籤。"
+    ]
+  },
+  {
+    "id": "five-phases",
+    "article": "five-elements",
+    "question": [
+      "ก่อนนำธาตุทั้งห้าไปอธิบายบ้าน ควรทำอะไร?",
+      "Before applying the five phases to a home, what is useful?",
+      "將五行用來理解住宅前，適合先做甚麼？"
+    ],
+    "choices": [
+      [
+        "ซื้อของห้าสีทันที",
+        "Buy objects in five colours immediately",
+        "立刻購買五種顏色的物件"
+      ],
+      [
+        "เข้าใจระบบและบริบทที่กำลังใช้",
+        "Understand the system and context",
+        "理解所採用的系統與脈絡"
+      ],
+      [
+        "เดาจากชื่อเจ้าของบ้านอย่างเดียว",
+        "Guess from the owner’s name alone",
+        "只憑屋主姓名猜測"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "ธาตุทั้งห้าเป็นกรอบความสัมพันธ์ทางวัฒนธรรม การจัดเฉพาะบุคคลต้องมีข้อมูลมากกว่ารายการสีทั่วไป",
+      "The five phases form a cultural relational system. Individual applications require more than a generic colour list.",
+      "五行是一套文化關係系統，個人化應用需要的不只是一般配色表。"
+    ]
+  },
+  {
+    "id": "desk-observation",
+    "article": "desk-reset",
+    "question": [
+      "ก่อนย้ายโต๊ะทำงาน จุดเริ่มต้นที่ใช้ได้จริงคือข้อใด?",
+      "What is a practical first step before moving a desk?",
+      "移動工作桌前，哪一步最具體？"
+    ],
+    "choices": [
+      [
+        "ซื้อเครื่องรางใหม่ก่อน",
+        "Buy a new charm first",
+        "先買新護身物"
+      ],
+      [
+        "ใช้ทิศเดียวกันกับทุกคน",
+        "Use the same direction as everyone",
+        "所有人都用同一方位"
+      ],
+      [
+        "จดงานที่ทำ แสง และทางเดิน",
+        "Note the tasks, light and circulation",
+        "記下工作內容、光線與動線"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "ข้อมูลการใช้งานจริงช่วยให้เห็นปัญหาที่ปรับได้ และใช้พูดคุยกับผู้รู้ได้ชัดขึ้น",
+      "Real use patterns reveal practical issues and make a later consultation more specific.",
+      "實際使用情況能指出可改善的問題，也讓之後的諮詢更具體。"
+    ]
+  },
+  {
+    "id": "offerings-local",
+    "article": "offerings",
+    "question": [
+      "ของถวายที่เหมาะสมควรยืนยันจากที่ใด?",
+      "Where should suitable offerings be confirmed?",
+      "應向誰確認合適的供品？"
+    ],
+    "choices": [
+      [
+        "ผู้ดูแลสถานที่หรือคำแนะนำขององค์นั้น",
+        "The venue’s caretakers or figure-specific guidance",
+        "場所管理者或該尊的具體說明"
+      ],
+      [
+        "โพสต์ที่ส่งต่อมาโดยไม่ระบุที่มา",
+        "An unsourced forwarded post",
+        "沒有來源的轉傳貼文"
+      ],
+      [
+        "ถือว่าทุกศาลเจ้าเหมือนกัน",
+        "Assume all temples use the same offerings",
+        "假設所有廟宇供品相同"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "คำแนะนำของแต่ละสถานที่ช่วยให้เตรียมของพอดี และเคารพธรรมเนียมที่ใช้อยู่จริง",
+      "Local guidance helps visitors prepare appropriately and respect the customs actually practised there.",
+      "當地指引有助準備適量供品，並尊重實際沿用的習俗。"
+    ]
+  },
+  {
+    "id": "incense-care",
+    "article": "incense",
+    "question": [
+      "ถ้าสถานที่กำหนดพื้นที่จุดธูป ควรทำอย่างไร?",
+      "If a venue designates an incense area, what should you do?",
+      "場所指定了上香區，應怎樣做？"
+    ],
+    "choices": [
+      [
+        "จุดตรงไหนก็ได้ตามสะดวก",
+        "Light it wherever convenient",
+        "在方便的地方點燃"
+      ],
+      [
+        "ใช้พื้นที่ที่กำหนดและทำตามผู้ดูแล",
+        "Use the designated area and follow guidance",
+        "使用指定區域並遵從管理指引"
+      ],
+      [
+        "เพิ่มจำนวนธูปให้มากที่สุด",
+        "Use as much incense as possible",
+        "盡量增加香的數量"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "การเคารพพื้นที่ร่วมทำให้ผู้มาเยือนและผู้ปฏิบัติศาสนกิจใช้งานสถานที่ได้ร่วมกัน",
+      "Respecting shared space helps visitors and worshippers use the venue considerately.",
+      "尊重共用空間，能讓參訪者與信眾體貼地一起使用場所。"
+    ]
+  },
+  {
+    "id": "tea-offering",
+    "article": "chinese-tea-offering",
+    "question": [
+      "เมื่อเตรียมชาไหว้ สิ่งใดควรมาก่อน?",
+      "When preparing a tea offering, what comes first?",
+      "準備供茶時，甚麼應先考慮？"
+    ],
+    "choices": [
+      [
+        "เลือกของแพงที่สุด",
+        "Choose the costliest tea",
+        "選最昂貴的茶"
+      ],
+      [
+        "ทำตามภาพโดยไม่ถาม",
+        "Copy a photo without asking",
+        "不詢問便照抄照片"
+      ],
+      [
+        "ความสะอาดและธรรมเนียมของสถานที่",
+        "Cleanliness and the venue’s custom",
+        "清潔與場所的習俗"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "ธรรมเนียมเรื่องถ้วย จำนวน และการจัดวางอาจต่างกัน จึงควรถามจากผู้ดูแลโดยตรง",
+      "Cup types, quantities and arrangement can vary, so ask the caretakers directly.",
+      "茶杯、數量與擺放方式可能不同，宜直接詢問管理者。"
+    ]
+  },
+  {
+    "id": "moon-blocks",
+    "article": "temple-moon-blocks",
+    "question": [
+      "การใช้ปัวะปวยในศาลเจ้าควรเริ่มอย่างไร?",
+      "How should a visitor begin using moon blocks at a temple?",
+      "在廟宇使用筊杯前，應如何開始？"
+    ],
+    "choices": [
+      [
+        "เรียนรู้ธรรมเนียมของศาลเจ้านั้นก่อน",
+        "Learn that temple’s practice first",
+        "先了解該廟的做法"
+      ],
+      [
+        "ถือว่าทุกแห่งมีขั้นตอนเดียวกัน",
+        "Assume every venue follows one procedure",
+        "假設每個場所的程序都相同"
+      ],
+      [
+        "รับรองคำตอบแทนผู้อื่น",
+        "Guarantee the answer for someone else",
+        "替別人保證答案"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "การถามผู้ดูแลช่วยให้เข้าใจขั้นตอนและบริบทของสถานที่ โดยไม่อ้างว่าเป็นหลักฐานรับรองอนาคต",
+      "Caretakers can explain the local process and context; it is not evidence guaranteeing a future outcome.",
+      "管理者能說明當地程序與脈絡；這不等同保證未來結果的證據。"
+    ]
+  },
+  {
+    "id": "lantern-time",
+    "article": "lantern-festival",
+    "question": [
+      "เทศกาลโคมไฟมักสัมพันธ์กับช่วงใดของปฏิทินจีน?",
+      "Which lunar date is the Lantern Festival traditionally linked with?",
+      "元宵節傳統上對應哪個農曆日期？"
+    ],
+    "choices": [
+      [
+        "เดือนแปด วันที่สิบห้า",
+        "The fifteenth day of the eighth month",
+        "八月十五"
+      ],
+      [
+        "เดือนหนึ่ง วันที่สิบห้า",
+        "The fifteenth day of the first month",
+        "正月十五"
+      ],
+      [
+        "วันสุดท้ายของปีสากล",
+        "The last day of the Gregorian year",
+        "西曆年的最後一天"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "元宵節สัมพันธ์กับวันขึ้นสิบห้าค่ำเดือนแรก ส่วนวันจัดงานจริงให้ตรวจประกาศของผู้จัด",
+      "Yuanxiao is associated with the fifteenth day of the first lunar month; check organisers for actual event dates.",
+      "元宵節對應正月十五，實際活動日期仍應查閱主辦單位公告。"
+    ]
+  },
+  {
+    "id": "midautumn",
+    "article": "moon-festival",
+    "question": [
+      "เทศกาลไหว้พระจันทร์ชวนให้อ่านเรื่องใดในหลายครอบครัว?",
+      "Which theme often appears in family Mid-Autumn traditions?",
+      "不少家庭的中秋習俗，常連結哪個主題？"
+    ],
+    "choices": [
+      [
+        "ผลประกอบการรับประกัน",
+        "Guaranteed business returns",
+        "保證業績"
+      ],
+      [
+        "กฎเดียวของทุกประเทศ",
+        "One rule for every country",
+        "所有國家相同的規則"
+      ],
+      [
+        "การกลับมาพบกันและแบ่งปัน",
+        "Reunion and sharing",
+        "團圓與分享"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "ขนม เรื่องเล่า และการพบกันมีรายละเอียดต่างกันได้ ความหมายควรอ่านคู่กับบริบทครอบครัว",
+      "Food, stories and gatherings vary; read their meaning alongside the family context.",
+      "食物、故事與相聚方式可以不同，寓意宜連同家庭脈絡理解。"
+    ]
+  },
+  {
+    "id": "qingming-care",
+    "article": "qingming",
+    "question": [
+      "เช็งเม้งเป็นโอกาสให้หลายครอบครัวทำสิ่งใด?",
+      "What does Qingming offer many families an occasion to do?",
+      "清明為不少家庭提供了甚麼機會？"
+    ],
+    "choices": [
+      [
+        "ระลึกถึงบรรพบุรุษและดูแลสถานที่รำลึก",
+        "Remember ancestors and tend memorial places",
+        "追思祖先並整理紀念場所"
+      ],
+      [
+        "รับรองผลการลงทุน",
+        "Guarantee investment outcomes",
+        "保證投資結果"
+      ],
+      [
+        "ใช้แทนทุกเทศกาล",
+        "Replace every other festival",
+        "取代所有其他節日"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "การรำลึกและดูแลพื้นที่เป็นส่วนที่พบได้ในธรรมเนียมเช็งเม้ง รายละเอียดขึ้นกับครอบครัวและสถานที่",
+      "Remembrance and tending memorial spaces feature in Qingming; details depend on the family and venue.",
+      "追思與整理紀念空間是清明常見的部分，細節仍依家庭與場所而異。"
+    ]
+  },
+  {
+    "id": "dragon-boat-food",
+    "article": "dragon-boat",
+    "question": [
+      "อาหารใดมักเชื่อมกับเทศกาลตวนอู่?",
+      "Which food is often associated with the Dragon Boat Festival?",
+      "哪種食物常與端午節相連？"
+    ],
+    "choices": [
+      [
+        "ขนมไหว้พระจันทร์",
+        "Mooncakes",
+        "月餅"
+      ],
+      [
+        "บ๊ะจ่างหรือ粽子",
+        "Zongzi",
+        "粽子"
+      ],
+      [
+        "เค้กคริสต์มาส",
+        "Christmas cake",
+        "聖誕蛋糕"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "粽子คือข้าวห่อใบที่มีรูปแบบและไส้ต่างกันตามท้องถิ่น ไม่ควรถือว่าทุกบ้านใช้สูตรเดียวกัน",
+      "Zongzi are leaf-wrapped rice parcels with regional fillings and styles, rather than one universal family recipe.",
+      "粽子的形狀與餡料各有地方特色，並非每個家庭都使用同一配方。"
+    ]
+  },
+  {
+    "id": "lunar-year-day",
+    "article": "chinese-zodiac",
+    "question": [
+      "นักสัตว์ประจำปีเท่ากับนักษัตรประจำวันหรือไม่?",
+      "Is the year’s zodiac animal the same as the daily animal?",
+      "年生肖與每日地支所配的生肖是一回事嗎？"
+    ],
+    "choices": [
+      [
+        "เหมือนกันทุกวัน",
+        "They are identical every day",
+        "每天都相同"
+      ],
+      [
+        "ไม่ต้องดูวันที่",
+        "The date is irrelevant",
+        "不必看日期"
+      ],
+      [
+        "เป็นข้อมูลคนละระดับของปฏิทิน",
+        "They describe different calendar levels",
+        "它們是曆法中不同層次的資料"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "เมื่ออ่านปฏิทิน ควรดูว่าป้ายกำกับระบุปี วัน หรือรอบก้านฟ้า–กิ่งดิน เพื่อไม่ปะปนข้อมูล",
+      "Check whether a label refers to a year, a day or a stem-branch cycle so the data is not confused.",
+      "閱讀曆法時應確認標籤指的是年、日或干支週期，避免混淆。"
+    ]
+  },
+  {
+    "id": "hko-source",
+    "article": "chinese-calendar",
+    "question": [
+      "แหล่งข้อมูลวันที่จันทรคติ เท่ากับแหล่งคำทำนายหรือไม่?",
+      "Does a lunar-date source automatically provide fortune readings?",
+      "農曆日期來源是否自然等於運勢來源？"
+    ],
+    "choices": [
+      [
+        "ไม่ใช่ ต้องแยกข้อมูลวันที่กับการตีความ",
+        "No; separate calendar data from interpretation",
+        "不是，應區分日期資料與詮釋"
+      ],
+      [
+        "ใช่ ทุกวันต้องมีคำทำนาย",
+        "Yes; every date must include a prediction",
+        "是，每個日期都必定包含預測"
+      ],
+      [
+        "แค่เห็นอักษรจีนก็ถือเป็นคำทำนาย",
+        "Chinese text alone makes it a prediction",
+        "只要有中文字就是預測"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "ปฏิทินดาราศาสตร์กับคำแนะนำตามคติปฏิทินมีที่มาและวิธีใช้ต่างกัน ควรแสดงแหล่งให้ชัด",
+      "Astronomical calendar data and traditional almanac interpretations have different sources and uses.",
+      "天文曆法資料與傳統通勝詮釋的來源及用途不同，應清楚標示。"
+    ]
+  },
+  {
+    "id": "chekung-site",
+    "article": "che-kung-sha-tin",
+    "question": [
+      "ก่อนเดินทางไปวัดแชกงหมิว ควรตรวจอะไรเพิ่มจากบทความ?",
+      "Before visiting Che Kung Temple, what should be checked beyond an article?",
+      "前往車公廟前，除了文章還應確認甚麼？"
+    ],
+    "choices": [
+      [
+        "ยอดแชร์แทนเวลาเปิด",
+        "Share counts instead of opening times",
+        "用分享數代替開放時間"
+      ],
+      [
+        "ประกาศปัจจุบันจากสถานที่และการเดินทาง",
+        "Current venue notices and travel arrangements",
+        "場所最新公告及交通安排"
+      ],
+      [
+        "ภาพตกแต่งเป็นหลักฐานวันเปิด",
+        "Decorative art as proof of opening",
+        "把裝飾插畫當作開放證明"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "เวลารับผู้เข้าชมและการจัดการช่วงเทศกาลเปลี่ยนได้ การตรวจต้นทางช่วยให้วางแผนได้ตรงวัน",
+      "Opening arrangements and festival access can change. Original-source notices help plan for the right date.",
+      "開放安排與節日期間的入場方式可能改變，應查閱第一手公告。"
+    ]
+  },
+  {
+    "id": "longshan-context",
+    "article": "longshan-taipei",
+    "question": [
+      "การชมวัดหลงซานให้ได้มากกว่ารูปถ่าย ควรเพิ่มสิ่งใด?",
+      "What adds depth to a visit to Longshan Temple beyond taking photos?",
+      "除了拍照，甚麼能讓龍山寺參訪更有深度？"
+    ],
+    "choices": [
+      [
+        "เปรียบราคาของที่ขายเท่านั้น",
+        "Only compare souvenir prices",
+        "只比較商品價格"
+      ],
+      [
+        "เดินผ่านโดยไม่ดูป้าย",
+        "Ignore every sign",
+        "忽略所有解說牌"
+      ],
+      [
+        "อ่านศิลปะ ประวัติ และบริบทย่าน",
+        "Explore its art, history and neighbourhood",
+        "了解藝術、歷史與街區脈絡"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "งานสถาปัตยกรรมและเรื่องราวชุมชนช่วยให้มองวัดเป็นส่วนหนึ่งของชีวิตเมือง",
+      "Architecture and community stories help reveal a temple as part of urban life.",
+      "建築與社區故事有助把寺廟放回城市生活中理解。"
+    ]
+  },
+  {
+    "id": "peony-symbol",
+    "article": "peony",
+    "question": [
+      "เมื่อพบดอกโบตั๋นในงานศิลป์ ควรอ่านอย่างไร?",
+      "How should a peony motif in art be read?",
+      "看到藝術中的牡丹紋樣，適合如何理解？"
+    ],
+    "choices": [
+      [
+        "ดูองค์ประกอบร่วมและบริบทงาน",
+        "Consider surrounding motifs and context",
+        "留意搭配紋樣及作品脈絡"
+      ],
+      [
+        "ถือเป็นคำรับรองความมั่งคั่ง",
+        "Treat it as guaranteed wealth",
+        "視為財富保證"
+      ],
+      [
+        "ให้ความหมายเหมือนกันทุกภาพ",
+        "Assign the same meaning to every image",
+        "每幅圖都給同一解釋"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "ความหมายเชิงมงคลของดอกไม้เปลี่ยนรายละเอียดได้ตามสิ่งที่วางร่วมและยุคสมัยของงาน",
+      "A flower’s auspicious associations can shift with accompanying motifs and the period of the work.",
+      "花卉的吉祥寓意可能隨搭配紋樣與作品時代而有所不同。"
+    ]
+  },
+  {
+    "id": "ruyi-shape",
+    "article": "ruyi",
+    "question": [
+      "หรูอี้หรือ如意เหมาะให้ศึกษาด้วยวิธีใด?",
+      "What is a useful way to study a ruyi?",
+      "研究如意時，哪種方式較有幫助？"
+    ],
+    "choices": [
+      [
+        "เดาว่าใช้ทำพิธีเหมือนกันทุกชิ้น",
+        "Assume every piece has identical ritual use",
+        "假設每件儀式用途相同"
+      ],
+      [
+        "อ่านรูปทรง วัสดุ และประวัติของชิ้นงาน",
+        "Read its form, material and object history",
+        "了解造型、材質與器物歷史"
+      ],
+      [
+        "ดูราคาขายเพียงอย่างเดียว",
+        "Look only at the sale price",
+        "只看售價"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "การอ่านวัตถุเริ่มจากรายละเอียดที่ตรวจได้ แล้วค่อยต่อไปถึงคติความหมายที่เกี่ยวข้อง",
+      "Begin with observable object details, then explore the traditions of meaning associated with them.",
+      "先從可觀察的器物細節開始，再延伸至相關寓意傳統。"
+    ]
+  },
+  {
+    "id": "red-envelope",
+    "article": "red-envelopes",
+    "question": [
+      "ซองแดงในแต่ละครอบครัวควรเข้าใจอย่างไร?",
+      "How can red-envelope customs be understood across families?",
+      "如何理解不同家庭的紅包習俗？"
+    ],
+    "choices": [
+      [
+        "ต้องให้จำนวนเดียวกันทั้งหมด",
+        "Everyone must give the same amount",
+        "所有人必須給相同金額"
+      ],
+      [
+        "คุณค่าขึ้นกับเงินมากที่สุดเสมอ",
+        "Value always depends on the largest sum",
+        "價值永遠只看金額大小"
+      ],
+      [
+        "พิจารณาความสัมพันธ์ โอกาส และธรรมเนียม",
+        "Consider relationships, occasions and customs",
+        "考慮關係、場合與習俗"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "ความปรารถนาดีและความสัมพันธ์เป็นส่วนสำคัญ ส่วนรายละเอียดควรถามจากครอบครัวที่เกี่ยวข้อง",
+      "Good wishes and relationships matter; ask the family concerned about their particular customs.",
+      "祝福與關係是重要部分，具體做法宜詢問相關家庭。"
+    ]
+  },
+  {
+    "id": "source-check",
+    "article": "belief-sources",
+    "question": [
+      "พบเรื่องเล่าที่น่าสนใจออนไลน์ ควรทำอะไรเป็นอย่างแรก?",
+      "What is a useful first step with an intriguing online claim?",
+      "遇到有趣的網上說法，哪一步最有幫助？"
+    ],
+    "choices": [
+      [
+        "ตามหาต้นทางและบริบท",
+        "Find its original source and context",
+        "尋找原始來源與脈絡"
+      ],
+      [
+        "แชร์ทันทีเพราะถูกใจ",
+        "Share immediately because it feels right",
+        "因為喜歡就立刻分享"
+      ],
+      [
+        "เติมชื่อคนดังเพื่อให้น่าเชื่อ",
+        "Add a famous name to make it credible",
+        "加上名人名字增加可信度"
+      ]
+    ],
+    "correct": 0,
+    "explanation": [
+      "ต้นทาง วันที่ และขอบเขตของคำพูดช่วยแยกเรื่องเล่าส่วนบุคคลออกจากข้อสรุปที่กว้างเกินหลักฐาน",
+      "Original sources, dates and the scope of a statement help separate personal stories from unsupported broad conclusions.",
+      "原始來源、日期與語句範圍，有助區分個人故事與超出證據的推論。"
+    ]
+  },
+  {
+    "id": "altar-visit-photo",
+    "article": "first-temple-visit",
+    "question": [
+      "ก่อนถ่ายภาพผู้ร่วมพิธี ควรทำอะไร?",
+      "Before photographing people at a ceremony, what should you do?",
+      "拍攝參與儀式的人之前，應做甚麼？"
+    ],
+    "choices": [
+      [
+        "ถ่ายก่อนแล้วค่อยถาม",
+        "Take the photo first and ask later",
+        "先拍再問"
+      ],
+      [
+        "ขออนุญาตและเคารพพื้นที่ส่วนตัว",
+        "Ask permission and respect personal space",
+        "先徵求同意並尊重私人空間"
+      ],
+      [
+        "ถือว่าเข้าวัดคือยินยอมเผยแพร่",
+        "Assume attendance means publication consent",
+        "假設到廟裡就等於同意公開照片"
+      ]
+    ],
+    "correct": 1,
+    "explanation": [
+      "การเข้าร่วมกิจกรรมไม่เท่ากับยินยอมให้เผยแพร่ภาพ คำอนุญาตช่วยให้เล่าเรื่องอย่างเคารพกัน",
+      "Taking part in an event does not itself grant permission to publish someone’s image.",
+      "參與活動本身不等於同意公開肖像，取得同意能讓記錄更尊重彼此。"
+    ]
+  },
+  {
+    "id": "symbolic-offering",
+    "article": "offerings",
+    "question": [
+      "การจัดของถวายบนหน้าจอ MUJEEN หมายถึงข้อใด?",
+      "What does arranging an offering on MUJEEN’s screen mean?",
+      "在 MUJEEN 螢幕上擺放供品代表甚麼？"
+    ],
+    "choices": [
+      [
+        "มีคนจัดพิธีที่วิหารให้อัตโนมัติ",
+        "A temple ceremony is automatically performed",
+        "廟方自動代為舉行儀式"
+      ],
+      [
+        "มีการส่งสินค้าไปแล้ว",
+        "Physical goods have been dispatched",
+        "實物已寄出"
+      ],
+      [
+        "กิจกรรมเชิงสัญลักษณ์เพื่อแสดงความตั้งใจ",
+        "A symbolic activity expressing an intention",
+        "表達心意的象徵性活動"
+      ]
+    ],
+    "correct": 2,
+    "explanation": [
+      "กิจกรรมบนหน้าจอไม่ได้เป็นการจัดส่งสิ่งของหรือยืนยันว่ามีพิธีจริงเกิดขึ้นที่วิหาร",
+      "The on-screen activity does not dispatch goods or confirm that a physical temple ceremony has taken place.",
+      "螢幕活動不會寄送物品，也不代表實際廟宇儀式已經舉行。"
+    ]
+  }
+]

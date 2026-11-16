@@ -1,0 +1,295 @@
+{
+  "version": 19,
+  "batch": "a",
+  "mode": "built-in image_gen",
+  "styleReference": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/articles-v8/guanyin.webp",
+  "status": "complete",
+  "images": [
+    {
+      "id": "maoshan-feng-shui",
+      "brief": "A home in relation to nature and personal life",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: an imaginative elevated landscape cutaway. A small cream contemporary courtyard home occupies the lower-right, nestled within broad interlocking rose and cobalt hills. A sinuous gold river circles the home, opening to a vast wine-coloured sky. In the lower-left foreground, one large simple compass disk has concentric unlettered rings and a directional needle, held in two calm hands. A few sun and moon shapes in the sky evoke time and birth information without diagrams. A tiny adult resident stands at the doorway looking toward the landscape. The composition connects nature, home and person; it is a conceptual illustration of a school of belief, not a claim of measurable energy or a ritual instruction. Avoid a desk or an altar. Primary visual: house nested in a sweeping natural landscape and compass foreground.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-449dcfc7-e8a2-42db-8701-d5438ed947ce.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/maoshan-feng-shui.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct home-in-landscape and compass composition; tactile paper, no lettering, no ritual or medical claim."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3321868,
+        "sha256": "3BB826F606303C3A07B2624D35F5697BB5FAEA13BA3A017D65A7EAC5307B102A"
+      }
+    },
+    {
+      "id": "feng-shui-bedroom",
+      "brief": "Observe the bedhead and belongings",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: warm intimate bedroom cross-section viewed diagonally from above. A cream bed with deep cobalt blanket and rounded rose headboard anchors the left-centre. Behind it a wine wall; to the right a partly opened window and gold curtain lifted gently by an outdoor breeze. A resident in simple rose clothing stands at a low cabinet, putting a sheathed collector's sword safely into a closed storage case, away from the sleeping area. An unobstructed floor and simple folded bedding convey practical review of space. Include a small unlettered room-plan sheet resting near the resident, but not a desk. No magic glows, no health symbols, no ominous energies. Emphasise the actual relation of bedhead, window and movable objects.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-1db24512-b334-412a-973a-984c2022bb87.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/feng-shui-bedroom.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct diagonal bedroom view; clear bedhead, window and stored sheathed sword. No text or health claim."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3131946,
+        "sha256": "06A5A3DAF5D5137F5C75CEB5E85036215E7DBEE3682F9CB6035A6572A9200D96"
+      }
+    },
+    {
+      "id": "lu-dongbin-ajarn",
+      "brief": "The immortal Lü Dongbin and his sword attribute",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: a single dignified Chinese Daoist immortal inspired by traditional Lü Dongbin imagery, a bearded adult man with dark scholar's cap and flowing cream-and-rose robes, strides gently across a narrow arched cloud bridge. A straight Chinese double-edged jian in its scabbard is slung diagonally across his back, its plain hilt clearly visible above his shoulder. He holds a folded unlettered scroll in one hand and looks toward distant cobalt mountains. Swirling cloud layers and a warm gold round moon behind his head create motion. Respectful mythological character interpretation, not a portrait of any living teacher. No fighting, no aggressive pose, no other immortals, no detailed ritual diagrams. Make the full figure and sword attribute readable.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-a493f0cd-ca63-46e9-8aad-040868a8f7ca.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/lu-dongbin-ajarn.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Dignified single Lü Dongbin interpretation; sheathed jian attribute clear, full figure crossing clouds, no lettering or ritual diagram."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3187305,
+        "sha256": "4D9932A25E9496841A19E0182C8408ABD48788051440678CACAC6239EDC66000"
+      }
+    },
+    {
+      "id": "seven-star-sword",
+      "brief": "Sword forms and the Northern Dipper",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: museum-like symbolic paper still life against a deep wine night sky. One large straight Chinese jian sword lies diagonally from lower-left to upper-right on a narrow cream presentation ledge, blade embossed with exactly seven small gold circular star marks, arranged along its length. Above the ledge seven luminous paper stars form the recognisable Northern Dipper pattern: four-star bowl with a three-star curved handle. At lower-right, two smaller distinct representations—a plain unlettered gold paper rectangle with a simple sword silhouette, and a small sheathed sword—suggest different materials and object forms. Cobalt and rose cloud layers frame the object but keep generous negative space. No deity figure, no instructional talisman markings, no magic attack, no written labels. Craftsmanship and symbolism rather than efficacy.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-ca0ce3e2-351a-41e8-b6a2-7e434ec84eeb.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/seven-star-sword.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Seven blade marks confirmed; corrected sky has seven stars, four-corner bowl and three-star handle. Object forms remain distinct; no script or efficacy claim."
+      },
+      "revisionPrompt": "Edit this image only in its upper night-sky constellation. Keep the sword with exactly seven blade stars, all three object forms, paper craft, composition, colors, edges and all other details unchanged. Replace the current seven-star chain with an unmistakable seven-star Big Dipper / Northern Dipper: a four-corner quadrilateral bowl at the RIGHT, its fourth corner connected back to its first corner, and a curved THREE-STAR handle extending from the bowl's upper-left corner toward the upper LEFT. Exactly seven bright stars total in the sky, no extra stars. Make the bowl a visibly closed four-sided outline. Thin gold connecting lines. All stars and lines remain in the existing blank sky above the main sword. No text.",
+      "discardedOriginalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-ca0d1271-5b70-4653-844e-94f36faa8abf.png",
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2569426,
+        "sha256": "7C978ABBEF32B002D764A89E94AAEFCB7C17812B40CB1C342E833F2B4A99424A"
+      }
+    },
+    {
+      "id": "pangu-talisman",
+      "brief": "Mythic separation of heaven and earth",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: poetic Chinese creation myth inspired by Pangu. A powerful but gentle giant figure stands at centre, modestly clothed in layered cream and rose cloth with leaflike texture, feet resting on dark cobalt mountainous earth and both raised arms supporting a broad golden celestial dome. Between the earth and sky, spiral ribbons of wine, rose and cream unfold into mountains, water and clouds. An oversized cracked cosmic egg shape frames the entire scene, opening into two contrasting halves of motion and stillness. No weapons, no ritual rectangle, no talisman marks, no literal scientific diagram. This is imaginative mythic symbolic language, not a replica of a devotional object. Strong vertical figure inside a panoramic 3:2 composition.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-03a91542-2707-4174-a5f0-bee89e61863e.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/pangu-talisman.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct cosmic egg and heaven-earth creation scene; modest mythic figure, motion/stillness contrast, no talisman script or claim of ritual status."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3515248,
+        "sha256": "80C7978EC43A6826F1C3A96FF71B087F1A308C8591744A771AE25E8AA78EC97A"
+      }
+    },
+    {
+      "id": "receiving-blessings-ajarn",
+      "brief": "A household welcomes the deities back after New Year",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: view from a quiet domestic room through wide open red-and-wine double doors into a rising golden dawn. In the foreground, a modest low welcome table holds a bowl of oranges, two cream teacups and a small flower vase, with no scripted talismans. Three family members of different ages stand together at the side of the open doorway, respectfully looking outward. Flowing cobalt and rose clouds form an abstract returning arc from the sky toward the entrance; no visible literal deity. A departing trail fades high in the background while the returning arc is clearer, suggesting departure and return over time without numbers or dates. Household welcome is the narrative, an editorial concept rather than an exact ritual layout. Quiet anticipation, expansive doorway, no banquet.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-63995326-4d96-4ebb-8227-47ec8596c24f.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/receiving-blessings-ajarn.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct household doorway at dawn; multigenerational welcome with modest table and abstract returning clouds. No actual deity, ritual formula, or dated claims."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3459179,
+        "sha256": "22A8B17C25389109FA20EF898B8D930ECC4B52965EA6C04150670130F8BBB2A5"
+      }
+    },
+    {
+      "id": "maoshan-new-year",
+      "brief": "Red clothing and kind greetings at Lunar New Year",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: joyful close eye-level encounter of two neighbours greeting at a street courtyard threshold. One young adult wears a deep red jacket; an older adult wears a rose-and-wine jacket and smiles gently, both using a natural respectful greeting gesture. Warm gold ribbons shaped like gentle sound waves and stylised plum blossoms flow between the faces to evoke kind words, with no speech bubbles or writing. In the background a child hangs a plain unlettered red lantern among budding branches. Bright cream morning sunlight, cobalt ground and wine door, red clothing clearly the hero. No wealth icons, no heaps of coins, no promises, no deity, no altar or dining table. Festive human connection in a strong asymmetrical composition.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-e666138d-14aa-4430-81ec-0407bef5ef30.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/maoshan-new-year.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct close greeting between generations, red clothing and abstract kind-word ribbons; no writing, wealth guarantee or ritual tableau."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3279870,
+        "sha256": "1B34A1D0CAE369C9ED0ECD1E9B572B05A978B94F7202AE30EF2923E5A7B86FD7"
+      }
+    },
+    {
+      "id": "songkran-sihing",
+      "brief": "Songkran water, Buddha imagery and a moving victory banner",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: respectful symbolic Songkran illustration in a generic open pavilion. A small serene gold Thai-style seated Buddha sculpture on a cream pedestal is placed left of centre. From the near left edge only a pair of adult hands tilts a small silver-gold bowl, releasing a delicate ribbon of water gently near the sculpture's shoulder. At right, tall slender poles carry a long rose, gold and cobalt cloth banner whose streamers move gracefully in the breeze, occupying most of the sky. Frangipani flowers and a water basin in the lower foreground; simple wine roof eave at top. No crowd, no water battle, no identifiable temple architecture, no exact Phra Phuttha Sihing likeness, no spells, no weather-protection claim. Art concept about water and cloth symbolism rather than a documentary ritual photograph.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-2fa3444e-63fd-46a8-8f41-f65eea3d91b8.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/songkran-sihing.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct Songkran water and cloth banner composition; respectful generic Thai Buddha figure, no actual venue/Phra Phuttha Sihing claim. No text."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3327046,
+        "sha256": "BFA5C9E1C064336CC36F2DAED33CC4752BCB3522B3F086DE0E598365E5D08BDC"
+      }
+    },
+    {
+      "id": "money-leaks-home",
+      "brief": "Home repairs and expense records are separate observations",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: a practical kitchen vignette framed as two adjacent paper compartments, viewed from waist height. On the left a cobalt sink faucet has a clearly visible small drip landing in a cream catch bowl; a resident points calmly to the fitting while holding an unlettered photo card. On the right, separated by a strong rose wall strip, another household member sorts plain cream receipts and a small stack of gold coins into a shallow tray on a narrow shelf. A closed toolbox rests below the sink, no active DIY dismantling. Wine, rose, gold and cream layers. The composition must keep repair observation and expense records visibly separate; no coins falling from faucet, no magical causation, no money washing down a drain, no fearful expression, no writing. Make a unique two-part domestic narrative.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-ad38136c-4384-489e-84d6-8f0460fd9899.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/money-leaks-home.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct two-compartment domestic scene; repair observation and receipts separated, no magical financial causation. Plain papers and no text."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3338398,
+        "sha256": "B4390780955B691084C60A10CA458BC0C63CA58FAF45930B5655EE97DE6B0126"
+      }
+    },
+    {
+      "id": "desk-reset",
+      "brief": "Organise around the real work being done",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: dramatic overhead view of one lived-in work desk, with a person seated at the lower edge using a pen on an unlettered cream notebook. The active workspace is a clear crescent in the centre. To its left are a few work documents and two tools actually within reach; at top-right, stored objects sit in a shallow wine tray; at bottom-right, a modest separate stack of papers waits for a decision. A cobalt chair, rose desk surface and gold lamp create a rhythmic composition. One small meaningful plant-like keepsake is visible without blocking the work area. Avoid perfectly empty desk, no laptop UI text, no purchasing or product logos. Hands anatomically coherent, no mystic symbols, no altar. Calm practical organisation seen from above.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-1ee7be59-d5d5-46e9-b8eb-10fbe24d2142.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/desk-reset.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Only desk composition in assigned batch, viewed overhead; active work and stored/pending papers have distinct places. No writing or logos, coherent hands."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3292460,
+        "sha256": "3FF0212BA75C17ED738CA7E6A0DC2BEAA0CA8FCCB23CD67E9BFD3EADF5FED854"
+      }
+    },
+    {
+      "id": "shared-dining-space",
+      "brief": "Make room for one meal together",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: warm low eye-level family meal, viewed from the open end of a long oval cream dining table. Four adult family or housemate figures in wine, rose and cobalt clothing take their seats, one carrying a simple dish to share. Table holds just a bowl of rice, vegetables and a teapot with four cups; a small basket of displaced notebooks and household clutter is now stored on a side shelf in the far left background. A visible open aisle and one chair pulled back show comfortable movement. Gold evening light and layered curved arches around the room. Inclusive everyday scene, no grand holiday feast, no ritual offering table, no text. The main story is people reclaiming a common meal and comfortable access.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-6d0d5fea-84fe-4ef7-8e54-9ac3c3955706.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/shared-dining-space.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct shared meal narrative, four people, open aisle and pulled-back chair, clutter on side shelf; no ritual table, lettering or logos."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3126547,
+        "sha256": "044C216E72B9CF6259AE21212EE5A761CCC1C505507EC58EE272F24D399295B1"
+      }
+    },
+    {
+      "id": "tall-building-near-home",
+      "brief": "Observe the changing view and light before consultation",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: view from inside a modest cream-and-rose home through a huge open rectangular window, looking at a new tall cobalt-and-wine building across the street. Afternoon gold sunlight creates a long clear shadow across the courtyard but the mood remains calm. At lower-left, a resident holds a plain phone camera toward the view and a small unlettered notebook under the other arm. At lower-right a small potted shrub and simple balcony rail provide foreground depth. Layered building facade made of paper rectangles, with a few warm window rectangles and no address markings. Convey observation of light, view and scale, not danger or supernatural threat; no menacing faces, arrows, cracks, curses, construction accident or magical cure objects. Strong architectural perspective and window framing.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-be3b48ae-f810-469a-8551-6d1046db2b8d.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/tall-building-near-home.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct architectural window-framed scene; resident records light and new building calmly. No danger claim, magic object, address or readable UI."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3289804,
+        "sha256": "3D17100537A7EF1620D84BAAF13930FCAAEEE224936CB9E421B9124E86A498C7"
+      }
+    },
+    {
+      "id": "guanyin-hong-kong-sites",
+      "brief": "Two distinct Hong Kong settings for Guanyin",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: elegant continuous twin-landscape composition divided by a broad cobalt ribbon of water, showing two clearly distinct settings without a literal map. On the left, a small generic Chinese neighbourhood temple tucked among compact wine-and-rose city buildings, with modest curved eaves and a few quiet pedestrians. On the right, an open cream beach and sweeping blue sea with a dignified white-robed standing Guanyin figure holding a small vase on a lotus pedestal, and further back a separate smaller crowned red-robed Tin Hau figure; make their attributes distinct. A single gold sun spans the upper cream sky. Artistic travel concept, not actual architecture or accurate layout of Hung Hom or Repulse Bay; no tickets, no money or treasury promises, no invented signage, no text. No conflation of the two figures or sites. Panoramic comparison with urban density versus open coast.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-200f7a18-f010-4fce-bef3-7764ec248300.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/guanyin-hong-kong-sites.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct urban/coastal comparison; Guanyin in white with vase and separate Tin Hau in crowned red robes with maritime attribute. Generic invented geography and architecture, no venue-photo claim, no text."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3556944,
+        "sha256": "365C1842721371ADD242233B53C2D3E0F1E1E1601A8C0F437F158F2AC57E8677"
+      }
+    },
+    {
+      "id": "thian-hock-keng-singapore",
+      "brief": "Mazu, a sea crossing and Fujian roof craft",
+      "prompt": "Use case: illustration-story. Asset type: editorial article hero for MUJEEN cultural journal.\nStyle/medium: sophisticated narrative layered cut-paper illustration, sculpted folded and curled paper, visible paper fibres, finely cut edges and dimensional soft shadows. Landscape 3:2 at 1536x1024. MUJEEN palette: deep wine/burgundy, dusty rose, vivid cobalt blue, warm gold and cream; a little muted leaf green when natural.\nBuild a rich, legible composition that reads at small card size. Graceful shapes, tactile paper craft, dignified human figures, warm directional light. Entire image is visibly an artistic interpretation, never a photograph or replica of an actual venue, ritual artifact, identifiable person or historical event.\nNo lettering, no numbers, no calligraphy, no invented talisman script, no logos, no watermarks, no picture border.\nScene: a sweeping maritime migration story in three connected depth layers. Foreground at upper-right is an oversized graceful southern Chinese curved temple roof ridge, decorated with small colourful porcelain-like paper pieces forming an elegant dragon and phoenix motif; it is generic, not a copy of Thian Hock Keng architecture. Middle-ground a traditional Chinese sailing junk with battened cream sails crosses rolling cobalt-and-rose waves from left toward a small welcoming port. In the background, a dignified symbolic Mazu in wine-and-gold imperial-style robes and a simple ceremonial headdress appears calmly within a gold cloud medallion, far above rather than as an actual statue. A few small migrant silhouettes and bundled belongings aboard, no distress. Evoke sea journeys, gratitude and making a home, no ritual performance, no Singapore skyline cliché, no signs or lettering.",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e59c-0b02-7ad2-91c1-7538a3cfe368\\exec-8d7d8ad4-8e5d-4aab-a170-2cdca481a0c0.png",
+      "outputPath": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/article-unique-v19/thian-hock-keng-singapore.png",
+      "qa": {
+        "passed": true,
+        "inspected": true,
+        "notes": "Distinct maritime migration narrative; symbolic Mazu, battened junk sails, dragon/phoenix roof craft. Generic port and roof, no actual temple or ritual reproduction, no text."
+      },
+      "file": {
+        "format": "png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3657116,
+        "sha256": "AFF17B0CAC24C527CEB6D6FCC2EA8395F5D3121521D9C440CDD781D8452B35E7"
+      }
+    }
+  ],
+  "completedCount": 14,
+  "generationCalls": 15,
+  "sourceCatalogs": [
+    "articles-v8.json",
+    "articles-v10.json",
+    "articles-v11.json",
+    "articles-v12.json",
+    "articles-travel-v13.json"
+  ],
+  "batchQA": {
+    "passed": true,
+    "files": 14,
+    "uniqueSHA256": 14,
+    "allLandscape3to2": true,
+    "allPNG": true,
+    "visualReview": "Each output inspected individually. Fourteen distinct topic-specific compositions; no repeated images, lettering, logos or venue-photo claims. Northern Dipper corrected in one revision.",
+    "originalsPreserved": true
+  }
+}

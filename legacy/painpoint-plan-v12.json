@@ -1,0 +1,466 @@
+{
+  "version": 12,
+  "localeOrder": [
+    "th",
+    "en",
+    "zh-Hant"
+  ],
+  "checkedDate": "2026-11-16",
+  "count": 15,
+  "wordBudget": "Keep narrow source-derived facts across all translations within each source limit; original practical exercises separately attributed as MUJEEN editorial.",
+  "omitted": [
+    {
+      "videoId": "z-9MWMa4rb4",
+      "reason": "Heavy unverified disease-causality framing and substantial overlap with tall-building lighting topic; excluded rather than padding count."
+    },
+    {
+      "videoId": "vTuZiY5VlKw",
+      "reason": "Repeats D2IQm4nSWhc negotiation content; supporting alternative, not a second article."
+    }
+  ],
+  "articles": [
+    {
+      "id": "shop-sales-slow",
+      "title": [
+        "ร้านเงียบ ยอดขายไม่เดิน: เริ่มสำรวจร้านจากสามเรื่องที่ อ.แขกพูดถึง",
+        "A quiet shop: three starting points from Ajarn Khaek’s programme",
+        "店舖冷清、銷售停滯：從 Ajarn Khaek 節目的三個觀察點開始"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "finance",
+        "career"
+      ],
+      "image": "shop-v1.webp",
+      "videoId": "9whQiq_QTMs",
+      "sourceTitle": "ยอดขายไม่ปัง! อยากได้กำไร ต้องมี 3 สิ่งนี้!! - อาจารย์แขกมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=9whQiq_QTMs&t=51s",
+      "uploadDate": "20221130",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 51,
+        "endSeconds": 119,
+        "scope": "cleanliness, order and lighting; amulets separately framed as belief"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "online-shop-presence",
+      "title": [
+        "ขายออนไลน์แต่คนไม่หยุดดู: จัดภาพ เสียง และตัวตนให้ชัด",
+        "Selling online but being overlooked: make the presentation clear",
+        "網店乏人留意：整理畫面、聲音與個人特色"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "finance",
+        "career"
+      ],
+      "image": "desk-v4.webp",
+      "videoId": "RkrmvJd7uOs",
+      "sourceTitle": "\"ขายของออนไลน์\" กับ ฮวงจุ้ย  - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=RkrmvJd7uOs&t=91s",
+      "uploadDate": "20220223",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 91,
+        "endSeconds": 133,
+        "scope": "light, sound, dress and recognisable presentation; original programme refers to 2022, not current annual directions"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "money-leaks-home",
+      "title": [
+        "เก็บเงินไม่อยู่: เรื่องจุดชำรุดในบ้านที่ควรแยกจากบัญชีรายจ่าย",
+        "Money seems to slip away: home defects and a clearer expense picture",
+        "總是留不住錢：把家居損壞與收支問題分開整理"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "finance"
+      ],
+      "image": "articles-v8/feng-shui.webp",
+      "videoId": "nX75gXBSfu0",
+      "sourceTitle": "🥵จุดตายของวิชาฮวงจุ้ย เรื่องเงินรั่วไหล : อาจารย์แขกมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=nX75gXBSfu0&t=29s",
+      "uploadDate": "20240815",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 29,
+        "endSeconds": 49,
+        "scope": "sink, stove and bathroom water fittings in source-attributed belief; repairs not savings guarantee"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "debt-home-zones",
+      "title": [
+        "กังวลเรื่องหนี้: อ่านผังหน้าบ้าน กลางบ้าน หลังบ้านอย่างไร",
+        "Worried about debt: reading the front, centre and back of a home",
+        "為債務煩惱：怎樣理解住宅前、中、後區的說法"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "finance"
+      ],
+      "image": "articles-v8/feng-shui.webp",
+      "videoId": "ZtisdeW4ZDg",
+      "sourceTitle": "\"3 ตำแหน่ง\" ฮวงจุ้ยสร้างหนี้ - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZtisdeW4ZDg&t=50s",
+      "uploadDate": "20211013",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 50,
+        "endSeconds": 109,
+        "scope": "source distinguishes zones and discusses rear drainage and centre lighting; do not claim buildings cause debt"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "business-talk-stuck",
+      "title": [
+        "เจรจางานไม่ลงตัว: ตรวจประตูและเตรียมประเด็นคุยให้พร้อม",
+        "Business talks feel stuck: check the setting and prepare the conversation",
+        "商談總談不攏：查看環境，也準備好溝通重點"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "career",
+        "finance"
+      ],
+      "image": "relationships-v3.webp",
+      "videoId": "D2IQm4nSWhc",
+      "sourceTitle": "ฮวงจุ้ย \"เจรจาธุรกิจ\" - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=D2IQm4nSWhc&t=91s",
+      "uploadDate": "20220615",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 91,
+        "endSeconds": 119,
+        "scope": "source connects damaged/noisy doors with negotiation belief; original meeting-agenda practice separate"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "career-stalled",
+      "title": [
+        "งานไม่ก้าวหน้า: เข้าใจข้อเสนอเรื่องวัตถุมงคลและตั้งโจทย์งานให้ตรง",
+        "Career progress feels slow: symbols, expectations and a clear work question",
+        "工作停滯不前：理解信仰物件，也把職場問題說清楚"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "career"
+      ],
+      "image": "desk-v4.webp",
+      "videoId": "Y62YpbDoM0M",
+      "sourceTitle": "เสริมฮวงจุ้ย \"การงานไม่ก้าวหน้า\" - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=Y62YpbDoM0M&t=64s",
+      "uploadDate": "20220309",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 64,
+        "endSeconds": 111,
+        "scope": "three named devotional objects, not MUJEEN equivalents or promotion guarantee"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "desk-reset",
+      "title": [
+        "โต๊ะทำงานรก เริ่มจัดใหม่จากงานที่คุณทำจริง",
+        "A crowded desk: organise around the work you actually do",
+        "書桌雜亂怎樣整理？從實際工作需要出發"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "career"
+      ],
+      "image": "desk-v4.webp",
+      "videoId": "T2f5Lftktpw",
+      "sourceTitle": "ฮวงจุ้ย \"โต๊ะทำงาน\" - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=T2f5Lftktpw&t=63s",
+      "uploadDate": "20220209",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 63,
+        "endSeconds": 100,
+        "scope": "usable work-related items and pen position; clip annual 2022 recommendations not carried forward"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "work-rest-boundary",
+      "title": [
+        "โต๊ะทำงานใกล้เตียง: แยกเวลางานกับเวลาพักในห้องเดียว",
+        "A desk beside the bed: separating work and rest in one room",
+        "書桌就在床邊：同一個房間怎樣分開工作與休息"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "career",
+        "health"
+      ],
+      "image": "desk-v4.webp",
+      "videoId": "5WFVe1GCPl4",
+      "sourceTitle": "\"เหนื่อยหนัก\" โต๊ะทำงานใกล้เตียงนอน - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=5WFVe1GCPl4&t=63s",
+      "uploadDate": "20220928",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 63,
+        "endSeconds": 79,
+        "scope": "active desk versus quiet bed in source framework; partition and light separation at02:03–02:23"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "air-conditioning-care",
+      "title": [
+        "ห้องอยู่ไม่สบาย: แยกเรื่องแอร์ออกจากคำอธิบายฮวงจุ้ย",
+        "An uncomfortable room: air-conditioner care and a feng-shui perspective",
+        "房間住得不舒服：冷氣保養與風水觀點怎樣分開看"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "health"
+      ],
+      "image": "articles-v8/feng-shui.webp",
+      "videoId": "SqAWw_AB6i4",
+      "sourceTitle": "ฮวงจุ้ยกับเครื่องปรับอากาศ  - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=SqAWw_AB6i4&t=193s",
+      "uploadDate": "20210702",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 193,
+        "endSeconds": 210,
+        "scope": "source says check working condition; reject larger-always-better and guaranteed fortune/false fresh-air physics"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "shared-dining-space",
+      "title": [
+        "โต๊ะกินข้าวไม่มีใครอยากนั่ง: คืนพื้นที่ให้มื้อร่วมกัน",
+        "Nobody wants to sit at the dining table: reclaim a shared meal space",
+        "餐桌沒人想坐：把空間還給一起吃飯的時刻"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "relationships",
+        "finance"
+      ],
+      "image": "articles-v10/chinese-new-year-reunion.webp",
+      "videoId": "6ioF1nxEZQQ",
+      "sourceTitle": "ฮวงจุ้ยกับ \"โต๊ะกินข้าว\"  - มันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=6ioF1nxEZQQ&t=123s",
+      "uploadDate": "20220525",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 123,
+        "endSeconds": 157,
+        "scope": "source contrasts calm dining area with traffic by balcony/stairs; omit health-causality claims"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "welcoming-living-room",
+      "title": [
+        "บ้านไม่มีมุมรับแขก: เริ่มจัดพื้นที่ต้อนรับในบ้านเล็ก",
+        "No welcoming corner at home: planning a small reception space",
+        "家裡沒有待客角落：小住宅也能整理接待空間"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "relationships",
+        "career"
+      ],
+      "image": "articles-v8/feng-shui.webp",
+      "videoId": "Jj6gW0kOyLw",
+      "sourceTitle": "ฮวงจุ้ยห้อง(ไม่)รับแขก - รายการมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=Jj6gW0kOyLw&t=60s",
+      "uploadDate": "20210326",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 60,
+        "endSeconds": 75,
+        "scope": "front internal open area termed internal mingtang in source; original route/seat exercise"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "communication-at-home",
+      "title": [
+        "คุยกันไม่เข้าใจ: โทรศัพท์และภาพที่เราเลือกให้เห็นทุกวัน",
+        "Communication feels distant: phones and the images we choose daily",
+        "總是溝通不來：手機與每天映入眼簾的圖像"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "relationships"
+      ],
+      "image": "relationships-v3.webp",
+      "videoId": "cbcV61c0-rw",
+      "sourceTitle": "ฮวงจุ้ยกับการ \"ติดต่อ\"  - รายการมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=cbcV61c0-rw&t=172s",
+      "uploadDate": "20210206",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 172,
+        "endSeconds": 215,
+        "scope": "source discusses meaningful phone image and family photo; no claim wallpaper changes others decisions"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "tall-building-near-home",
+      "title": [
+        "มีตึกสูงขึ้นหน้าบ้าน: เตรียมข้อมูลก่อนปรึกษาฮวงจุ้ย",
+        "A new tall building in front of home: prepare before a consultation",
+        "家門前新建高樓：諮詢風水前先整理哪些資料"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "health",
+        "finance"
+      ],
+      "image": "articles-v8/feng-shui.webp",
+      "videoId": "750qQ_nfb4M",
+      "sourceTitle": "🕋 มีคอนโดสูงมาสร้างหน้าบ้าน ส่งผลยังไงกับเรา : อาจารย์แขกมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=750qQ_nfb4M&t=43s",
+      "uploadDate": "20240323",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 43,
+        "endSeconds": 59,
+        "scope": "speaker recommends maintaining exterior light as belief; omit imaginary collapse measurement as engineering method"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "relationship-space",
+      "title": [
+        "ความสัมพันธ์ติดขัด: อ่านพื้นที่สามส่วนโดยไม่โทษกัน",
+        "Relationships feel strained: read three spaces without blaming each other",
+        "關係卡住了：觀察三處空間，不把問題歸咎對方"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "relationships"
+      ],
+      "image": "relationships-v3.webp",
+      "videoId": "tQu5Lpao4vw",
+      "sourceTitle": "💫เสริมฮวงจุ้ยยังไง ให้ความรักพุ่ง : อาจารย์แขกมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=tQu5Lpao4vw&t=9s",
+      "uploadDate": "20240221",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 9,
+        "endSeconds": 81,
+        "scope": "source maps kitchen to family, bedroom to partner, entry to elder relations; no outcome guarantee"
+      },
+      "status": "authored"
+    },
+    {
+      "id": "front-yard-assessment",
+      "title": [
+        "อยากปรับหน้าบ้าน: ทำไมภาพเดียวจึงยังตอบเรื่องฮวงจุ้ยไม่ครบ",
+        "Want to change the front of your home? Why one photo is not enough",
+        "想改善家門前環境？為何一張照片還不足以判斷風水"
+      ],
+      "category": [
+        "ภูมิปัญญากับชีวิต",
+        "Wisdom for life",
+        "智慧與生活"
+      ],
+      "interestKeys": [
+        "finance",
+        "health"
+      ],
+      "image": "articles-v8/feng-shui.webp",
+      "videoId": "vZxd8l06LVs",
+      "sourceTitle": "💵จัดหน้าบ้านยังไงให้รับทรัพย์ ของแท้ : อาจารย์แขกมันตระสยาม",
+      "sourceUrl": "https://www.youtube.com/watch?v=vZxd8l06LVs&t=8s",
+      "uploadDate": "20240215",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "evidence": {
+        "type": "Thai automatic captions, selected interval read; no audio review",
+        "startSeconds": 8,
+        "endSeconds": 36,
+        "scope": "source requires terrain, orientation, house form and occupants; original consultation-pack preparation"
+      },
+      "status": "authored"
+    }
+  ]
+}

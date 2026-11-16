@@ -1,0 +1,280 @@
+{
+  "version": 10,
+  "checkedAtUTC": "2026-11-16T16:33:12.564322+00:00",
+  "scope": "Read-only feasibility research. No app code, deployment, credentials, paid service or automation was created.",
+  "testMethod": {
+    "originHeader": "https://www.mujeen.com",
+    "authorization": "none",
+    "cookies": "none",
+    "tls": "Validation remained enabled. Windows Invoke-WebRequest succeeded for two hosts whose certificate chain failed in bundled Python.",
+    "browserVerification": "Actual HTTP requests and CORS headers/preflight were checked. No browser-page fetch or Site CSP/integration test was run; these are not connected features.",
+    "gdeltQueryCount": 1,
+    "responseLimits": "GDELT limited to five records/seven days. Other initial reads capped at512KiB; Windows responses were445671 and9430 characters."
+  },
+  "recommendation": {
+    "news": "GDELT is technically usable from a static browser with credentials omitted. Filter relevance and publisher language before displaying titles and source links.",
+    "lottery": "The official GLO latest endpoint works server-side. Static direct fetch fails the observed CORS/preflight check. A same-origin proxy is needed; catalog reuse terms remain a separate unresolved constraint.",
+    "notRecommendedForPrimaryFeed": [
+      "wikimedia-onthisday",
+      "unesco-whc-news",
+      "rayriffy-latest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "glo-official-latest",
+      "official": true,
+      "purpose": "Latest published Thai lottery draw; not a real-time push stream.",
+      "documentation": "https://gdcatalog.glo.or.th/dataset/dataset_c4-9_01/resource/0846af20-af93-498c-91d9-644a885733f7",
+      "catalog": "https://gdcatalog.glo.or.th/dataset/dataset_c4-9_01",
+      "request": {
+        "method": "POST",
+        "url": "https://www.glo.or.th/api/lottery/getLatestLottery",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": ""
+      },
+      "observed": {
+        "status": 200,
+        "preflightStatus": 503,
+        "allowOrigin": null,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "must-revalidate, private, max-age=1800",
+        "drawDate": "2026-11-16",
+        "applicationStatus": true,
+        "statusCode": 200
+      },
+      "browserDirect": false,
+      "needsSameOriginProxy": true,
+      "responseExample": {
+        "status": true,
+        "statusCode": 200,
+        "response": {
+          "date": "2026-11-16",
+          "displayDate": {
+            "date": "16",
+            "month": "11",
+            "year": "2026"
+          },
+          "period": [
+            43,
+            44
+          ],
+          "data": {
+            "first": {
+              "price": "6000000.00",
+              "number": [
+                {
+                  "round": 1,
+                  "value": "645654"
+                }
+              ]
+            }
+          },
+          "youtube_url": "https://www.youtube.com/watch?v=IxqF2feWr64",
+          "pdf_url": "https://api.glo.or.th/utility/file/download/efe8c80a-d006-4b28-b037-87f26772bb4e"
+        }
+      },
+      "otherPrizeKeys": [
+        "second",
+        "third",
+        "fourth",
+        "fifth",
+        "last2",
+        "last3f",
+        "last3b",
+        "near1"
+      ],
+      "parsing": "Preserve number[].value as strings, including leading zeros. Show response.date and fetch time; never substitute an assumed draw date.",
+      "cachePlan": "Respect the private upstream cache directive; do not blindly publish a shared CDN cache. Show dated last-known results on failure.",
+      "license": {
+        "observedCatalogLabel": "Creative Commons Non-Commercial (Any)",
+        "commercialBrandReuseCleared": false,
+        "note": "The label does not establish permission for this branded site. Keep an official outbound result link available while reuse terms are resolved."
+      },
+      "attribution": "Government Lottery Office (GLO), draw date, official result/PDF link.",
+      "officialCheckURL": "https://www.glo.or.th/mission/reward-payment/check-reward",
+      "evidenceFile": "research-public-apis-v10/glo-http-checks.json"
+    },
+    {
+      "id": "gdelt-doc-cultural",
+      "official": true,
+      "provider": "GDELT Project; aggregator, not the original publishers",
+      "documentation": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+      "terms": "https://www.gdeltproject.org/about.html#termsofuse",
+      "request": {
+        "method": "GET",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28festival+OR+museum+OR+heritage+OR+art%29+%28Taiwan+OR+%22Hong+Kong%22%29+sourcelang%3Achinese&mode=artlist&format=json&maxrecords=5&timespan=7d&sort=datedesc",
+        "credentials": "omit"
+      },
+      "testedQuery": "(festival OR museum OR heritage OR art) (Taiwan OR \"Hong Kong\") sourcelang:chinese",
+      "limits": {
+        "maxrecords": 5,
+        "timespan": "7d",
+        "sort": "datedesc"
+      },
+      "observed": {
+        "status": 200,
+        "allowOrigin": "*",
+        "cacheControl": "public, max-age=900",
+        "contentType": "application/json; charset=utf-8",
+        "records": 5
+      },
+      "browserDirect": true,
+      "needsSameOriginProxy": false,
+      "responseShape": {
+        "articles": [
+          {
+            "url": "string",
+            "url_mobile": "string",
+            "title": "original-language string",
+            "seendate": "YYYYMMDDTHHMMSSZ",
+            "socialimage": "URL or empty",
+            "domain": "string",
+            "language": "string",
+            "sourcecountry": "string"
+          }
+        ]
+      },
+      "observedDomains": [
+        "sz.people.com.cn",
+        "newtalk.tw",
+        "news.cnyes.com",
+        "n.yam.com",
+        "singtaousa.com"
+      ],
+      "editorialFinding": "The broad test also returned travel and business items. Results are not already curated cultural news; original Chinese mixes scripts and source-country labels can be imprecise.",
+      "displayPlan": "Use short original or reviewed Traditional Chinese titles, publisher link and GDELT seen time. Filter topic/domain; deduplicate URLs; do not invent article summaries from titles.",
+      "cachePlan": "Cache for at least900 seconds; honor failures/429 and show last successful fetch time.",
+      "rights": "GDELT permits commercial dataset reuse with credit/link. Publisher article/image rights are separate; do not automatically rehost socialimage or article text.",
+      "attribution": "GDELT Project plus each original publisher and article URL.",
+      "evidenceFile": "research-public-apis-v10/initial-http-checks.json"
+    },
+    {
+      "id": "wikimedia-onthisday",
+      "official": true,
+      "provider": "Wikimedia",
+      "documentation": "https://www.mediawiki.org/wiki/Wikifeeds_API",
+      "routeDocumentation": "https://www.mediawiki.org/wiki/Core_Platform_Team/Initiative/API_Gateway/Documentation_Plan",
+      "request": {
+        "method": "GET",
+        "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/11/16",
+        "credentials": "omit"
+      },
+      "observed": {
+        "status": 200,
+        "allowOrigin": "*",
+        "cacheControl": "max-age=60, s-maxage=300",
+        "etagPresent": true,
+        "eventCount": 54
+      },
+      "browserDirect": true,
+      "needsSameOriginProxy": false,
+      "responseShape": {
+        "events": [
+          {
+            "text": "string",
+            "year": "integer",
+            "pages": [
+              {
+                "title": "string",
+                "content_urls": {
+                  "desktop": {
+                    "page": "URL"
+                  }
+                },
+                "extract": "string",
+                "thumbnail": {
+                  "source": "URL"
+                },
+                "lang": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "limitations": "Historical On This Day, not current news. Only English was tested; Traditional Chinese support was not established. Official docs schedule gradual deprecation fromJuly2026.",
+      "reuse": {
+        "documentation": "https://www.mediawiki.org/wiki/Wikimedia_APIs/Content_reuse",
+        "text": "Generally CC BY-SA4.0: credit title/authors/source/license and indicate translations. Check individual pages and image licenses."
+      },
+      "decision": "Technically available but unsuitable as the primary new cultural-news feed; deprecation and language constraints remain.",
+      "evidenceFile": "research-public-apis-v10/windows-tls-checks.json"
+    },
+    {
+      "id": "unesco-whc-news",
+      "official": true,
+      "documentationAndTerms": "https://whc.unesco.org/en/syndication",
+      "request": {
+        "method": "GET",
+        "url": "https://whc.unesco.org/en/news/rss/"
+      },
+      "observed": {
+        "status": 200,
+        "allowOrigin": null,
+        "contentType": "text/xml; charset=UTF-8",
+        "cacheControl": "public, max-age=0",
+        "items": 10
+      },
+      "browserDirect": false,
+      "needsSameOriginProxy": true,
+      "responseShape": {
+        "rss": {
+          "channel": {
+            "title": "string",
+            "link": "URL",
+            "lastBuildDate": "date",
+            "item": [
+              {
+                "title": "string",
+                "description": "HTML",
+                "link": "URL",
+                "author": "string",
+                "pubDate": "date"
+              }
+            ]
+          }
+        }
+      },
+      "license": "WHC syndication terms require written authorization, restrict changes, and specify source/item links plus copyright notice. A proxy does not resolve these reuse limits.",
+      "decision": "Use an outbound World Heritage news link; do not auto-syndicate into this branded site without the required rights.",
+      "evidenceFile": "research-public-apis-v10/windows-tls-checks.json"
+    },
+    {
+      "id": "rayriffy-latest",
+      "official": false,
+      "documentation": "https://github.com/rayriffy/thai-lotto-api",
+      "licenseSource": "https://github.com/rayriffy/thai-lotto-api/blob/main/LICENSE",
+      "request": {
+        "method": "GET",
+        "url": "https://lotto.api.rayriffy.com/latest"
+      },
+      "observed": {
+        "status": null,
+        "error": "DNS resolution failed in this environment; HTTP/CORS/cache could not be checked."
+      },
+      "browserDirect": null,
+      "needsSameOriginProxy": null,
+      "documentedShape": {
+        "status": "string",
+        "response": {
+          "date": "Thai date string",
+          "endpoint": "source URL",
+          "prizes": "array",
+          "runningNumbers": "array"
+        }
+      },
+      "provenance": "The maintainer documents scraping Sanook; this is not GLO. Repository archived on2026-05-17.",
+      "license": "MIT covers the software, not a blanket license to Sanook content.",
+      "decision": "Do not activate this unreachable community endpoint or label it official.",
+      "evidenceFile": "research-public-apis-v10/initial-http-checks.json"
+    }
+  ],
+  "implementationBoundaries": [
+    "Retain source status, draw/publication/seen dates, and last successful fetch time; latest available is not equivalent to a live stream.",
+    "A successful server request does not prove browser connectivity. Finish same-origin proxy/CSP/browser testing in the owner implementation.",
+    "Use Traditional Chinese interface copy for Hong Kong/Taiwan; do not claim the APIs provide ready-reviewed three-language translations.",
+    "Do not mix lottery results into ritual efficacy, predictions, investment or purchasing claims."
+  ]
+}

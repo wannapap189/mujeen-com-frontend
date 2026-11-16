@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "batch": "cards-b-v18",
+  "tool": "built-in image_gen",
+  "generatedFor": "MUJEEN",
+  "referenceImages": [
+    "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/dist/assets/collection-v10/sihuhata.webp",
+    "C:/Users/User/.codex/generated_images/01a1dff9-4987-7df2-b390-14c3977124a8/exec-c8218a24-48bd-4e33-8172-fc61c43650ad.png"
+  ],
+  "requirements": {
+    "aspectRatio": "3:4",
+    "eyes": "5: 1+2+2",
+    "ears": "4: 2 per side",
+    "hairBuns": 3,
+    "text": false,
+    "fullBody": true
+  },
+  "cards": [
+    {
+      "id": "07",
+      "name": "Chariot",
+      "prompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. THE CHARIOT: retain Sihuhata on a stylized chariot. Add the essential two contrasting sphinxes at the front, one cobalt-dark and one cream-light, calm seated mythical creatures facing forward. Put the protagonist beneath a rectangular chariot canopy decorated with gold stars, supported by four posts. The chariot, two sphinxes and star canopy must all be immediately recognizable, with a distant city and path behind. Character stands upright on the open platform, crown-like star motif above but all three buns visible; one hand holds a simple upright gold sceptre. Keep the face fully visible and body readable through the open chariot front. No wheel or animal obscures the head. The two sphinxes are symbols, not attacking. IMPORTANT: no text or numerals on canopy, chariot or creatures.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-47d2588d-c4c5-426a-bb6f-14bb2d22d6aa.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-07-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-07.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 3231855,
+      "sha256": "ff69fd4ca19b6035f3ac7e93640e226695fc5eb947eb32d3a93ffcb3a55c50b6",
+      "verifiedAt": "2026-11-16T18:12:02.442616+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "Chariot, contrasting two sphinxes, star canopy, sceptre, distant city",
+        "targetedFixNeeded": false
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-d42f33c0-efe8-4acb-8487-b08306ab2a78.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "07",
+          "name": "Chariot",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Sihuhata stands in an open low stylized paper chariot, moving with calm purposeful direction along a winding cream path. Both little feet remain visible on the open platform, the chariot front does not obscure the body. One hand lightly holds the chariot rail and the other points toward a small gold star on the horizon. Paper wheels, cobalt hills and pink flowing clouds express forward movement. No animal team is needed.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-d42f33c0-efe8-4acb-8487-b08306ab2a78.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-07.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-07.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3113620,
+          "sha256": "813823058f115fd0dc09e92225a71a0c8f8f51cd60b1e7b0f01c03f140314059",
+          "verifiedAt": "2026-11-16T17:49:16.472311+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Open chariot and forward path, no gambling props",
+            "targetedFixNeeded": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Strength",
+      "prompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. STRENGTH: show Sihuhata calmly and gently touching the jaws/mane of a full golden paper lion beside the figure, as the classic Strength composition, with no aggression and no wrestling. Add a distinct gold infinity symbol floating above the character's three hair buns, separated from the halo. Both Sihuhata and the lion have visible full bodies on a pink-and-cream meadow, distant cobalt mountains. A garland of small paper flowers may link the composition. The lion is a real full-bodied stylized lion rather than a little toy held in the arms. The character's hands demonstrate gentleness. Keep exactly five protagonist eyes and four ears.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-ba2376cf-7075-49d0-b563-39c9f5d0cbad.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-08-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-08.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 3188629,
+      "sha256": "b67a7e3ab2747918b42a66bc84608eb0a0f8deb84223de88d49ae0ee3afd0b6d",
+      "verifiedAt": "2026-11-16T18:13:31.317749+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "Gentle contact with full-bodied lion, infinity symbol, flower meadow",
+        "targetedFixNeeded": false
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-7bafeab2-9127-48ba-ae87-d9e99e881fe6.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "08",
+          "name": "Strength",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Sihuhata stands gently and steadily, full body visible, cradling a small soft lion-like folded-paper motif against the torso. The friendly lion motif is a simple decorative paper shape with a golden mane; no aggression, wrestling or violence. The protagonist's five-eye face and four ears are entirely clear. Pink leaves and an airy gold paper halo give a compassionate, patient feeling.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-7bafeab2-9127-48ba-ae87-d9e99e881fe6.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-08.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-08.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3132086,
+          "sha256": "7560f06851c266a2f4e74d1e1ddd4ddd05122a995679b82861d4d7fdac82423c",
+          "verifiedAt": "2026-11-16T17:51:23.016410+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Gentle stable standing pose holding a small soft paper lion, no aggression",
+            "targetedFixNeeded": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "Hermit",
+      "prompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. THE HERMIT: show Sihuhata alone on a quiet snowy/cream mountain summit in the classic Hermit composition, holding a glowing lantern with a small gold six-pointed star clearly inside it in one hand and a long upright plain staff in the other. Use a standing quiet contemplative pose with both feet on the summit; preserve friendly face and red bib. The staff must be separate and clearly visible, not lost among clouds. Deep cobalt sky with sparse subdued background; the lantern is the focal light. Keep all five eyes and four ears clear, no hat covering the hair buns.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-cd66e803-0204-4f88-8cca-bb9c9c2fcd89.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-09-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-09.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 3152682,
+      "sha256": "9c1062b7be28c62f9750b4ecaa048fea63344765b5e748c63cc3de9e688fd58e",
+      "verifiedAt": "2026-11-16T18:14:52.354481+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "Lantern with six-pointed star, upright staff, quiet mountain summit",
+        "targetedFixNeeded": false
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-6abcde3a-79dc-4ddf-bdac-dd96eabccc3a.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "09",
+          "name": "Hermit",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Sihuhata sits contemplatively on a low cream paper rock, full body and both feet visible. One hand holds a small warm golden lantern away from the face; the other rests calmly on a knee. Deep cobalt night sky, a narrow distant mountain path, subtle burgundy and pink paper clouds. Quiet introspection, soft warm lantern light, minimal background symbols.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-6abcde3a-79dc-4ddf-bdac-dd96eabccc3a.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-09.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-09.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3186842,
+          "sha256": "d1348f637ec0fcdcbb92256845b8138d9b81456452f65b62b24fbe640b6b0160",
+          "verifiedAt": "2026-11-16T17:56:48.950551+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Contemplative seated lantern scene with full figure, both feet visible",
+            "targetedFixNeeded": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Wheel of Fortune",
+      "prompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. WHEEL OF FORTUNE: place a large upright golden wheel at the center with four simple cardinal divisions and ornamental spokes, NO letters or numbers. Sihuhata stands beside and slightly behind the wheel as the central guardian, full head and body readable without covering the wheel. In the FOUR CORNERS, add four small recognizable winged paper creatures on clouds: upper-left winged human/angel, upper-right winged eagle, lower-left winged bull, lower-right winged lion. Each may hold a blank open cream book with absolutely no marks. The four corner beings must be distinct from the protagonist and small. Add subtle snake-like ribbon on one side of the wheel and a calm sphinx above the rim if room allows, in a faithful classic symbolic arrangement. Do not make roulette or casino imagery. Keep the required five-eye/four-ear Sihuhata anatomy.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-cfe3a268-3e14-4c4a-b484-016a2652b61a.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-10-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-10.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 3411075,
+      "sha256": "e4f812ad6672fd72684ae3b017443d7af46dc49f4935418a8f8ff28cd11a3b17",
+      "verifiedAt": "2026-11-16T18:16:34.707470+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "Wheel, four winged corner beings with blank books, sphinx above and snake beside",
+        "targetedFixNeeded": false
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-0a83101c-74d3-4852-ac6c-5dd8fec1b769.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "10",
+          "name": "Wheel of Fortune",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Sihuhata stands full-body beside a large elegant vertical paper wheel on a simple stand, one hand gently touching its rim. The wheel has alternating wine, gold, cream and cobalt petal-like spokes, no letters, numbers, zodiac writing, playing cards or roulette details. Surrounding paper leaves suggest changing seasons and cycles. Keep the full figure and both feet visible independently of the wheel.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-0a83101c-74d3-4852-ac6c-5dd8fec1b769.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-10.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-10.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3250479,
+          "sha256": "650227c50bfdef68ee5e5e25cec47cf60a50e8a2550d9734a12ade29cf53b8ff",
+          "verifiedAt": "2026-11-16T17:59:27.043470+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Standing beside a petal-spoked paper wheel and seasonal leaves, no roulette markings",
+            "targetedFixNeeded": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Justice",
+      "prompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. JUSTICE: seat Sihuhata frontally on a simple throne between two vertical columns, with a wine curtain behind. In one hand hold a clearly visible UPRIGHT STRAIGHT SWORD pointing to the sky, and in the other hold balanced scales with two equal empty cream bowls. Both symbols must be large and unobscured, not a double-handed scale. The sword is a ceremonial symbolic object, no attack, blood or violence. Both small feet visible below the red bib, all five eyes and four ears unobscured. Keep the classic symmetrical Justice composition, with enough space around sword tip and scale bowls. No letters or crest writing.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-9afcd08a-ad99-44cb-91eb-b880823bf1a3.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-11-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-11.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 3049541,
+      "sha256": "64ae77e549f0fc960eeee41c970da71b34882cf1370abdab5a8d088dd0b2252d",
+      "verifiedAt": "2026-11-16T18:18:07.985847+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "Upright sword and balanced scales in separate hands, throne, columns and curtain",
+        "targetedFixNeeded": false
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-68a99aae-8d4e-4497-a410-47bb4abf2a71.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "11",
+          "name": "Justice",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Sihuhata stands centered in a balanced frontal pose, full body visible, holding a simple gold paper balance scale with two equal empty cream bowls at the same height. The scale is held away from the face and does not obscure any eyes or ears. Symmetrical burgundy arches, cobalt inset panels and quiet pink leaves suggest fairness and thoughtful balance. No weapon.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-68a99aae-8d4e-4497-a410-47bb4abf2a71.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-11.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-11.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3153168,
+          "sha256": "c23094b47c84b7ba10f4417fbfa0ad4b3f32c9c5958a852b9d52813e30c62ad6",
+          "verifiedAt": "2026-11-16T18:02:07.297818+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Centered standing figure holding balanced scales with equal empty bowls, no weapon",
+            "targetedFixNeeded": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Hanged Man",
+      "prompt": "Use case: illustration-story. Make ONE TARGETED CORRECTION to this MUJEEN Hanged Man tarot artwork: replace the current two outer vertical tree trunks / H-shaped gallows frame with ONE CENTRAL LIVING TREE TRUNK behind the character, with a single horizontal upper branch, to form a clear uppercase-T-shaped tree silhouette. Remove both outer vertical support trunks completely. The horizontal beam should remain at the same height and be supported by one central trunk running behind the character and down to the ground, with a small visible root base centrally below the halo. Do not add writing: the reference to a T means tree shape only. Preserve EVERYTHING ELSE as closely as possible: Sihuhata hangs comfortably upside down by one ankle, other leg bent in a figure-four, hands peacefully behind the back, gold halo, exactly FIVE black eyes in 1+2+2 arrangement relative to the inverted face, exactly FOUR ears two each side, exactly THREE burgundy hair buns, peach skin, red bib and gold cuffs, both feet visible, same face and proportions, full body inside the portrait 3:4 canvas. Maintain the layered paper-cut MUJEEN texture and wine/pink/cobalt/gold/cream colors, no text/logos/numbers, no injury or distress.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-4b06be78-cfb1-4f1a-b325-ac421dc24cd9.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-12-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-12.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 2864899,
+      "sha256": "bf6713cf76b670bede040eb908e2e69c6d88250fbfc52f99b27ab6bd2cacfb34",
+      "verifiedAt": "2026-11-16T18:21:13.674236+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "Inverted one-ankle suspension on T-shaped living tree, bent other leg, hands behind, calm halo",
+        "targetedFixNeeded": false,
+        "targetedFixApplied": "Replaced two outer tree trunks with one central T-shaped tree trunk; final passes"
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-28973ad2-4da5-48d3-a495-004ff3c63692.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "12",
+          "name": "Hanged Man",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Interpret new perspective safely: Sihuhata sits sideways on a low burgundy paper bench, knees angled sideways but face turned near-front so all five black eyes and four ears remain clearly visible. Both feet visible. The character thoughtfully looks toward a single upside-down gold paper leaf suspended by its stem from a curved branch. The character is never hanging, tied or restrained. Inverted leaf and flowing pink shapes convey a changed point of view.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-0c6d3cfc-d02a-48b4-a3f2-46ce0f55c93a.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-12.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-12.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3335115,
+          "sha256": "55ce3d4d4c22955f48e069caad1ee8d1b5348ff6963945130f5addf0bd77e4b3",
+          "verifiedAt": "2026-11-16T18:04:44.241970+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Safely seated sideways looking at a suspended inverted leaf; no restraint",
+            "targetedFixNeeded": false
+          }
+        }
+      ],
+      "revisionRequestPrompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. THE HANGED MAN: replace the seated bench and hanging leaf with the calm CLASSIC HANGED MAN composition. A living T-shaped wooden paper tree/beam frames Sihuhata, who hangs upside down by ONE ankle in a loose gold cloth loop. The other knee is bent sideways so the legs make a figure-four shape. Hands are held peacefully behind the back. Face is relaxed and smiling with a luminous circular gold halo around the upside-down head. This is symbolic, comfortable, voluntary-looking suspension, no injury, no neck rope, no distress, no violence. The entire upside-down full body, both feet, three burgundy hair buns, all exactly five black eyes and four ears remain inside the card and easy to count relative to the inverted face. Use layered pink landscape and cobalt sky. Absolutely no secondary hanging person, no seated bench, no leaf as substitute for the pose.",
+      "revisionAttempts": [
+        {
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-28973ad2-4da5-48d3-a495-004ff3c63692.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-12-r2-attempt-1.png",
+          "accepted": false,
+          "reason": "Tree has two vertical outer trunks instead of one central T-shaped trunk; anatomy and pose pass."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Death / Transition",
+      "prompt": "Use case: illustration-story. Revise this existing MUJEEN tarot illustration into a much more faithful CLASSIC RIDER-WAITE Major Arcana composition, while replacing the principal human figure with this same adorable friendly peach Sihuhata. Keep the exact handmade layered cut-paper relief style, paper fibers, wine burgundy/blush pink/cobalt/gold/cream palette and portrait exact 3:4 canvas. Mandatory protagonist identity: exactly FIVE black eyes arranged 1 upper central + 2 middle + 2 lower relative to the face; exactly FOUR ears, two separate ears each side; exactly THREE burgundy hair buns; red bib with gold trim and gold cuffs. Keep the face frontal enough to count all eyes and ears, with friendly calm expression. Entire head-to-feet protagonist inside the image, no cropping. Preserve the established character design. Show a complete composition with readable classical tarot symbols; simplify background ornament enough to keep those symbols distinct. No text, letters, numbers, logos, writing, watermark or faux script anywhere. No gambling props. This must be an illustration rather than a photograph. DEATH / TRANSITION: create the recognizable classic Death card composition with the friendly peach Sihuhata as the RIDER on a WHITE PAPER HORSE, replacing the skeleton completely. The horse is full-bodied and calm, moving toward the right, viewed in a slightly three-quarter profile. Sihuhata carries an upright dark wine banner bearing ONE LARGE WHITE FIVE-PETAL FLOWER, no text. A warm gold sun rises between two distant cobalt towers near the right horizon, with a soft flowing river and scattered fallen burgundy leaves leading toward a fresh sprout. Keep the entire rider and horse inside the image; make the rider's body/peach feet clear without cropping. Five black eyes, four ears and three burgundy buns remain fully visible. Theme is peaceful transition and renewal. No skeletons, skulls, bodies, injury, fallen victims, gore, or weapons.",
+      "status": "verified",
+      "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-a30e7dc8-506e-4a76-a1e0-4ccc7dbacdb0.png",
+      "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-13-r2.png",
+      "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-13.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "bytes": 3126473,
+      "sha256": "ae0813025011d3c9bfa179a98d792f4a817567c4d76abb3cb50cc67546259192",
+      "verifiedAt": "2026-11-16T18:22:54.605947+00:00",
+      "visualQA": {
+        "fiveEyes1Plus2Plus2": true,
+        "fourEarsTwoPerSide": true,
+        "threeHairBuns": true,
+        "fullBody": true,
+        "noTextOrLogo": true,
+        "classicSymbols": "White horse, wine banner with white five-petal flower, rising sun between two towers, river",
+        "targetedFixNeeded": false,
+        "poseNote": "Classic side-view rider: entire rider is within frame, far leg naturally occluded by horse; face anatomy fully visible"
+      },
+      "revision": 2,
+      "referencedImagePaths": [
+        "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-e9b9c98f-b5da-40f3-9616-3887575b09b7.png"
+      ],
+      "previousVersions": [
+        {
+          "id": "13",
+          "name": "Death / Transition",
+          "prompt": "Use case: illustration-story. Asset: a premium MUJEEN Major Arcana tarot illustration, one complete portrait card artwork in an exact 3:4 canvas. Input image 1 is CHARACTER IDENTITY only: a friendly peach Sihuhata. Input image 2 is the APPROVED ART STYLE and character design: rich handmade layered cut-paper relief, softly raised paper edges, tactile fibers, wine burgundy, blush pink, cobalt, warm gold and cream. Create a distinct new scene, not a copy of the reference pose. Anatomy is mandatory and must be easy to count: exactly FIVE black eyes on the peach face arranged as ONE upper central forehead eye + TWO middle eyes + TWO lower eyes; exactly FOUR ears with TWO clearly separated ears on each side of the head. Exactly THREE burgundy hair buns, a friendly gentle expression, red bib with gold trim, gold wrist/arm cuffs, small peach hands and feet. Show the entire protagonist from all three hair buns to both feet, with breathing room around every edge. Keep face mostly frontal so all five eyes and all four ears remain visible. Match the adorable rounded build and paper craft identity of image 2. Ornamental layered arch and elegant paper landscape, uncluttered with a clear silhouette. The scene must convey the named Major Arcana symbolism. No text of any kind: no letters, words, numbers, logos, script, seals, watermark or faux writing. No playing cards, dice, roulette, gambling objects, money or real photograph texture. No extra eyes or extra ears on the protagonist. Use a quiet lower margin for the site to overlay the exact brand label later, but do not draw a label or text. Scene: Interpret transition as renewal: full-body Sihuhata walks gently from a small area of fallen burgundy and gold paper leaves toward one fresh cream-and-pink sprout. The body steps diagonally but face remains nearly frontal, all five black eyes and four ears visible. One hand softly gestures toward the sprout. Behind, muted cobalt dusk opens into warm cream light. No skeleton, skull, corpse, weapon, injury or gore.",
+          "status": "verified",
+          "originalPath": "C:\\Users\\User\\.codex\\generated_images\\01a1e50c-9705-7e31-ac52-23803e7ddb66\\exec-e9b9c98f-b5da-40f3-9616-3887575b09b7.png",
+          "privateOriginal": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\.sites-local\\generated-originals-cards-v18\\card-13.png",
+          "projectPath": "C:\\Users\\User\\Documents\\ChatGPT\\mujeen.co.th\\mujeen-com-design\\dist\\assets\\cards-v18\\card-13.png",
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "mode": "RGB",
+          "bytes": 3126371,
+          "sha256": "1485a1fe782e85a85dd15317c2c8c0380a703cbb10f3a96c860ca395ebc4e8be",
+          "verifiedAt": "2026-11-16T18:06:57.369641+00:00",
+          "visualQA": {
+            "fiveEyes1Plus2Plus2": true,
+            "fourEarsTwoPerSide": true,
+            "threeHairBuns": true,
+            "fullBodyBothFeet": true,
+            "noTextOrLogo": true,
+            "scene": "Walking from fallen leaves toward a fresh sprout; renewal without gore",
+            "targetedFixNeeded": false
+          }
+        }
+      ]
+    }
+  ],
+  "status": "complete",
+  "completedAt": "2026-11-16T18:22:55.757472+00:00",
+  "builtInImageGenCalls": 15,
+  "latestBrief": "Classic Rider-Waite core composition and symbols with Sihuhata protagonist"
+}

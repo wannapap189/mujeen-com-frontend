@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="wrap section"><h1>404 · MUJEEN</h1><p>ไม่พบหน้านี้ · Page not found · 未找到页面</p><a className="button" href="/">กลับหน้าแรก · Home · 首页</a></main>;}

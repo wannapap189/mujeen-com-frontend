@@ -1,0 +1,403 @@
+{
+  "version": 9,
+  "checkedDate": "2026-11-16",
+  "localeOrder": [
+    "th",
+    "en",
+    "zh-Hans"
+  ],
+  "scope": "Internal editorial source ledger. Public copy is in summary arrays; provenance and limits are for editors.",
+  "method": "Three core videos were fetched from public YouTube without cookies/login via the existing yt-dlp executable. Only metadata and Thai automatic captions were downloaded, not video or audio. Other entries use existing official-channel metadata in the shared workspace.",
+  "rights": "Public accessibility confirms a source, not a separate licence to re-edit or re-upload audiovisual footage. Link or embed the original unless the owner supplies applicable reuse permission.",
+  "items": [
+    {
+      "id": "sihuhata-ajarn-khaek",
+      "videoId": "6y6YkaTsCas",
+      "originalTitle": "รายการมันตระสยาม - 4 หู 5 ตา \"เทพเจ้าแห่งโชคลาภและการพนัน\"",
+      "summary": [
+        "จากรูปลักษณ์กุมารจีนถึงแนวคิดสี่หูห้าตา ชวนชมคำอธิบายของ อ.แขกในคลิปต้นทาง",
+        "Explore Ajarn Khaek’s design explanation for Sihuhata in the original programme.",
+        "从原节目了解阿赞 Khaek 对四耳五眼造型的说明。"
+      ],
+      "url": "https://www.youtube.com/watch?v=6y6YkaTsCas",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2020-11-14",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 2145,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/research-ajarn-v9/6y6YkaTsCas.info.json",
+        "metadataFetchedThisPass": true,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": true,
+        "transcriptType": "youtube_automatic_captions",
+        "transcriptFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/research-ajarn-v9/6y6YkaTsCas.th.vtt",
+        "reviewedScope": "Only the listed subtitle intervals were read.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [
+        {
+          "start": 1217,
+          "end": 1258,
+          "note": "Maoshan and a Chinese child-like form; luck discussed as belief.",
+          "url": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1217s",
+          "basis": "Thai automatic captions read during this pass; cross-checked against prior research notes."
+        },
+        {
+          "start": 1445,
+          "end": 1485,
+          "note": "Tail design, Angada and negotiation symbolism; ASR terminology is imperfect.",
+          "url": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1445s",
+          "basis": "Thai automatic captions read during this pass; cross-checked against prior research notes."
+        }
+      ],
+      "publicationUse": "Use the short editorial summary and a link/embed to the source. Attribute beliefs to the programme; do not present them as verified effects.",
+      "limits": [
+        "Automatic captions contain recognition errors; no direct quotation or uncertain mantra/yantra term is approved.",
+        "A historic edition is not evidence for MUJEEN edition materials, manufacturing quantities, ritual equivalence, price or certification.",
+        "No promised financial, gambling, health or relationship result."
+      ]
+    },
+    {
+      "id": "facai-ajarn-khaek",
+      "videoId": "rcsrztMTV84",
+      "originalTitle": "รายการมันตระสยาม -โป่งข่ามและกุมารฟาไฉไท่จื้อ",
+      "summary": [
+        "รู้จักกุมารฟาไฉผ่านช่วงที่ อ.แขกแนะนำกุมารเทพในรายการมันตระสยาม",
+        "Meet Kuman Fa Cai through Ajarn Khaek’s introduction in the original programme.",
+        "通过原节目中阿赞 Khaek 的介绍认识 Kuman Fa Cai。"
+      ],
+      "url": "https://www.youtube.com/watch?v=rcsrztMTV84",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2020-09-26",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 2610,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/research-ajarn-v9/rcsrztMTV84.info.json",
+        "metadataFetchedThisPass": true,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": true,
+        "transcriptType": "youtube_automatic_captions",
+        "transcriptFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/research-ajarn-v9/rcsrztMTV84.th.vtt",
+        "reviewedScope": "Only the listed subtitle intervals were read.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [
+        {
+          "start": 1743,
+          "end": 1763,
+          "note": "Introduction as a divine child; automatic captions misspell the name.",
+          "url": "https://www.youtube.com/watch?v=rcsrztMTV84&t=1743s",
+          "basis": "Thai automatic captions read during this pass; cross-checked against prior research notes."
+        },
+        {
+          "start": 1877,
+          "end": 1886,
+          "note": "Luck-related belief; no specific customer-attraction claim established.",
+          "url": "https://www.youtube.com/watch?v=rcsrztMTV84&t=1877s",
+          "basis": "Thai automatic captions read during this pass; cross-checked against prior research notes."
+        }
+      ],
+      "publicationUse": "Use the short editorial summary and a link/embed to the source. Attribute beliefs to the programme; do not present them as verified effects.",
+      "limits": [
+        "Automatic captions contain recognition errors; no direct quotation or uncertain mantra/yantra term is approved.",
+        "A historic edition is not evidence for MUJEEN edition materials, manufacturing quantities, ritual equivalence, price or certification.",
+        "No promised financial, gambling, health or relationship result."
+      ]
+    },
+    {
+      "id": "immortal-ajarn-khaek",
+      "videoId": "5309xqyYIl8",
+      "originalTitle": "ยุคนี้..ดวงต้องแข็ง \"เซียนพนัน\" รุ่น 1 - อาจารย์แขกมันตระสยาม",
+      "summary": [
+        "เปิดเรื่องเซียนพนันรุ่น 1 จากแนวคิดที่อธิบายไว้ในรายการของ อ.แขก",
+        "Explore the first Sian Phanan edition through Ajarn Khaek’s original programme.",
+        "通过阿赞 Khaek 的原节目认识首版 Sian Phanan。"
+      ],
+      "url": "https://www.youtube.com/watch?v=5309xqyYIl8",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2024-09-14",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 1688,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/research-ajarn-v9/5309xqyYIl8.info.json",
+        "metadataFetchedThisPass": true,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": true,
+        "transcriptType": "youtube_automatic_captions",
+        "transcriptFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/mujeen-com-design/research-ajarn-v9/5309xqyYIl8.th.vtt",
+        "reviewedScope": "Only the listed subtitle intervals were read.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [
+        {
+          "start": 556,
+          "end": 604,
+          "note": "First-edition discussion; beliefs and edition-specific construction must not become MUJEEN specifications.",
+          "url": "https://www.youtube.com/watch?v=5309xqyYIl8&t=556s",
+          "basis": "Thai automatic captions read during this pass; cross-checked against prior research notes."
+        }
+      ],
+      "publicationUse": "Use the short editorial summary and a link/embed to the source. Attribute beliefs to the programme; do not present them as verified effects.",
+      "limits": [
+        "Automatic captions contain recognition errors; no direct quotation or uncertain mantra/yantra term is approved.",
+        "A historic edition is not evidence for MUJEEN edition materials, manufacturing quantities, ritual equivalence, price or certification.",
+        "No promised financial, gambling, health or relationship result."
+      ]
+    },
+    {
+      "id": "brahma-thongchai-casting",
+      "videoId": "6jIu8uhVRf4",
+      "originalTitle": "พิธีเททองหล่อ \"องค์พระพรหมธงชัย\" ยกดวงวิชามหาปัญญา - อาจารย์แขกมันตระสยาม",
+      "summary": [
+        "บันทึกจากช่องมันตระสยามในหัวข้อพิธีเททองหล่อองค์พระพรหมธงชัย",
+        "A Muntra Siam archive video titled around the casting of Phra Phrom Thongchai.",
+        "曼特拉暹罗频道关于 Phra Phrom Thongchai 铸造仪式的影像资料。"
+      ],
+      "url": "https://www.youtube.com/watch?v=6jIu8uhVRf4",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2025-04-25",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 1045,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/ritual-research/brahma-casting.info.json",
+        "metadataFetchedThisPass": false,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": true,
+        "transcriptType": "not_reviewed",
+        "transcriptFile": null,
+        "reviewedScope": "Only title, description and channel metadata were checked.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [],
+      "publicationUse": "Use as a clearly titled archive link or embed. Do not infer spoken teachings or detailed ritual steps from the title.",
+      "limits": [
+        "Title/description evidence only; no transcript-based teaching is established.",
+        "Upload date is not independently verified as the ceremony date.",
+        "No current booking availability is implied."
+      ]
+    },
+    {
+      "id": "phra-lak-wai-khru-2025",
+      "videoId": "UbIZIc0iQ7M",
+      "originalTitle": "พิธีครอบเศียรโบราณ \"วิชาพระลักษณ์หน้าทอง\" ไหว้ครู 2568 - อาจารย์แขกมันตระสยาม",
+      "summary": [
+        "ชมคลิปต้นทางหัวข้อพิธีพระลักษณ์หน้าทองในงานไหว้ครู 2568",
+        "Watch the source video titled Phra Lak Na Thong at Wai Khru 2568.",
+        "观看标题注明为 2568 年 Wai Khru 的 Phra Lak Na Thong 原视频。"
+      ],
+      "url": "https://www.youtube.com/watch?v=UbIZIc0iQ7M",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2025-08-19",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 773,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/ritual-research/phra-lak-2025.info.json",
+        "metadataFetchedThisPass": false,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": false,
+        "transcriptType": "not_reviewed",
+        "transcriptFile": null,
+        "reviewedScope": "Only title, description and channel metadata were checked.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [],
+      "publicationUse": "Use as a clearly titled archive link or embed. Do not infer spoken teachings or detailed ritual steps from the title.",
+      "limits": [
+        "Title/description evidence only; no transcript-based teaching is established.",
+        "Upload date is not independently verified as the ceremony date.",
+        "No current booking availability is implied."
+      ]
+    },
+    {
+      "id": "upakut-eye-opening",
+      "videoId": "965hhdX5D-4",
+      "originalTitle": "พิธีสมโภช - เบิกเนตร - ประจุหัวใจ \"พระขีณาสพอุปคุตมันตระสยาม\" - อาจารย์แขกมันตระสยาม",
+      "summary": [
+        "คลิปทางการในหัวข้อพิธีสมโภช เบิกเนตร และประจุหัวใจพระอุปคุตมันตระสยาม",
+        "An official video titled around the celebration and eye-opening of Muntra Siam’s Phra Upakut.",
+        "官方视频，标题介绍曼特拉暹罗 Phra Upakut 的庆典与开光仪式。"
+      ],
+      "url": "https://www.youtube.com/watch?v=965hhdX5D-4",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2025-12-23",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 854,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/ritual-research/upakut-eye-opening.info.json",
+        "metadataFetchedThisPass": false,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": true,
+        "transcriptType": "not_reviewed",
+        "transcriptFile": null,
+        "reviewedScope": "Only title, description and channel metadata were checked.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [],
+      "publicationUse": "Use as a clearly titled archive link or embed. Do not infer spoken teachings or detailed ritual steps from the title.",
+      "limits": [
+        "Title/description evidence only; no transcript-based teaching is established.",
+        "Upload date is not independently verified as the ceremony date.",
+        "No current booking availability is implied."
+      ]
+    },
+    {
+      "id": "sihuhata-candle-archive",
+      "videoId": "pQk-bndXky4",
+      "originalTitle": "พิธีจุดเทียน \"สี่หูห้าตามหากำเนิดดวงมหาจักร\" - มันตระสยาม",
+      "summary": [
+        "บันทึกพิธีจุดเทียนสี่หูห้าตาจากชื่อรายการของช่องมันตระสยาม",
+        "A Muntra Siam archive video titled around a Sihuhata candle ceremony.",
+        "曼特拉暹罗频道以四耳五眼点烛仪式为题的影像资料。"
+      ],
+      "url": "https://www.youtube.com/watch?v=pQk-bndXky4",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2022-03-21",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 873,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/ritual-research/sihuhata-candle.info.json",
+        "metadataFetchedThisPass": false,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": false,
+        "transcriptType": "not_reviewed",
+        "transcriptFile": null,
+        "reviewedScope": "Only title, description and channel metadata were checked.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [],
+      "publicationUse": "Use as a clearly titled archive link or embed. Do not infer spoken teachings or detailed ritual steps from the title.",
+      "limits": [
+        "Title/description evidence only; no transcript-based teaching is established.",
+        "Upload date is not independently verified as the ceremony date.",
+        "No current booking availability is implied."
+      ]
+    },
+    {
+      "id": "immortal-lamp-archive",
+      "videoId": "Lm9a3Qcs9ks",
+      "originalTitle": "รายการมันตระสยาม - พิธีจุดตะเกียงหัวใจเซียนพนัน",
+      "summary": [
+        "อีกมุมของเรื่องเซียนพนัน ผ่านคลิปพิธีจุดตะเกียงหัวใจเซียนพนันจากช่องต้นทาง",
+        "Another Sian Phanan archive: the source channel’s heart-lamp ceremony video.",
+        "Sian Phanan 的另一份影像资料：原频道的心灯仪式视频。"
+      ],
+      "url": "https://www.youtube.com/watch?v=Lm9a3Qcs9ks",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2020-12-06",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 606,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/ritual-research/immortal-lamp.info.json",
+        "metadataFetchedThisPass": false,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": false,
+        "transcriptType": "not_reviewed",
+        "transcriptFile": null,
+        "reviewedScope": "Only title, description and channel metadata were checked.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [],
+      "publicationUse": "Use as a clearly titled archive link or embed. Do not infer spoken teachings or detailed ritual steps from the title.",
+      "limits": [
+        "Title/description evidence only; no transcript-based teaching is established.",
+        "Upload date is not independently verified as the ceremony date.",
+        "No current booking availability is implied."
+      ]
+    },
+    {
+      "id": "naga-candle-archive",
+      "videoId": "bukVLgsEDIM",
+      "originalTitle": "พิธีจุดเทียนธรรมแก้วนาคราช - มันตระสยาม",
+      "summary": [
+        "คลิปต้นทางหัวข้อพิธีจุดเทียนธรรมแก้วนาคราชจากมันตระสยาม",
+        "A Muntra Siam source video titled Tham Kaeo Nakharat candle ceremony.",
+        "曼特拉暹罗以 Tham Kaeo Nakharat 点烛仪式为题的原视频。"
+      ],
+      "url": "https://www.youtube.com/watch?v=bukVLgsEDIM",
+      "channel": {
+        "name": "มันตระสยาม",
+        "handle": "@muntrasiam",
+        "id": "UCa0IYek2nPrVq-SU8PYFOvA"
+      },
+      "uploadDate": "2023-06-10",
+      "uploadDateIsEventDate": false,
+      "durationSeconds": 676,
+      "evidence": {
+        "metadataFile": "C:/Users/User/Documents/ChatGPT/mujeen.co.th/ritual-research/naga-candle.info.json",
+        "metadataFetchedThisPass": false,
+        "descriptionPresent": true,
+        "descriptionScope": "Opening line repeats the title; remaining promotional contacts and tags do not establish further teachings.",
+        "automaticThaiCaptionsListed": true,
+        "transcriptType": "not_reviewed",
+        "transcriptFile": null,
+        "reviewedScope": "Only title, description and channel metadata were checked.",
+        "audioListened": false,
+        "verbatimSpeechApproved": false,
+        "spokenTerminologyVerified": false
+      },
+      "segments": [],
+      "publicationUse": "Use as a clearly titled archive link or embed. Do not infer spoken teachings or detailed ritual steps from the title.",
+      "limits": [
+        "Title/description evidence only; no transcript-based teaching is established.",
+        "Upload date is not independently verified as the ceremony date.",
+        "No current booking availability is implied."
+      ]
+    }
+  ]
+}

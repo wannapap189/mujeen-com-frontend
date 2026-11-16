@@ -1,0 +1,240 @@
+{
+  "version": 10,
+  "checkedDate": "2026-11-16",
+  "localeOrder": [
+    "th",
+    "en",
+    "zh-Hant"
+  ],
+  "policy": "Ajarn official source first; when only metadata is available, link as a programme rather than inventing teaching. Supplement separately attributed museum/heritage facts. No official Chinese brand/person names invented.",
+  "method": "Public channel metadata and public Thai automatic captions fetched without cookies or audiovisual media; only stated segments read. No transcript certification or listening claimed.",
+  "items": [
+    {
+      "deity": "guanyin",
+      "id": "oD0MNMlO-2E",
+      "related": [
+        "K1aJsR09SMA",
+        "Pi_drJH99hE"
+      ],
+      "basis": "Verified title and description; main clip has no Thai captions.",
+      "summary": [
+        "ช่องต้นทางมีรายการแนะนำเจ้าแม่กวนอิมและประวัติขององค์ ส่วนคลิป K1aJsR09SMA ตั้งคำถามเรื่องข้อห้ามกินเนื้อวัว แต่ไม่ควรใช้การกล่าวทั่วไปในช่วงต้นเป็นกฎของผู้นับถือทุกพื้นที่",
+        "The official channel offers an introduction to Guanyin and her story. A separate clip asks about avoiding beef; its broad opening statements should not become universal rules for devotees.",
+        "官方頻道有觀音介紹與故事節目。另一短片討論忌牛肉問題；開場概括說法不應被轉寫為所有信眾通用的規則。"
+      ],
+      "limits": [
+        "Main clip title/description only; no factual historical teaching inferred.",
+        "K1aJsR09SMA Thai automatic captions 00:00–00:24 reviewed; generalisation and unverifiable origin claim not adopted."
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=oD0MNMlO-2E",
+      "title": "มันตระเปิดตำนาน - เจ้าแม่กวนอิม พระโพธิสัตว์ผู้โปรดชาวโลก",
+      "uploadDate": "20180112",
+      "channel": "มันตระสยาม",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "durationSeconds": 639,
+      "hasThaiAutoCaptions": false,
+      "rawMetadata": "mujeen-com-design/research-ajarn-v9/oD0MNMlO-2E.info.json",
+      "rawCaptions": null
+    },
+    {
+      "deity": "caishen",
+      "id": "0fvU6stR3D8",
+      "related": [
+        "onR--Og6aEo",
+        "htTORkLdfLM"
+      ],
+      "basis": "Verified metadata and Thai automatic captions, 11:24–11:57 and 13:04–13:55.",
+      "segments": [
+        {
+          "start": 684,
+          "end": 717,
+          "topic": "Programme introduces a wealth-bestowing form and mentions Taoist Maoshan tradition."
+        },
+        {
+          "start": 784,
+          "end": 835,
+          "topic": "Discussion of materials for this specific edition; not transferable to MUJEEN."
+        }
+      ],
+      "summary": [
+        "รายการแนะนำไฉ่ซิ่งเอี๊ยะปางมั่งคั่งและกล่าวถึงสายเต๋าเหมาซาน สรุปอาศัยคำบรรยายอัตโนมัติ เนื้อหาเรื่องวัสดุเป็นของรุ่นที่รายการแนะนำเท่านั้น",
+        "The programme introduces a wealth-related Caishen form and mentions the Taoist Maoshan tradition. This caption-based summary keeps material details specific to the edition discussed.",
+        "節目介紹與富足信仰相關的財神造型，並提及道教茅山傳承。本摘要依自動字幕，材質資訊只限節目所談版本。"
+      ],
+      "limits": [
+        "Captions are noisy and merged; do not reproduce plant names or technical terms confidently.",
+        "Do not transfer ritual/material claims to MUJEEN, state financial efficacy or expose historical prices/quantities as current brand facts."
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=0fvU6stR3D8",
+      "title": "รายการมันตระสยาม - ไฉ่ซิ่งเอี๊ยะปางมั่งคั่ง เนื้อว่าน (rerun)",
+      "uploadDate": "20200726",
+      "channel": "มันตระสยาม",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "durationSeconds": 1328,
+      "hasThaiAutoCaptions": true,
+      "rawMetadata": "mujeen-com-design/research-ajarn-v9/0fvU6stR3D8.info.json",
+      "rawCaptions": "mujeen-com-design/research-ajarn-v9/0fvU6stR3D8.th.vtt"
+    },
+    {
+      "deity": "mazu",
+      "id": "U_HxlQlV07Q",
+      "related": [],
+      "basis": "Verified title and description only; no Thai captions.",
+      "summary": [
+        "พบรายการต้นทางชื่อเจ้าแม่ทับทิม ลอยองค์ (หม่าโจ้ว) ใช้เชื่อมไปเรียนรู้จากต้นฉบับได้ แต่ยังไม่มีคำบรรยายสำหรับสรุปคำสอนหรือประวัติอย่างละเอียด",
+        "An original programme is titled around Chao Mae Thapthim, the freestanding figure, and Mazu. It can be linked for further viewing; detailed teachings are not inferred without captions.",
+        "已找到以 Chao Mae Thapthim 立體造像及媽祖為題的原節目，可供延伸觀看；未取得字幕，不推論詳細教說。"
+      ],
+      "limits": [
+        "Do not assert all Thai Thapthim traditions are identical to Mazu from this product title.",
+        "No transcript or audio review."
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=U_HxlQlV07Q",
+      "title": "รายการมันตระสยาม - เจ้าแม่ทับทิม ลอยองค์(หม่าโจ้ว)",
+      "uploadDate": "20191229",
+      "channel": "มันตระสยาม",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "durationSeconds": 808,
+      "hasThaiAutoCaptions": false,
+      "rawMetadata": "mujeen-com-design/research-ajarn-v9/U_HxlQlV07Q.info.json",
+      "rawCaptions": null
+    },
+    {
+      "deity": "door-gods",
+      "id": "CplBy9HabwI",
+      "related": [],
+      "basis": "Verified metadata; Thai automatic captions reviewed in selected segments.",
+      "segments": [
+        {
+          "start": 739,
+          "end": 783,
+          "topic": "The presenter discusses the pair and distinguishes sides for the talisman edition shown."
+        },
+        {
+          "start": 1617,
+          "end": 1639,
+          "topic": "The presenter distinguishes house and temple Door God contexts."
+        }
+      ],
+      "summary": [
+        "รายการฮู้เทพประตูกล่าวถึงรูปคู่และบริบทของบ้านกับศาลเจ้า การวางซ้ายขวาในคลิปเป็นของฮู้ที่แสดง จึงควรให้แบรนด์ยืนยันวิธีวางสำหรับคู่ MUJEEN",
+        "The Door God talisman programme discusses a pair and house-versus-temple context. Its side arrangement belongs to the item shown; MUJEEN should confirm placement for its own pair.",
+        "門神符節目談及成對形象及住宅、廟宇語境。片中左右安排屬於所展示物品，MUJEEN 自家一對的擺放應由品牌確認。"
+      ],
+      "limits": [
+        "Do not convert 15:50 onward health-causality anecdotes into factual guidance.",
+        "Do not universalise orientation or supernatural protection; only source-attributed belief."
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=CplBy9HabwI",
+      "title": "ฮู้เทพประตู - มันตระสยาม",
+      "uploadDate": "20220205",
+      "channel": "มันตระสยาม",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "durationSeconds": 1734,
+      "hasThaiAutoCaptions": true,
+      "rawMetadata": "mujeen-com-design/research-ajarn-v9/CplBy9HabwI.info.json",
+      "rawCaptions": "mujeen-com-design/research-ajarn-v9/CplBy9HabwI.th.vtt"
+    },
+    {
+      "deity": "ne-zha",
+      "id": "a9j6zehtTDc",
+      "related": [
+        "67BRNhgG__I"
+      ],
+      "basis": "Verified metadata and Thai automatic captions 04:07–04:19.",
+      "segments": [
+        {
+          "start": 247,
+          "end": 259,
+          "topic": "Spear and ring attributes; spear linked to the talisman being introduced."
+        }
+      ],
+      "summary": [
+        "รายการกล่าวถึงทวนและห่วงของนาจา และเชื่อมทวนกับตะกรุดที่กำลังแนะนำ ใช้เป็นตัวอย่างการเล่าองค์เทพผ่านสิ่งของประจำองค์",
+        "The programme mentions Ne Zha’s spear and ring and relates the spear to the amulet being introduced: an example of design through a deity’s attributes.",
+        "節目提到哪吒的槍與環，並把槍連結到所介紹的符管，可作為由神祇法器轉化設計的例子。"
+      ],
+      "limits": [
+        "Caption-based summary, not certified transcript or audiovisual review.",
+        "Do not state enemy-defeating, gambling or spirit-removal efficacy as fact.",
+        "Short attributed paragraph already used in articles-v10 ne-zha; avoid duplicating many source-derived words."
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=a9j6zehtTDc",
+      "title": "ตะกรุดสายวิชาจีนดอกแรก! \"นาจาไท้จื้อ\" - อาจารย์แขก มันตระสยาม",
+      "uploadDate": "20260502",
+      "channel": "มันตระสยาม",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "durationSeconds": 778,
+      "hasThaiAutoCaptions": true,
+      "rawMetadata": "mujeen-com-design/research-ajarn-v9/a9j6zehtTDc.info.json",
+      "rawCaptions": "mujeen-com-design/research-ajarn-v9/a9j6zehtTDc.th.vtt"
+    },
+    {
+      "deity": "eight-immortals",
+      "id": "kyIrgGNFIS4",
+      "related": [
+        "E0CLeRZdX_g",
+        "2vk4tkBXQK8"
+      ],
+      "basis": "Verified metadata and Thai automatic captions 29:51–30:34.",
+      "segments": [
+        {
+          "start": 1791,
+          "end": 1834,
+          "topic": "Eight figures and a talisman connected with fortune-related belief."
+        }
+      ],
+      "summary": [
+        "รายการพูดถึงโป๊ยเซียนเป็นแปดองค์และฮู้ที่เชื่อมกับคติโชคลาภ สรุปในฐานะการอธิบายของรายการ ไม่รับรองผลของวัตถุ",
+        "The programme discusses eight figures and a talisman connected with fortune-related belief. This describes the programme’s account, not an efficacy guarantee.",
+        "節目談及八位仙人及與福運信仰相關的符；這是介紹節目觀點，不是物品功效保證。"
+      ],
+      "limits": [
+        "Caption-based summary; personal names and technical terms in ASR are unreliable.",
+        "Do not reproduce guaranteed-fortune claims or instructions compelling deities.",
+        "Short attributed paragraph already used in articles-v10 eight-immortals."
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=kyIrgGNFIS4",
+      "title": "รายการมันตระสยาม - ออกอากาศวันที่ 8 ตุลาคม 2559 (ฮู้โป๊ยเซียน ประทานทรัพย์)",
+      "uploadDate": "20161008",
+      "channel": "มันตระสยาม",
+      "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
+      "durationSeconds": 5969,
+      "hasThaiAutoCaptions": true,
+      "rawMetadata": "mujeen-com-design/research-ajarn-v9/kyIrgGNFIS4.info.json",
+      "rawCaptions": "mujeen-com-design/research-ajarn-v9/kyIrgGNFIS4.th.vtt"
+    },
+    {
+      "deity": "guanyu",
+      "status": "not-found-in-bounded-title-inventory",
+      "searched": [
+        "กวนอู",
+        "กวนอิม/กวนอู distinction",
+        "กวนอู spelling query"
+      ],
+      "scope": "1144 official channel videos titles plus web search; not a full transcript or Shorts audit",
+      "instruction": "Use existing authoritative cultural sources; do not claim Ajarn has no teaching on Guan Yu."
+    }
+  ],
+  "displayName": {
+    "th": "อ.แขก มันตระสยาม",
+    "en": "Ajarn Khaek Muntra Siam",
+    "zh-Hant": "Ajarn Khaek Muntra Siam"
+  },
+  "articleIntegration": {
+    "reviewedDate": "2026-11-17",
+    "metadataOnly": [
+      "guanyin",
+      "mazu"
+    ],
+    "captionBasedShortContext": [
+      "caishen",
+      "door-gods",
+      "ne-zha",
+      "eight-immortals"
+    ],
+    "unverifiedTeachingNotInferred": true,
+    "rawSourceTitlesPreserved": true,
+    "notes": "Guanyin and Mazu link verified programme metadata only. Caishen and Door God short contexts added before separately attributed cultural sections. Existing Ne Zha and Eight Immortals caption summaries retained with full displayed teacher name. No audio listening or certified transcript claimed."
+  }
+}

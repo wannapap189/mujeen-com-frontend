@@ -1,0 +1,86 @@
+{
+  "checkedDate": "2026-11-16",
+  "basis": "Owner-directed consistency with the existing mujeen.co.th delivery source: mujeen-preview/dist/collection/index.html and worship/menshen/index.html. This is not a claim that those production URLs are deployed.",
+  "pieces": [
+    {
+      "id": "sihuhata",
+      "sourceId": "sihuhata",
+      "name": [
+        "สี่หูห้าตา",
+        "Sihuhata",
+        "四耳五眼"
+      ],
+      "theme": [
+        "การแข่งขันและการเจรจา",
+        "Competition and negotiation.",
+        "竞争与交涉"
+      ],
+      "meaning": [
+        "สี่หูห้าตาเชื่อมโยงกับคติแห่งโชคลาภและการเจรจา โดยหางขดสื่อถึงเรื่ององคตในการเจรจา MUJEEN ถ่ายทอดความหมายเหล่านี้ผ่านเทวศิลป์ร่วมสมัย ให้ทุกมุมที่มองเห็นเป็นจุดเริ่มต้นของการทำความเข้าใจศรัทธา",
+        "The Four-Eared, Five-Eyed Deity is associated with beliefs in good fortune and negotiation. Its curled tail recalls the story of Angada’s negotiation. MUJEEN expresses these meanings through contemporary sacred art, inviting a closer understanding of belief through form.",
+        "四耳五眼神与福运、交涉的信仰寓意相联系，卷尾造型呼应昂伽陀交涉的故事。MUJEEN 以当代信仰艺术呈现这些内涵，让每一次欣赏都成为走近信仰的起点。"
+      ],
+      "image": "collection-v10/sihuhata.webp"
+    },
+    {
+      "id": "immortal",
+      "sourceId": "gambling-immortal",
+      "name": [
+        "เทพเซียนพนัน",
+        "Gambling Immortal",
+        "赌仙"
+      ],
+      "theme": [
+        "โชคลาภและการค้าขาย",
+        "Fortune and trade.",
+        "福运与经商"
+      ],
+      "meaning": [
+        "เทพเซียนพนันเชื่อมโยงกับความเชื่อเรื่องการหนุนดวง เสริมดวง และโชคลาภ MUJEEN ถ่ายทอดคตินี้ในรูปองค์อันสง่างาม พร้อมชวนผู้บูชาเรียนรู้ความหมายขององค์เทพและแนวทางการบูชาด้วยความเข้าใจ",
+        "The Gambling Immortal is associated with devotional beliefs in supporting and strengthening one’s fortune. MUJEEN gives this tradition a stately contemporary form and invites an understanding of the deity’s meaning and devotional practice before bringing it home.",
+        "赌仙与助运、增运及福运的信仰相联系。MUJEEN 以庄重的当代造型呈现这一内涵，邀请供奉者先了解神祇的寓意与供奉方式，再作出选择。"
+      ],
+      "image": "collection-v10/immortal.webp"
+    },
+    {
+      "id": "facai",
+      "sourceId": "kuman-fa-cai",
+      "name": [
+        "กุมารฟาไฉ",
+        "Kuman Fa Cai",
+        "发财童子"
+      ],
+      "theme": [
+        "สติปัญญาและการงาน",
+        "Wisdom and working life.",
+        "智慧与事业"
+      ],
+      "meaning": [
+        "กุมารฟาไฉคือกุมารเทพที่สัมพันธ์กับคติแห่งโชคลาภ MUJEEN ถ่ายทอดความหมายนี้ผ่านท่าประนมมือ เครื่องทรงแดงทอง และผิวเคลือบเหลือบแสง ผสานเรื่องราวแห่งศรัทธาเข้ากับความงามที่ชวนมองอย่างใกล้ชิด",
+        "Kuman Fa Cai is a divine child associated with beliefs in good fortune. Through joined palms, red and gold ornament, and an iridescent finish, MUJEEN brings this devotional story into a contemporary work that rewards a closer look.",
+        "发财童子是与福运信仰相关的神童。MUJEEN 通过合十姿态、红金衣饰与幻彩光泽，将信仰故事融入当代艺术，邀请您细细欣赏其中的含义。"
+      ],
+      "image": "collection-v10/facai.webp"
+    },
+    {
+      "id": "menshen",
+      "sourceId": "menshen",
+      "name": [
+        "เหม่งซึ้งคู่ · เทพประตู",
+        "Men Shen · Door Guardians",
+        "门神"
+      ],
+      "theme": [
+        "การคุ้มครองบ้านและความเป็นสิริมงคล",
+        "Guardianship of the home and auspicious meaning",
+        "守护家宅与吉祥寓意"
+      ],
+      "meaning": [
+        "ในคติความเชื่อ เหม่งซึ้งทำหน้าที่คุ้มครองบริเวณประตู ปัดเป่าสิ่งไม่เป็นมงคล และสื่อถึงความสงบมั่นคงของผู้อยู่อาศัย",
+        "In devotional belief, Men Shen guard the entrance, ward off inauspicious influences and represent peace and stability for those who live within.",
+        "在信仰传统中，门神守护门户、驱避不祥，寄寓居住者的安宁与稳定。"
+      ],
+      "image": "collection-v10/menshen.webp"
+    }
+  ]
+}

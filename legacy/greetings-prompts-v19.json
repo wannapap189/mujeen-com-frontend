@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sihuhata",
+    "prompt": "Use case: style-transfer. Create a beautiful portrait 4:5 MUJEEN blessing postcard illustration from the attached Sihuhata sculpture reference, not a photo of a statue. Preserve recognizable peach face, exactly FIVE eyes (one centered above two pairs), exactly FOUR ears (two each side), THREE burgundy hair buns with gold bands, red bib and gold jewelry. Transform into exquisite physically layered cut-paper art with visible paper fibers, bevels and delicate soft shadows. Full cheerful character seated at center on layered gold and coral clouds, one hand gently offering a small gold blossom and the other raised in a warm greeting. Rich wine background, brilliant gold sun, cobalt and pink clouds, small flowering branches. Elaborate joyful, sophisticated gift art suitable for a good-morning wish. Character occupies middle 62%, complete hands and feet. Reserve top 14% quiet wine sky for title and bottom 19% softly flowing cream clouds for a brief blessing; decoration surrounds but does not fill these text areas. No text, no letters, no watermark, no brand logo drawn in art. Not tarot, no card suits, no gambling tokens. All parts of figure crafted from paper, not plastic. Opaque background.",
+    "method": "built-in image_gen",
+    "reference": "dist/assets/collection-v10/sihuhata.webp",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-d60649df-04a1-4a7b-aef7-35dd7f291310.png",
+    "output": "dist/assets/greetings-v18/sihuhata.png",
+    "qa": "Sihuhata viewed; remaining assets awaiting visual inspection."
+  },
+  {
+    "id": "immortal",
+    "prompt": "Use case: style-transfer. Create a splendid portrait 4:5 MUJEEN good-morning blessing poster from the attached Gambling Immortal sculpture reference. Preserve the kindly mature male face, black eyebrows, small mustache and pointed black beard; red and gold winged official hat, red ceremonial robe with green collar and gold borders. Turn the whole character and scene into elaborate layered cut-paper art with fibrous paper textures, precise bevels and soft shadows. Show him seated graciously on a gold cloud throne, holding a green scroll and a gold ingot, as in the reference, in a vivid cobalt, wine red, rose pink and golden sunrise garden with orange branches and paper clouds. Emphasize warm composed expression, generosity and wise opportunity, no casino/suit/dice symbols. Full body visible in the center 62% of the canvas. Top 14% calm deep wine sky reserved for heading. Bottom 19% pale cream layered cloud area reserved for a short blessing. No generated text, letters, watermark or logo. Not a photograph, no plastic materials. Premium collectible illustration, exquisitely detailed, opaque background.",
+    "method": "built-in image_gen",
+    "reference": "dist/assets/collection-v10/immortal.webp",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-37b600c0-6565-48bf-8803-560ca2b76649.png",
+    "output": "dist/assets/greetings-v18/immortal.png",
+    "qa": "Sihuhata viewed; remaining assets awaiting visual inspection."
+  },
+  {
+    "id": "facai",
+    "prompt": "Use case: style-transfer. Create an enchanting portrait 4:5 MUJEEN blessing postcard from the attached Kuman Fa Cai sculpture. Preserve the youthful face, TWO green eyes, normal TWO ears, teal headband, THREE violet hair buns with golden bands, red bib, purple trousers and gold jewelry. Redesign as a joyful respectful layered cut-paper character sitting cross-legged with palms together in greeting, with a small open learning book on clouds beside him, amid an opulent sunrise of gold, cobalt and wine, delicate rose pink clouds, orange blossoms and small golden stars. Handmade paper fibers, cut edges, sculpted layered relief, sophisticated dimensional shadows, absolutely no plastic photo look. The entire child body visible in center 62% of portrait. Leave top 14% quiet wine sky for greeting and bottom 19% ivory cloud space for a short blessing. No text/letters/watermark/logo. Not tarot, no card suits/chips or dice. Warm uplifting artistic gift poster, vivid but elegant, opaque background.",
+    "method": "built-in image_gen",
+    "reference": "dist/assets/collection-v10/facai.webp",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a1dff9-4987-7df2-b390-14c3977124a8\\exec-3780dbba-01be-4238-834b-4db38f4a6d18.png",
+    "output": "dist/assets/greetings-v18/facai.png",
+    "qa": "Sihuhata viewed; remaining assets awaiting visual inspection."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "@mujeen/content",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "exports": {
+    "./types": "./types.ts",
+    "./i18n": "./i18n.ts",
+    "./catalog": "./catalog.json",
+    "./pages": "./pages.json",
+    "./game-answers": "./game-answers.json",
+    "./assets": "./assets.json",
+    "./tarot-readings": "./tarot-readings.json"
+  }
+}

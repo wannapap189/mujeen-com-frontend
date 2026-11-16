@@ -1,0 +1,15 @@
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.MujeenDaily=api})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ 'use strict';
+ const mod=(n,m)=>((n%m)+m)%m;
+ function dayKey(date=new Date()){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);const v=t=>p.find(x=>x.type===t).value;return `${v('year')}-${v('month')}-${v('day')}`}
+ function dayNumber(key){if(!/^\d{4}-\d{2}-\d{2}$/.test(key))throw Error('date');const n=Date.parse(key+'T00:00:00Z');if(!Number.isFinite(n)||new Date(n).toISOString().slice(0,10)!==key)throw Error('date');return Math.floor(n/86400000)}
+ function articleCycle(articles){const groups=[...new Set(articles.map(a=>a.category))].sort().map(c=>articles.filter(a=>a.category===c).sort((a,b)=>a.id.localeCompare(b.id))),out=[];for(let row=0;groups.some(g=>row<g.length);row++)for(const g of groups)if(g[row])out.push(g[row]);return out}
+ function dailyArticles(articles,key,offset=0,seen=[]){const pool=articleCycle(articles),count=Math.min(3,pool.length);if(!count)return [];const start=mod(dayNumber(key)*3+offset*3,pool.length),avoid=new Set(seen.slice(-Math.max(0,pool.length-count))),out=[];for(let n=0;n<pool.length&&out.length<count;n++){const a=pool[(start+n)%pool.length];if(!avoid.has(a.id))out.push(a)}return out}
+ const combinations=180;
+ function card(index){const n=mod(Math.floor(index),combinations);return {index:n,deity:n%10,blessing:Math.floor(n/10)%6,theme:Math.floor(n/60)}}
+ function dailyCard(key,seed){if(!Number.isInteger(seed)||seed<0||seed>=combinations)throw Error('seed');return card(dayNumber(key)+seed)}
+ function restoreHistory(value){return Array.isArray(value)?value.filter(x=>x&&Number.isInteger(x.index)&&x.index>=0&&x.index<combinations&&typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)).slice(-combinations):[]}
+ function nextCard(current,history){const recent=new Set(restoreHistory(history).slice(1-combinations).map(x=>x.index));for(let n=1;n<=combinations;n++){const c=card(current+n);if(!recent.has(c.index))return c}return card(current+1)}
+ function markExport(history,index,key){dayNumber(key);return [...restoreHistory(history).filter(x=>x.index!==index),{index:card(index).index,date:key}].slice(-combinations)}
+ return {dayKey,dayNumber,articleCycle,dailyArticles,card,dailyCard,restoreHistory,nextCard,markExport,combinations};
+});
