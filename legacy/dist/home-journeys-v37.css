@@ -1,0 +1,11 @@
+.discovery-invitation-v32.home-journeys-v37{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px;padding:24px 30px;margin-block:32px;scroll-margin-top:110px;background:transparent;border:1px solid #e6c3cf;border-radius:18px;box-shadow:none;color:#461a30}
+.home-journeys-v37 .home-journeys-heading-v37{min-width:0;margin:0}
+.home-journeys-v37 .eyebrow{color:#88616b;font-size:11px;letter-spacing:.12em}
+.home-journeys-v37 .home-journeys-heading-v37 h2{font-size:clamp(21px,2vw,26px);line-height:1.55;color:#591b36;margin:7px 0}
+.home-journeys-v37 .home-journeys-heading-v37 p{font-size:15px;line-height:1.85;color:#795c65;margin:0}
+.home-journeys-v37 .home-journeys-links-v38{display:flex;align-items:center;justify-content:flex-end;gap:22px;flex-wrap:wrap}
+.home-journeys-v37 .home-journeys-links-v38 .text-link{display:inline-flex;align-items:center;min-height:44px;font-size:15px;line-height:1.6;color:#9b2448;border-color:#c99eae;white-space:nowrap}
+.home-journeys-v37 .home-journeys-links-v38 .text-link:hover{color:#591b36;border-color:#9b2448}
+.home-journeys-v37 .home-journeys-links-v38 .text-link:focus-visible{outline:2px solid #294ac1;outline-offset:5px;border-radius:2px}
+@media(max-width:800px){.discovery-invitation-v32.home-journeys-v37{grid-template-columns:1fr;gap:10px;padding:22px 24px}.home-journeys-v37 .home-journeys-links-v38{justify-content:flex-start}}
+@media(max-width:480px){.discovery-invitation-v32.home-journeys-v37{padding:20px}.home-journeys-v37 .home-journeys-heading-v37 h2{font-size:21px}.home-journeys-v37 .home-journeys-heading-v37 p{font-size:14px}}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "yt-IOvhEbw7hZk",
+    "articleIds": [
+      "kui-xing-ajarn"
+    ],
+    "title": [
+      "ขุยซิง: ความจำ สติปัญญา และการเรียน",
+      "Kui Xing: memory, intellect and learning",
+      "魁星：記憶、智慧與學習"
+    ],
+    "duration": 8.24,
+    "date": "2020-04-25",
+    "video": "/assets/teachings-v28/yt-IOvhEbw7hZk.mp4",
+    "poster": "/assets/teachings-v28/yt-IOvhEbw7hZk.webp",
+    "tracks": {
+      "th": "/assets/teachings-v28/yt-IOvhEbw7hZk.th.vtt",
+      "en": "/assets/teachings-v28/yt-IOvhEbw7hZk.en.vtt",
+      "zh-Hant": "/assets/teachings-v28/yt-IOvhEbw7hZk.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=IOvhEbw7hZk",
+        "date": "2020-04-25",
+        "start": 229.7,
+        "end": 237.94
+      }
+    ],
+    "cues": [
+      {
+        "start": 0.12,
+        "end": 3.44,
+        "text": [
+          "แล้วก็อันนี้ชัดเจนเกี่ยวกับเรื่องสมอง",
+          "This one is clearly associated with the mind,",
+          "這個明確關乎頭腦，"
+        ]
+      },
+      {
+        "start": 4.04,
+        "end": 6.58,
+        "text": [
+          "เกี่ยวกับเรื่องความจำ\nเกี่ยวกับเรื่องสติปัญญา",
+          "with memory and intellect,",
+          "關乎記憶與智慧，"
+        ]
+      },
+      {
+        "start": 6.58,
+        "end": 8.24,
+        "text": [
+          "เกี่ยวกับเรื่องการเรียน",
+          "and with learning.",
+          "也關乎學習。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yt-LPDzakmXHYc",
+    "articleIds": [
+      "baiyang-gourd"
+    ],
+    "title": [
+      "น้ำเต้าในตำนานฮก ลก ซิ่ว: สัญลักษณ์ของอายุยืน",
+      "The gourd in Fu Lu Shou lore: a symbol of longevity",
+      "福祿壽傳說中的葫蘆：長壽的象徵"
+    ],
+    "duration": 7.45,
+    "date": "2020-03-15",
+    "video": "/assets/teachings-v28/yt-LPDzakmXHYc.mp4",
+    "poster": "/assets/teachings-v28/yt-LPDzakmXHYc.webp",
+    "tracks": {
+      "th": "/assets/teachings-v28/yt-LPDzakmXHYc.th.vtt",
+      "en": "/assets/teachings-v28/yt-LPDzakmXHYc.en.vtt",
+      "zh-Hant": "/assets/teachings-v28/yt-LPDzakmXHYc.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=LPDzakmXHYc",
+        "date": "2020-03-15",
+        "start": 241.5,
+        "end": 248.95
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "end": 4.4,
+        "text": [
+          "ซึ่งในน้ำเต้าของฮก ลก ซิ่ว\nก็จะเป็นน้ำเต้าที่ใส่สุราหมื่นปี",
+          "The gourd of Fu Lu Shou\nholds ten-thousand-year-old wine.",
+          "福祿壽的葫蘆，\n裡面盛着萬年酒。"
+        ]
+      },
+      {
+        "start": 4.4,
+        "end": 7.4,
+        "text": [
+          "ก็คือเป็นตัวแทนของความอายุยืน",
+          "It is a symbol of longevity.",
+          "也就是長壽的象徵。"
+        ]
+      }
+    ]
+  }
+]

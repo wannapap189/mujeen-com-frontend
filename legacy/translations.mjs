@@ -96,9 +96,9 @@ MUJEEN มูจีน|MUJEEN|MUJEEN
 เริ่มจากสิ่งที่อยู่ในใจ|Start with what matters.|从心中在意的事开始
 ให้มูจีนช่วยพาคุณไปต่อ|Let curiosity lead you forward.|让好奇心带你继续探索
 สุขภาพและใจ|Wellbeing|身心平衡
-ดูแลใจ ให้ชีวิตสมดุล|Find your everyday balance|寻找日常的平衡
+ดูแลใจและจัดบ้านให้น่าอยู่|Make room to rest and feel at home|照顾心情，营造舒适的家
 การเงิน|Prosperity|财富与经营
-ความมั่นคงและการค้าขาย|Purpose, stability and enterprise|安定、经营与长远发展
+เก็บเงิน วางแผน และค้าขาย|Saving, planning and business|储蓄、规划与经营
 การงาน|Work & growth|事业与成长
 เติบโตอย่างมีความหมาย|Grow with a sense of purpose|带着意义继续成长
 ความสัมพันธ์|Connection|关系与联结

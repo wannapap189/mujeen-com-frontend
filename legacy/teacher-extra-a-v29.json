@@ -1,0 +1,116 @@
+[
+  {
+    "id": "yt-U_HxlQlV07Q",
+    "articleIds": [
+      "mazu"
+    ],
+    "title": [
+      "เจ้าแม่ทับทิมกับศรัทธาของผู้เดินเรือ",
+      "Thapthim and the faith of seafarers",
+      "水上守護與船民的信仰"
+    ],
+    "duration": 25.2,
+    "date": "2017-09-09",
+    "video": "/assets/teachings-v28/yt-U_HxlQlV07Q.mp4",
+    "poster": "/assets/teachings-v28/yt-U_HxlQlV07Q.webp",
+    "tracks": {
+      "th": "/assets/teachings-v28/yt-U_HxlQlV07Q.th.vtt",
+      "en": "/assets/teachings-v28/yt-U_HxlQlV07Q.en.vtt",
+      "zh-Hant": "/assets/teachings-v28/yt-U_HxlQlV07Q.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=xgYF_YyQab0",
+        "date": "2017-09-09",
+        "start": 50,
+        "end": 75.2
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "end": 5.5,
+        "text": [
+          "เจ้าแม่ทับทิมเป็นเทพแห่งสายน้ำ\nที่คอยปกปักรักษา",
+          "Thapthim is a goddess of the waterways\nwho watches over",
+          "Thapthim 是水上的女神，\n守護着"
+        ]
+      },
+      {
+        "start": 5.5,
+        "end": 9.4,
+        "text": [
+          "ผู้ที่เดินทางสัญจรด้วยเรือ",
+          "those travelling by boat.",
+          "乘船往來的人們。"
+        ]
+      },
+      {
+        "start": 9.4,
+        "end": 17.3,
+        "text": [
+          "มีความเชื่อว่า ก่อนออกเรือต้องบูชา\nกล่าวประกาศให้เจ้าแม่ทับทิมรับทราบ",
+          "There is a belief that before setting sail,\none pays respect and informs the goddess,",
+          "人們相信，出海前先祭拜、\n向女神稟告，"
+        ]
+      },
+      {
+        "start": 17.3,
+        "end": 25.1,
+        "text": [
+          "แล้วการออกเรือนั้นจะถึงจุดมุ่งหมาย\nได้อย่างปลอดภัย",
+          "and the voyage will then reach\nits destination safely.",
+          "航程便能\n平安抵達目的地。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yt-yaMEta0bQEo",
+    "articleIds": [
+      "han-zhongli-ajarn"
+    ],
+    "title": [
+      "อ.แขก มันตระสยาม เล่าถึงการเรียนวิถีเต๋า",
+      "Ajarn Khaek Muntra Siam recalls learning about the Tao",
+      "Ajarn Khaek Muntra Siam 談學習道的經歷"
+    ],
+    "duration": 8.5,
+    "date": "2020-05-30",
+    "video": "/assets/teachings-v28/yt-yaMEta0bQEo.mp4",
+    "poster": "/assets/teachings-v28/yt-yaMEta0bQEo.webp",
+    "tracks": {
+      "th": "/assets/teachings-v28/yt-yaMEta0bQEo.th.vtt",
+      "en": "/assets/teachings-v28/yt-yaMEta0bQEo.en.vtt",
+      "zh-Hant": "/assets/teachings-v28/yt-yaMEta0bQEo.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=yaMEta0bQEo",
+        "date": "2020-05-30",
+        "start": 850.6,
+        "end": 859.1
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "end": 4.4,
+        "text": [
+          "ก็เลยเริ่มสอนเกี่ยวกับเรื่องวิถีของเต๋า",
+          "He then began teaching about the way of the Tao,",
+          "於是開始教導道的觀念，"
+        ]
+      },
+      {
+        "start": 4.4,
+        "end": 8.4,
+        "text": [
+          "ว่าเต๋า ธรรมชาติมันเกิดมาจากอะไร",
+          "about how nature comes into being.",
+          "以及自然從何而來。"
+        ]
+      }
+    ]
+  }
+]

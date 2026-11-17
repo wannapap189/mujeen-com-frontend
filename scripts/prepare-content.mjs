@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {htmlToDOM} from 'html-react-parser';
 import {spawnSync} from 'node:child_process';
 const root=path.resolve(import.meta.dirname,'..'), source=path.join(root,'legacy/dist');
@@ -16,7 +17,7 @@ const text=node=>node.type==='text'?node.data:(node.children||[]).map(text).join
 const all=(nodes,test)=>nodes.flatMap(n=>[...(test(n)?[n]:[]),...all(n.children||[],test)]);
 const byTag=(nodes,tag)=>all(nodes,n=>n.name===tag);
 const catalog={},games={},pages={},styles=new Map();
-const tarot=JSON.parse(fs.readFileSync(path.join(source,'tarot/index.html'),'utf8').match(/<script type="application\/json" id="tarot-data">([\s\S]*?)<\/script>/)[1]);
+const {tarotDeck:tarot}=await import(pathToFileURL(path.join(root,'legacy/tarot-content-v18.mjs')).href);
 for(const lang of ['th','en','zh']){
  const prefix=lang==='th'?'':lang+'/';
  const data=JSON.parse(fs.readFileSync(path.join(source,prefix,'data.json'),'utf8'));

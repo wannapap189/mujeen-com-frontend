@@ -11,5 +11,12 @@
  function restoreHistory(value){return Array.isArray(value)?value.filter(x=>x&&Number.isInteger(x.index)&&x.index>=0&&x.index<combinations&&typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)).slice(-combinations):[]}
  function nextCard(current,history){const recent=new Set(restoreHistory(history).slice(1-combinations).map(x=>x.index));for(let n=1;n<=combinations;n++){const c=card(current+n);if(!recent.has(c.index))return c}return card(current+1)}
  function markExport(history,index,key){dayNumber(key);return [...restoreHistory(history).filter(x=>x.index!==index),{index:card(index).index,date:key}].slice(-combinations)}
- return {dayKey,dayNumber,articleCycle,dailyArticles,card,dailyCard,restoreHistory,nextCard,markExport,combinations};
+ function chooseCard(current,seen=[],random=Math.random()){
+  if(!Number.isFinite(random)||random<0||random>=1)throw Error('random');
+  const recent=new Set(seen.filter(n=>Number.isInteger(n)&&n>=0&&n<combinations).slice(1-combinations));
+  let pool=Array.from({length:combinations},(_,n)=>n).filter(n=>n!==current&&!recent.has(n));
+  if(!pool.length)pool=Array.from({length:combinations},(_,n)=>n).filter(n=>n!==current);
+  return card(pool[Math.floor(random*pool.length)]);
+ }
+ return {dayKey,dayNumber,articleCycle,dailyArticles,card,dailyCard,restoreHistory,nextCard,chooseCard,markExport,combinations};
 });

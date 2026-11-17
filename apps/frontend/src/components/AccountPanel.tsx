@@ -10,6 +10,8 @@ import {MemberKeepsakes} from './MemberKeepsakes';
 export function AccountPanel({locale,look}:{locale:Locale;look:Look}){
  const {user,loading,refresh,report,notify,updateUser,saved}=useSession();
  const [mode,setMode]=useState<"login"|"register">("login"),[busy,setBusy]=useState(false),[selected,setSelected]=useState<string[]>([]),[points,setPoints]=useState(0),[bookings,setBookings]=useState<Booking[]>([]);
+ useEffect(()=>{if(new URLSearchParams(location.search).get('mode')==='register')setMode('register');},[]);
+ useEffect(()=>{if(!user||loading)return;const next=new URLSearchParams(location.search).get('returnTo')||'';if(/^\/(?:en\/|zh\/)?tarot\/$/.test(next))location.replace(next);},[user,loading]);
  useEffect(()=>{setSelected(user?.interests||[]);if(!user){setBookings([]);setPoints(0);return;}Promise.all([api<{points:number}>("points"),api<{items:Booking[]}>("bookings")]).then(([p,b])=>{setPoints(p.points);setBookings(b.items);}).catch(report);},[user,report]);
  async function authenticate(event:FormEvent<HTMLFormElement>){
   event.preventDefault();const form=new FormData(event.currentTarget);setBusy(true);

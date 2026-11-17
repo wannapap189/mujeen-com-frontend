@@ -7,11 +7,9 @@
     "url": "https://www.youtube.com/@muntrasiam"
   },
   "recommendedCardIds": [
-    "HqPMff5AFe8",
-    "EkBDjptZPTQ",
-    "OZqXyaYPPLM"
+    "HqPMff5AFe8"
   ],
-  "selectionResult": "Four caption-verified clips: two distinct personal accounts, one community reportage clip, and one longer version of the same Jeab-family account. Do not present these as four independent testimonials.",
+  "selectionResult": "The remaining selections are two excerpts from the same Jeab-family account. Do not present them as independent families.",
   "displayLabels": {
     "personalAccount": {
       "th": "เรื่องเล่าส่วนบุคคล",
@@ -58,6 +56,14 @@
     {
       "id": "iM4SkDF5nLY",
       "reason": "No Thai captions available; not included based on title alone."
+    },
+    {
+      "id": "EkBDjptZPTQ",
+      "reason": "Removed from website at the owner’s explicit request on 17 November 2026."
+    },
+    {
+      "id": "OZqXyaYPPLM",
+      "reason": "Removed from website at the owner’s explicit request on 17 November 2026."
     }
   ],
   "clips": [
@@ -130,112 +136,6 @@
           "editorialNote": "The report contains inconsistent ticket-count phrasing; use the five first-prize tickets stated in its detailed account and in the video, not 98 winning tickets."
         }
       ]
-    },
-    {
-      "id": "EkBDjptZPTQ",
-      "caseId": "khun-a-learning",
-      "kind": "student-interview",
-      "recommendedStoryCard": true,
-      "sourceTitle": "บทสัมภาษณ์คุณเอ ผู้เล่าประสบการณ์ตรง เรียนฮวงจุ้ยกับอาจารย์แขกแค่ 10 นาที ได้อะไรมากกว่าที่คิด!",
-      "title": {
-        "th": "คุณเอกับบทเรียนฮวงจุ้ยครั้งแรก",
-        "en": "Khun A remembers a first feng shui lesson",
-        "zhHant": "Khun A 回憶初次學習風水"
-      },
-      "summary": {
-        "th": "คุณเอเล่าว่าอาจารย์แขกเริ่มสอนจากนักษัตรบนหล่อแก และให้ลองวัดทิศทางที่บ้าน เป็นความทรงจำจากประสบการณ์เรียนของผู้เล่า",
-        "en": "Khun A recalls Ajarn Khaek introducing zodiac signs on a luopan, then asking him to try measuring directions at home.",
-        "zhHant": "Khun A 回憶 Ajarn Khaek 以羅盤上的生肖入門，再請他回家嘗試測量方位。"
-      },
-      "sourceURL": "https://www.youtube.com/watch?v=EkBDjptZPTQ",
-      "embedURL": "https://www.youtube-nocookie.com/embed/EkBDjptZPTQ",
-      "thumbnailURL": "https://i.ytimg.com/vi/EkBDjptZPTQ/hqdefault.jpg",
-      "uploadDate": "2017-02-21",
-      "eventDate": null,
-      "eventDateNote": "The lesson and interview dates are not established. Use the upload date only.",
-      "filmingDate": null,
-      "durationSeconds": 979,
-      "subject": {
-        "displayName": "Khun A",
-        "nameThai": "คุณเอ",
-        "role": "Interviewee discussing his learning experience.",
-        "identityBasis": "Named in the official title and introduced in the opening captions; full legal name not established."
-      },
-      "reviewedSpans": [
-        {
-          "startSeconds": 30,
-          "endSeconds": 143,
-          "paraphrase": "He describes a brief introductory lesson using zodiac positions on a luopan."
-        },
-        {
-          "startSeconds": 143,
-          "endSeconds": 190,
-          "paraphrase": "He recalls being asked to take the compass home and try it."
-        }
-      ],
-      "verification": {
-        "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
-        "channelHandle": "@muntrasiam",
-        "method": "Official public video metadata and Thai automatic captions reviewed; no video/audio downloaded and no claim of full audiovisual review.",
-        "captionType": "Thai automatic speech recognition; names and exact wording can be imperfect.",
-        "metadataFile": "research-stories-v10/EkBDjptZPTQ.info.json",
-        "metadataSHA256": "29912339e4f843916225ca037080e669c257c95cb16fa0dd65f69a6124f5bdfc",
-        "captionFile": "research-stories-v10/EkBDjptZPTQ.th.vtt",
-        "captionSHA256": "4f4f9650aaaba8586651a6df510c8b142bb554b7110dc6c16dcc3267ab374d8c"
-      }
-    },
-    {
-      "id": "OZqXyaYPPLM",
-      "caseId": "wai-khru-community-2018",
-      "kind": "community-conversations",
-      "recommendedStoryCard": true,
-      "sourceTitle": "รายการมันตระสยาม - งานไหว้ครูประจำปี 2561 ณ. สำนักอาจารย์แขก รือเสาะ  ตอนที่ 1",
-      "title": {
-        "th": "พบสมาชิกในงานไหว้ครูปี 2561",
-        "en": "Meeting the community at Wai Khru in 2018",
-        "zhHant": "2018 年拜師敬師活動中的社群相聚"
-      },
-      "summary": {
-        "th": "ผู้ดำเนินรายการทักทายสมาชิกและผู้ดูแลเพจจากหลายพื้นที่ รวมถึงสงขลา คลิปบันทึกการพบปะในงานไหว้ครูของอาจารย์แขก",
-        "en": "Hosts meet members and page administrators from local groups, including Songkhla, during Ajarn Khaek’s annual Wai Khru gathering.",
-        "zhHant": "主持人在 Ajarn Khaek 的年度敬師聚會中，與包括宋卡在內的地區社群成員及專頁管理員交流。"
-      },
-      "sourceURL": "https://www.youtube.com/watch?v=OZqXyaYPPLM",
-      "embedURL": "https://www.youtube-nocookie.com/embed/OZqXyaYPPLM",
-      "thumbnailURL": "https://i.ytimg.com/vi/OZqXyaYPPLM/hqdefault.jpg",
-      "uploadDate": "2018-08-11",
-      "eventDate": null,
-      "eventDateNote": "The title identifies the 2018 event. The exact event date is unverified; 2018-08-11 is the stated broadcast/upload date.",
-      "filmingDate": null,
-      "durationSeconds": 445,
-      "subject": {
-        "displayName": "Muntra Siam community participants",
-        "nameThai": "สมาชิกและผู้ดูแลเพจในชุมชนมันตระสยาม",
-        "role": "Brief participant introductions; this is community reportage, not an efficacy testimonial.",
-        "identityBasis": "Roles and local groups are stated in captions. Individual names are not confidently established."
-      },
-      "reviewedSpans": [
-        {
-          "startSeconds": 147,
-          "endSeconds": 171,
-          "paraphrase": "Hosts introduce local page representatives."
-        },
-        {
-          "startSeconds": 183,
-          "endSeconds": 205,
-          "paraphrase": "Participants identify themselves with the Songkhla group."
-        }
-      ],
-      "verification": {
-        "channelId": "UCa0IYek2nPrVq-SU8PYFOvA",
-        "channelHandle": "@muntrasiam",
-        "method": "Official public video metadata and Thai automatic captions reviewed; no video/audio downloaded and no claim of full audiovisual review.",
-        "captionType": "Thai automatic speech recognition; names and exact wording can be imperfect.",
-        "metadataFile": "research-stories-v10/OZqXyaYPPLM.info.json",
-        "metadataSHA256": "7e30712ff69bdf6e3050d1198c8b0f96405479717b0e9f8f62cebfbeb61f589c",
-        "captionFile": "research-stories-v10/OZqXyaYPPLM.th.vtt",
-        "captionSHA256": "a6f1fa6099a12c65e519c33a320ea28a4b961d7fc09a9309c858308f962129ae"
-      }
     },
     {
       "id": "h0FL0AioUU8",

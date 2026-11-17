@@ -1,0 +1,96 @@
+{
+  "brandOrigin": "https://www.mujeen.co.th",
+  "catalogUrl": "https://www.mujeen.co.th/collection/",
+  "categories": [
+    {
+      "id": "deities",
+      "enabled": true,
+      "label": [
+        "องค์บูชา",
+        "Devotional figures",
+        "神像收藏"
+      ]
+    },
+    {
+      "id": "carry-cards",
+      "enabled": false,
+      "label": [
+        "การ์ดพกพา",
+        "Pocket cards",
+        "隨身卡片"
+      ]
+    },
+    {
+      "id": "worship",
+      "enabled": false,
+      "label": [
+        "ของใช้สำหรับสักการะ",
+        "Worship essentials",
+        "禮敬用品"
+      ]
+    },
+    {
+      "id": "books",
+      "enabled": false,
+      "label": [
+        "หนังสือและสื่อ",
+        "Books & media",
+        "書籍與出版品"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "sihuhata",
+      "enabled": true,
+      "category": "deities",
+      "name": [
+        "สี่หูห้าตาเทพเซียนพนัน",
+        "Sihuhata Thep Sian Phanan",
+        "Sihuhata Thep Sian Phanan"
+      ],
+      "article": "meaning-before-faith",
+      "image": "greetings-v18/sihuhata.webp",
+      "brandUrl": null
+    },
+    {
+      "id": "facai",
+      "enabled": true,
+      "category": "deities",
+      "name": [
+        "กุมารฟาไฉเทพเซียนพนัน",
+        "Kuman Fa Cai Thep Sian Phanan",
+        "Kuman Fa Cai Thep Sian Phanan"
+      ],
+      "article": "facai-ajarn-khaek",
+      "image": "greetings-v18/facai.webp",
+      "brandUrl": null
+    },
+    {
+      "id": "immortal",
+      "enabled": true,
+      "category": "deities",
+      "name": [
+        "เทพเซียนพนัน",
+        "Thep Sian Phanan",
+        "Thep Sian Phanan"
+      ],
+      "article": "immortal-ajarn-khaek",
+      "image": "greetings-v18/immortal.webp",
+      "brandUrl": null
+    },
+    {
+      "id": "menshen",
+      "enabled": true,
+      "category": "deities",
+      "name": [
+        "เหม่งซึ้งคู่ · เทพประตู",
+        "Menshen · Door guardians",
+        "門神對像"
+      ],
+      "article": "door-gods",
+      "image": "collection-v10/menshen.webp",
+      "brandUrl": null
+    }
+  ]
+}

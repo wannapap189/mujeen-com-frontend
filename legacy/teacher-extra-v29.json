@@ -1,0 +1,96 @@
+[
+  {
+    "id": "temple-courtyard-stars",
+    "articleIds": [
+      "muntra-siam-courtyard-stars",
+      "muntra-siam-first-visit"
+    ],
+    "title": [
+      "อ.แขกอธิบายลานวิหารและการเชื่อมดาว",
+      "Ajarn Khaek on the courtyard and connecting with the stars",
+      "Ajarn Khaek 談仙殿庭院與連接星辰"
+    ],
+    "duration": 34.16,
+    "date": "2024-08-17",
+    "video": "/assets/teachings-v29/temple-courtyard-stars.mp4",
+    "poster": "/assets/teachings-v29/temple-courtyard-stars.webp",
+    "tracks": {
+      "th": "/assets/teachings-v29/temple-courtyard-stars.th.vtt",
+      "en": "/assets/teachings-v29/temple-courtyard-stars.en.vtt",
+      "zh-Hant": "/assets/teachings-v29/temple-courtyard-stars.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=LqLwlUvbjqg",
+        "date": "2024-08-17",
+        "start": 391.24,
+        "end": 425.4
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "end": 4.1,
+        "text": [
+          "ใครที่มีโอกาส ก็จะไปทำการสักการะเทพทั้งสาม",
+          "Those who have the opportunity can pay respects to the three deities,",
+          "有機會到訪的人，可以敬拜這三尊神祇，"
+        ]
+      },
+      {
+        "start": 4.1,
+        "end": 10.1,
+        "text": [
+          "หรือไปทำพิธีเดินดาว",
+          "or take part in the star-walking ritual.",
+          "或參與行星步法儀式。"
+        ]
+      },
+      {
+        "start": 10.1,
+        "end": 17.2,
+        "text": [
+          "เพียงแค่คุณไปยืนอยู่บริเวณนั้น ทั้งหมดที่เราวางเอาไว้",
+          "Simply by standing in that area, with everything we have arranged there,",
+          "只要站在我們布置好的那個區域，"
+        ]
+      },
+      {
+        "start": 17.2,
+        "end": 21.1,
+        "text": [
+          "คุณก็จะทำการเชื่อมดาวกับตัวคุณเองอย่างอัตโนมัติ",
+          "you automatically connect the stars with yourself.",
+          "你便會自動與星辰連接。"
+        ]
+      },
+      {
+        "start": 21.1,
+        "end": 26,
+        "text": [
+          "แต่มันจะมีเคล็ดสำคัญอยู่ที่ว่า",
+          "But there is an important detail:",
+          "不過，其中有一個重要細節："
+        ]
+      },
+      {
+        "start": 26,
+        "end": 30.3,
+        "text": [
+          "คุณจะต้องพกส้มไปด้วย",
+          "you need to bring oranges,",
+          "你需要帶橙果，"
+        ]
+      },
+      {
+        "start": 30.3,
+        "end": 34.16,
+        "text": [
+          "กับน้ำมันที่จะใช้ในการเติมตะเกียงไปด้วย",
+          "and oil to refill the lamps.",
+          "以及用來添燈的油。"
+        ]
+      }
+    ]
+  }
+]

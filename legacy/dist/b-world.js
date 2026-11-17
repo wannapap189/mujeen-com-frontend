@@ -12,6 +12,6 @@
   tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>choose(i));tab.addEventListener('keydown',event=>{if(event.altKey||event.ctrlKey||event.metaKey)return;let target;if(['ArrowRight','ArrowDown'].includes(event.key))target=(i+1)%tabs.length;if(['ArrowLeft','ArrowUp'].includes(event.key))target=(i+tabs.length-1)%tabs.length;if(event.key==='Home')target=0;if(event.key==='End')target=tabs.length-1;if(target!==undefined){event.preventDefault();choose(target,true)}})});
   choose(0);
  }
- const interestImages={health:'health-v3.webp',finance:'guanyu-v4.webp',career:'desk-v4.webp',love:'workshop-v4.webp'};
+ const interestImages={health:'articles-v21/quiet-morning-corner.webp',finance:'categories-v33/finance.webp',career:'desk-v4.webp',love:'workshop-v4.webp'};
  document.querySelectorAll('.interest[data-interest] img').forEach(img=>{const file=interestImages[img.closest('[data-interest]').dataset.interest];if(file)img.src='/assets/'+file});
 })();

@@ -1,0 +1,15 @@
+
+/* Keep the entire real subject visible; the image is never enlarged beyond its frame. */
+.temple-story-v29 img[src*="/temple-v42/"]{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#f2e4d7}
+.reader-image:has(img[src*="/temple-v42/"]){border:1px solid #dfb8bd;border-radius:20px;overflow:hidden;background:#fff8ed}
+.reader-image img[src*="/temple-v42/"]{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.reader-image:has(img[src*="/temple-v42/"]) figcaption{padding:12px 18px;line-height:1.7}
+.temple-story-v29 img[src*="/temple-v43/"]{display:block;width:100%;height:auto;aspect-ratio:1920/955;object-fit:contain;background:#f2e4d7}
+.reader-image:has(img[src*="/temple-v43/"]){border:1px solid #dfb8bd;border-radius:20px;overflow:hidden;background:#fff8ed}
+.reader-image img[src*="/temple-v43/"]{display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none}
+.reader-image:has(img[src*="/temple-v43/"]) figcaption{padding:12px 18px;line-height:1.7}
+img[src$="/temple-v42/jeab-family-news.jpg"]{filter:brightness(1.035) saturate(1.04)}
+img[src$="/temple-v42/ajarn-khaek-portrait.webp"]{filter:brightness(1.28) contrast(.98) saturate(.83)}
+img[src$="/temple-v42/courtyard-deities-daylight.webp"]{filter:brightness(1.045) contrast(1.08) saturate(1.15)}
+.temple-feature-v28 img[src*="/temple-v42/"],.temple-hero-image-v30 img[src*="/temple-v42/"]{height:auto;object-fit:contain;aspect-ratio:16/9}
+@media(max-width:680px){.reader-image:has(img[src*="/temple-v42/"]){border-radius:14px}}

@@ -1,0 +1,1407 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-17",
+  "calendarBasis": "Thai Mahanikaya traditional observance calendar; 2026 is also confirmed for the Dhammayut Order by Metta Forest Monastery.",
+  "dateType": "civil-date",
+  "dateHandling": "Keep the published YYYY-MM-DD date unchanged. These are traditional observance dates, not astronomical phase timestamps; do not shift them by time zone.",
+  "sourcePolicy": "Foreign public publishers only: Metta Forest Monastery in the USA and the Forest Sangha calendar project based in the UK and Portugal, including its explicitly linked Splendid Moons dataset. No Thai publishing institution is cited.",
+  "suggestedAttributionTh": {
+    "2026": "Metta Forest Monastery (สหรัฐอเมริกา) และ Forest Sangha / Splendid Moons",
+    "2027": "Forest Sangha / Splendid Moons — ปฏิทินวันพระตามธรรมเนียมมหานิกาย"
+  },
+  "limitations": [
+    "Verified means transcribed and checked against the cited publications; it does not mean an official Thai government or universal Buddhist calendar.",
+    "2027 comes from an already-published calculated traditional calendar. It has not been independently cross-checked against a second full-year publisher.",
+    "The source uses traditional labels for waxing, full, waning and new moon; these must not be substituted with Chinese lunar dates or astronomical phase times.",
+    "thaiLunarMonth is intentionally null because a complete independently checked Thai lunar-month mapping was not part of this extraction.",
+    "The PDF and CSV are static public files, not a live API; checkedAt records the review date."
+  ],
+  "sources": [
+    {
+      "id": "watmetta-2026",
+      "label": "Metta Forest Monastery — Uposatha 2026 (USA)",
+      "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf",
+      "description": "Official calendar linked by the monastery Events page. Lists all 49 observance dates for 2026 and states that they apply to both the Dhammayut and Mahanikaya orders. The monastery is in Valley Center, California.",
+      "checkedAt": "2026-11-17",
+      "provenanceUrl": "https://www.watmetta.org/events/",
+      "locationEvidenceUrl": "https://www.watmetta.org/about/",
+      "country": "US",
+      "primary": true,
+      "format": "PDF",
+      "page": 1
+    },
+    {
+      "id": "forest-sangha-moon-dates",
+      "label": "Forest Sangha — Moon Dates",
+      "url": "https://www.forestsangha.org/website-moon-dates",
+      "description": "Official Forest Sangha page identifies its calendar tradition as Thai Mahanikaya and explicitly links Splendid Moons for detailed dates and downloads.",
+      "checkedAt": "2026-11-17",
+      "primary": true,
+      "format": "HTML"
+    },
+    {
+      "id": "forest-sangha-provenance",
+      "label": "Forest Sangha — About these calendars (UK / Portugal)",
+      "url": "https://cal.forestsangha.org/calendar/about-these-calendars",
+      "description": "The calendar project states that design and development are based at Aruna Ratanagiri Buddhist Monastery in Northumberland, UK, and typesetting at Sumedharama Buddhist Monastery in Portugal.",
+      "checkedAt": "2026-11-17",
+      "countries": [
+        "GB",
+        "PT"
+      ],
+      "primary": true,
+      "format": "HTML"
+    },
+    {
+      "id": "splendid-moons-downloads",
+      "label": "Splendid Moons — calendar downloads",
+      "url": "https://splendidmoons.github.io/downloads/",
+      "description": "Publisher download page for the Forest Sangha-linked calendar dataset. Explicitly covers 2000–2100 and states that calendar data is generated using the splendidmoons package. Provides PDF, CSV, XLSX and iCalendar files.",
+      "checkedAt": "2026-11-17",
+      "referredBy": "forest-sangha-moon-dates",
+      "primary": true,
+      "format": "HTML"
+    },
+    {
+      "id": "splendid-moons-mahanikaya",
+      "label": "Splendid Moons — Mahanikaya calendar CSV",
+      "url": "https://splendidmoons.github.io/calendars/mahanikaya.csv",
+      "description": "Published traditional-calendar dataset directly linked from Splendid Moons Downloads and endorsed as the detailed calendar source by Forest Sangha. Exact date and phase rows were extracted; no lunar dates were calculated locally.",
+      "checkedAt": "2026-11-17",
+      "referredBy": "splendid-moons-downloads",
+      "primary": true,
+      "format": "CSV",
+      "contentSha256": "e320cb1720d61cc04e1960884a22b816dfff538a6a7e29df0d582bba7377a4e4"
+    },
+    {
+      "id": "forest-sangha-planner",
+      "label": "Forest Sangha Calendar — year planner 2000–2100",
+      "url": "https://splendidmoons.github.io/calendars/fs-year-planner-rows.pdf",
+      "description": "Published Forest Sangha year planner linked from Splendid Moons Downloads. Printed page 27 covers 2026 and printed page 28 covers 2027. Both pages were rendered and visually checked against the extracted dates.",
+      "checkedAt": "2026-11-17",
+      "referredBy": "splendid-moons-downloads",
+      "primary": true,
+      "format": "PDF",
+      "verifiedPages": {
+        "2026": 27,
+        "2027": 28
+      }
+    }
+  ],
+  "years": {
+    "2026": {
+      "verified": true,
+      "coverage": "full-year",
+      "dateCount": 49,
+      "sourceIds": [
+        "watmetta-2026",
+        "splendid-moons-mahanikaya",
+        "forest-sangha-planner"
+      ],
+      "verificationScope": "All dates agree with the independently published Metta Forest Monastery 2026 table and the Forest Sangha year planner, page 27.",
+      "months": {
+        "01": [
+          "2026-01-03",
+          "2026-01-11",
+          "2026-01-18",
+          "2026-01-26"
+        ],
+        "02": [
+          "2026-02-02",
+          "2026-02-10",
+          "2026-02-16",
+          "2026-02-24"
+        ],
+        "03": [
+          "2026-03-03",
+          "2026-03-11",
+          "2026-03-18",
+          "2026-03-26"
+        ],
+        "04": [
+          "2026-04-02",
+          "2026-04-10",
+          "2026-04-16",
+          "2026-04-24"
+        ],
+        "05": [
+          "2026-05-01",
+          "2026-05-09",
+          "2026-05-16",
+          "2026-05-24",
+          "2026-05-31"
+        ],
+        "06": [
+          "2026-06-08",
+          "2026-06-14",
+          "2026-06-22",
+          "2026-06-29"
+        ],
+        "07": [
+          "2026-07-07",
+          "2026-07-14",
+          "2026-07-22",
+          "2026-07-29"
+        ],
+        "08": [
+          "2026-08-06",
+          "2026-08-13",
+          "2026-08-21",
+          "2026-08-28"
+        ],
+        "09": [
+          "2026-09-05",
+          "2026-09-11",
+          "2026-09-19",
+          "2026-09-26"
+        ],
+        "10": [
+          "2026-10-04",
+          "2026-10-11",
+          "2026-10-19",
+          "2026-10-26"
+        ],
+        "11": [
+          "2026-11-03",
+          "2026-11-09",
+          "2026-11-17",
+          "2026-11-24"
+        ],
+        "12": [
+          "2026-12-02",
+          "2026-12-09",
+          "2026-12-17",
+          "2026-12-24"
+        ]
+      },
+      "dates": [
+        {
+          "date": "2026-01-03",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-01-11",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-01-18",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-02-02",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-02-10",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-02-16",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-02-24",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-03-03",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันมาฆบูชา",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-03-11",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-03-18",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-04-10",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-04-24",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-05-01",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-05-09",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-05-16",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-05-24",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-05-31",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันวิสาขบูชา",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-06-08",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-06-14",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-06-22",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-06-29",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-07-07",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-07-14",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-07-22",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-07-29",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันอาสาฬหบูชา",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-08-06",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-08-13",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-08-21",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-08-28",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-09-05",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-09-11",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-09-19",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-09-26",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-10-04",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-10-11",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-10-19",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-10-26",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันปวารณา / วันออกพรรษา",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "watmetta-2026",
+          "supportingSourceIds": [
+            "splendid-moons-mahanikaya",
+            "forest-sangha-planner"
+          ]
+        }
+      ]
+    },
+    "2027": {
+      "verified": true,
+      "coverage": "full-year",
+      "dateCount": 50,
+      "sourceIds": [
+        "splendid-moons-mahanikaya",
+        "forest-sangha-planner"
+      ],
+      "verificationScope": "All published CSV dates agree with the Forest Sangha year planner, page 28. These are two formats of the same source family; an independent second full-year publisher was not verified.",
+      "months": {
+        "01": [
+          "2027-01-01",
+          "2027-01-07",
+          "2027-01-15",
+          "2027-01-22",
+          "2027-01-30"
+        ],
+        "02": [
+          "2027-02-06",
+          "2027-02-14",
+          "2027-02-21"
+        ],
+        "03": [
+          "2027-03-01",
+          "2027-03-07",
+          "2027-03-15",
+          "2027-03-22",
+          "2027-03-30"
+        ],
+        "04": [
+          "2027-04-06",
+          "2027-04-14",
+          "2027-04-21",
+          "2027-04-29"
+        ],
+        "05": [
+          "2027-05-05",
+          "2027-05-13",
+          "2027-05-20",
+          "2027-05-28"
+        ],
+        "06": [
+          "2027-06-04",
+          "2027-06-12",
+          "2027-06-19",
+          "2027-06-27"
+        ],
+        "07": [
+          "2027-07-03",
+          "2027-07-11",
+          "2027-07-18",
+          "2027-07-26"
+        ],
+        "08": [
+          "2027-08-02",
+          "2027-08-10",
+          "2027-08-17",
+          "2027-08-25",
+          "2027-08-31"
+        ],
+        "09": [
+          "2027-09-08",
+          "2027-09-15",
+          "2027-09-23",
+          "2027-09-30"
+        ],
+        "10": [
+          "2027-10-08",
+          "2027-10-15",
+          "2027-10-23",
+          "2027-10-29"
+        ],
+        "11": [
+          "2027-11-06",
+          "2027-11-13",
+          "2027-11-21",
+          "2027-11-28"
+        ],
+        "12": [
+          "2027-12-06",
+          "2027-12-13",
+          "2027-12-21",
+          "2027-12-27"
+        ]
+      },
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-01-15",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-01-22",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-01-30",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-02-06",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-02-14",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-02-21",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันมาฆบูชา",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-03-01",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-03-07",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-04-06",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-04-14",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-04-21",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-04-29",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-05-05",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-05-13",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-05-20",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันวิสาขบูชา",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-05-28",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-06-04",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-06-12",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-06-19",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-06-27",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-07-03",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-07-11",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-07-18",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันอาสาฬหบูชา",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-07-26",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-08-02",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-08-10",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-08-17",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-08-25",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-08-31",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-09-08",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-09-15",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-09-23",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-09-30",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-10-08",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-10-15",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ · วันปวารณา / วันออกพรรษา",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-10-23",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-10-29",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-11-06",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-11-13",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-11-21",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-11-28",
+          "phase": "new",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "แรม 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-12-06",
+          "phase": "waxing",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-12-13",
+          "phase": "full",
+          "lunarDay": 15,
+          "thaiLunarMonth": null,
+          "note": "ขึ้น 15 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-12-21",
+          "phase": "waning",
+          "lunarDay": 8,
+          "thaiLunarMonth": null,
+          "note": "แรม 8 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        },
+        {
+          "date": "2027-12-27",
+          "phase": "new",
+          "lunarDay": 14,
+          "thaiLunarMonth": null,
+          "note": "แรม 14 ค่ำ",
+          "sourceId": "splendid-moons-mahanikaya",
+          "supportingSourceIds": [
+            "forest-sangha-planner"
+          ]
+        }
+      ]
+    }
+  }
+}

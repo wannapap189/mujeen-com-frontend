@@ -7,10 +7,11 @@ export const recommendations=[
  topic('light',['ตึกข้างบ้านบังแสง','A nearby building blocks light','鄰近大樓遮擋採光'],['tall-building-near-home','feng-shui-curtains','front-yard-assessment']),
  topic('entry',['ทางเข้าบ้านรกและอึดอัด','A crowded entrance','入口雜亂、擁擠'],['front-yard-assessment','feng-shui-front-door','door-gods'])]},
  {id:'finance',label:['การเงินและการค้า','Money & business','財務與生意'],intro:['ชวนสำรวจปัญหาที่เกิดขึ้นจริง พร้อมมุมมองจากศาสตร์ฮวงจุ้ยและสิ่งที่ลงมือปรับได้ โดยไม่รับรองผลด้านรายได้','Explore a practical problem alongside feng shui perspectives and actionable observations, without promises of income.','把實際問題、風水觀點與可採取的觀察方法放在一起思考，不承諾收入成果。'],topics:[
- topic('quiet-shop',['ร้านเงียบ ลูกค้าไม่เข้า','A quiet shop','店舖冷清、客人少'],['shop-sales-slow','feng-shui-front-door','caishen-worship-ajarn']),
- topic('online',['ขายออนไลน์แต่คนไม่สนใจ','Online shop gets overlooked','網店乏人留意'],['online-shop-presence','desk-reset','questions-for-learning']),
  topic('saving',['เก็บเงินไม่อยู่','Money slips away','總是留不住錢'],['money-leaks-home','feng-shui-kitchen','caishen']),
  topic('pressure',['ภาระหนี้และความกดดัน','Debt and pressure','債務與壓力'],['debt-home-zones','money-leaks-home','work-rest-boundary']),
+ topic('money-talk',['คุยเรื่องเงินกับคนรัก','Talking about money together','與伴侶談金錢'],['money-talk-couples','communication-at-home','shared-office-boundaries']),
+ topic('quiet-shop',['ร้านเงียบ ลูกค้าไม่เข้า','A quiet shop','店舖冷清、客人少'],['shop-sales-slow','feng-shui-front-door','caishen-worship-ajarn']),
+ topic('online',['ขายออนไลน์แต่คนไม่สนใจ','Online shop gets overlooked','網店乏人留意'],['online-shop-presence','desk-reset','questions-for-learning']),
  topic('negotiation',['เจรจาธุรกิจไม่ลงตัว','Business talks get stuck','生意談判陷入僵局'],['business-talk-stuck','guanyu-and-integrity','meaning-before-faith'])]},
  {id:'career',label:['งานและการเรียนรู้','Work & learning','工作與學習'],intro:['สำรวจโต๊ะทำงาน สภาพแวดล้อม และวิธีเริ่มลงมือใหม่ พร้อมอ่านเรื่องราวที่สัมพันธ์กับความตั้งใจของคุณ','Explore your desk, surroundings and ways to start again, with stories connected to your intentions.','檢視書桌、環境與重新行動的方法，閱讀與你的心意相關的故事。'],topics:[
  topic('stalled',['งานไม่ก้าวหน้า','Feeling stuck at work','工作停滯不前'],['career-stalled','questions-for-learning','facai-ajarn-khaek']),

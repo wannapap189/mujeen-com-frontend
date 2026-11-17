@@ -1,0 +1,96 @@
+[
+  {
+    "id": "nezha-spear-ring",
+    "articleIds": [
+      "ne-zha"
+    ],
+    "title": [
+      "ทวนและห่วงของนาจา",
+      "Ne Zha’s spear and ring",
+      "哪吒的槍與環"
+    ],
+    "sourceVideoId": "a9j6zehtTDc",
+    "sourceUrl": "https://www.youtube.com/watch?v=a9j6zehtTDc",
+    "sourceRange": [
+      247.599,
+      260.199
+    ],
+    "duration": 12.6,
+    "sourceDate": "2026-05-02"
+  },
+  {
+    "id": "sihuhata-four-seasons-five-elements",
+    "articleIds": [
+      "meaning-before-faith",
+      "sihuhata-ajarn-khaek"
+    ],
+    "title": [
+      "สี่หูกับสี่ฤดู ห้าตากับห้าธาตุ",
+      "Four ears, four seasons; five eyes, five elements",
+      "四耳與四季，五眼與五行"
+    ],
+    "sourceVideoId": "LqLwlUvbjqg",
+    "sourceUrl": "https://www.youtube.com/watch?v=LqLwlUvbjqg",
+    "sourceRange": [
+      695.839,
+      710.1
+    ],
+    "duration": 14.261,
+    "sourceDate": "2024-08-17"
+  },
+  {
+    "id": "thep-sian-phanan-ten-forms",
+    "articleIds": [
+      "immortal-ajarn-khaek"
+    ],
+    "title": [
+      "องค์ประธานในคำอธิบายของอาจารย์",
+      "The central figure, in the teacher’s account",
+      "老師眼中的中央主尊"
+    ],
+    "sourceVideoId": "LqLwlUvbjqg",
+    "sourceUrl": "https://www.youtube.com/watch?v=LqLwlUvbjqg",
+    "sourceRange": [
+      611,
+      624.36
+    ],
+    "duration": 13.36,
+    "sourceDate": "2024-08-17"
+  },
+  {
+    "id": "fa-chai-water-element",
+    "articleIds": [
+      "facai-ajarn-khaek"
+    ],
+    "title": [
+      "ฟาไฉไท่จื้อกับพลังงานน้ำ",
+      "Fa Chai Tai Zi and water energy",
+      "發財太子與水之能量"
+    ],
+    "sourceVideoId": "LqLwlUvbjqg",
+    "sourceUrl": "https://www.youtube.com/watch?v=LqLwlUvbjqg",
+    "sourceRange": [
+      785.76,
+      796.24
+    ],
+    "duration": 10.48,
+    "sourceDate": "2024-08-17"
+  },
+  {
+    "id": "orange-offering-meaning",
+    "articleIds": [],
+    "title": [
+      "ความหมายของการถวายส้ม",
+      "The meaning of offering oranges",
+      "供奉橙果的寓意"
+    ],
+    "sourceVideoId": "LqLwlUvbjqg",
+    "sourceUrl": "https://www.youtube.com/watch?v=LqLwlUvbjqg",
+    "sourceRange": [
+      438.319,
+      453.16
+    ],
+    "duration": 14.841,
+    "sourceDate": "2024-08-17"
+  }
+]

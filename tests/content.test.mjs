@@ -4,9 +4,11 @@ import fs from 'node:fs';
 const pages=JSON.parse(fs.readFileSync(new URL('../packages/content/pages.json',import.meta.url),'utf8'));
 const catalog=JSON.parse(fs.readFileSync(new URL('../packages/content/catalog.json',import.meta.url),'utf8'));
 test('the selected pink design, complete editorial routes and widget data survive migration',()=>{
- assert.equal(Object.keys(pages).length,810);
- for(const lang of ['th','en','zh'])assert.equal(catalog[lang].articles.length,200);
+ assert.equal(Object.keys(pages).length,1059);
+ for(const lang of ['th','en','zh'])assert.equal(catalog[lang].articles.length,241);
  for(const prefix of ['','en/','zh/']){
+  for(const y of [2026,2027])for(let m=1;m<=12;m++)assert.ok(pages[prefix+'calendar/'+y+'/'+String(m).padStart(2,'0')+'/']);
+  for(const route of ['calendar/','calendar/today/','calendar/chinese/','calendar/thai/','calendar/festivals/','journeys/muntra-siam/','private-consultation/'])assert.ok(pages[prefix+route]);
   assert.equal(pages[prefix+'tarot/card/17/'].imagePath,'/assets/tarot-social-v26/17.webp');
   const schema=JSON.parse(pages[prefix+'articles/lotus-and-calm/'].body.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   assert.ok(schema.some(x=>x['@type']==='Article'&&x.citation.length>0));

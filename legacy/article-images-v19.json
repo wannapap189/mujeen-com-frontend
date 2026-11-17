@@ -172,5 +172,47 @@
       "A MUJEEN illustration of Sihuhata, not a product photograph or historical record.",
       "MUJEEN 創作的四耳五眼插畫，並非產品實拍或歷史紀錄。"
     ]
+  },
+  {
+    "id": "facai-ajarn-khaek",
+    "image": "greetings-v18/facai.webp",
+    "imageAlt": [
+      "กุมารฟาไฉในภาพศิลปะกระดาษซ้อนของ MUJEEN",
+      "Kuman Fa Cai in MUJEEN layered-paper art",
+      "發財童子的 MUJEEN 紙雕藝術插畫"
+    ],
+    "caption": [
+      "ภาพศิลปะกระดาษซ้อนโดย MUJEEN · ดูภาพองค์จริงและรายละเอียดภายในบทความ",
+      "Layered-paper illustration by MUJEEN. Find the actual collection photograph and details below.",
+      "MUJEEN 紙雕藝術插畫；下文另附作品實拍與細節。"
+    ]
+  },
+  {
+    "id": "immortal-ajarn-khaek",
+    "image": "greetings-v18/immortal.webp",
+    "imageAlt": [
+      "เทพเซียนพนันในภาพศิลปะกระดาษซ้อนของ MUJEEN",
+      "Thep Sian Phanan in MUJEEN layered-paper art",
+      "賭仙的 MUJEEN 紙雕藝術插畫"
+    ],
+    "caption": [
+      "ภาพศิลปะกระดาษซ้อนโดย MUJEEN · ดูภาพองค์จริงและรายละเอียดภายในบทความ",
+      "Layered-paper illustration by MUJEEN. Find the actual collection photograph and details below.",
+      "MUJEEN 紙雕藝術插畫；下文另附作品實拍與細節。"
+    ]
+  },
+  {
+    "id": "sihuhata-ajarn-khaek",
+    "image": "editorial-v37/sihuhata-paper.webp",
+    "imageAlt": [
+      "ภาพกระดาษซ้อนสี่หูห้าตา MUJEEN บนฐานลวดลายมงคล ท่ามกลางเมฆและดอกเหมย",
+      "MUJEEN Sihuhata in layered paper art, seated among auspicious clouds and plum blossoms",
+      "MUJEEN 四耳五眼紙雕插畫，坐於祥雲與梅花之間"
+    ],
+    "caption": [
+      "ภาพประกอบกระดาษซ้อนสี่หูห้าตาโดย MUJEEN · ชมภาพองค์จริงได้ในบทความ",
+      "Layered paper illustration of Sihuhata by MUJEEN. The actual collection piece is pictured within the article.",
+      "MUJEEN 四耳五眼紙雕插畫；文內另附系列作品實拍。"
+    ]
   }
 ]

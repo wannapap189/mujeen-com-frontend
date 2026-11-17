@@ -1,0 +1,14 @@
+@font-face{font-family:"Noto Serif Thai";src:url('/assets/fonts/NotoSerifThai.ttf') format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:"Chonburi";src:url('/assets/fonts/Chonburi-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:"Charmonman";src:url('/assets/fonts/Charmonman-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.greeting-choose-v27{margin:1.4rem 0 1.8rem;padding:1.25rem;background:#f8e3eb;border-radius:20px;border:1px solid #e5abc2;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.greeting-choose-v27 .button{background:#2748ba;color:#fff8e9;border-color:#2748ba;min-height:54px;gap:.5rem;white-space:nowrap}
+.greeting-choose-v27 p{flex:1 1 190px;margin:0;font-size:.92rem;line-height:1.7;color:#602138}
+.greeting-choose-v27 .button:focus-visible{outline:3px solid #b98220;outline-offset:4px}
+#greeting-controls{gap:22px}
+#greeting-controls .v8-field{font-size:18px;line-height:1.7;gap:10px}
+#greeting-controls select{font-family:inherit;font-size:20px!important;line-height:1.7;min-height:60px;padding:14px 46px 14px 18px;color:#3d2130;background-color:#fff}
+#greeting-controls select option{font-family:"Noto Sans Thai","Noto Sans TC",sans-serif;font-size:20px!important;font-weight:400;line-height:1.8;padding:12px 18px;color:#3d2130;background:#fff}
+#greeting-controls select:focus-visible{outline:3px solid #284ac5;outline-offset:4px}
+@media(max-width:600px){#greeting-controls select,#greeting-controls select option{font-size:18px!important}#greeting-controls .v8-field{font-size:17px}}
+@media(max-width:600px){.greeting-choose-v27{padding:1rem}.greeting-choose-v27 .button{width:100%}.greeting-choose-v27 p{text-align:center}}

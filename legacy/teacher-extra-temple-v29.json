@@ -1,0 +1,207 @@
+[
+  {
+    "id": "temple-maoshan-lineage",
+    "articleIds": [
+      "ajarn-khaek-maoshan-lineage"
+    ],
+    "title": [
+      "อ.แขก มันตระสยาม เล่าถึงการสืบทอดวิชา",
+      "Ajarn Khaek Muntra Siam describes his teaching lineage",
+      "Ajarn Khaek Muntra Siam 講述自己的傳承"
+    ],
+    "duration": 44.2,
+    "date": "2023-10-23",
+    "video": "/assets/teachings-v29/temple-maoshan-lineage.mp4",
+    "poster": "/assets/teachings-v29/temple-maoshan-lineage.webp",
+    "tracks": {
+      "th": "/assets/teachings-v29/temple-maoshan-lineage.th.vtt",
+      "en": "/assets/teachings-v29/temple-maoshan-lineage.en.vtt",
+      "zh-Hant": "/assets/teachings-v29/temple-maoshan-lineage.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=PrvXHS48J6U",
+        "date": "2023-10-23",
+        "start": 98.4,
+        "end": 142.6
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "end": 3.55,
+        "text": [
+          "ทำไมวิชาฮวงจุ้ยระบบเต๋าเหมาซานถึงสำคัญ",
+          "Why is the Maoshan Taoist feng shui system important?",
+          "為何茅山道教風水這門學問如此重要？"
+        ]
+      },
+      {
+        "start": 3.6,
+        "end": 7.55,
+        "text": [
+          "เราอยากจะบอกว่า ศาสตร์ความเชื่อระบบวิชาฮวงจุ้ยเต๋าเหมาซาน",
+          "I would say that this system of Maoshan Taoist feng shui",
+          "我想說，茅山道教風水這套信仰與學問"
+        ]
+      },
+      {
+        "start": 7.6,
+        "end": 11.1,
+        "text": [
+          "มีการตกทอดมาเป็นระยะเวลาอันยาวนาน",
+          "has been passed down over a long period of time.",
+          "已經傳承了很長的時間。"
+        ]
+      },
+      {
+        "start": 11.15,
+        "end": 17.85,
+        "text": [
+          "และปัจจุบันนี้ คนที่รับสืบทอดวิชาฮวงจุ้ยระบบเต๋าเหมาซานอย่างถูกต้อง",
+          "As for who has properly received this Maoshan Taoist feng shui system today,",
+          "而今天，真正承接這套茅山道教風水傳承的人，"
+        ]
+      },
+      {
+        "start": 18.05,
+        "end": 20.75,
+        "text": [
+          "เราอยากจะบอกว่ามีเราแต่เพียงผู้เดียวเท่านั้น",
+          "I wish to say that I am the only one.",
+          "我想說，只有我一人。"
+        ]
+      },
+      {
+        "start": 21.35,
+        "end": 26.65,
+        "text": [
+          "เพราะว่าหากคุณไปค้นคว้าตำราทั้งหมดในโลก ณ ปัจจุบันนี้",
+          "Because if you searched all the books in the world today,",
+          "因為，即使你查閱現今世上所有的典籍，"
+        ]
+      },
+      {
+        "start": 26.75,
+        "end": 32.85,
+        "text": [
+          "คุณก็จะไม่เจอศาสตร์ความเชื่อระบบเต๋าเหมาซานที่เรานำมาเผยแพร่ แม้แต่ข้อเดียว",
+          "you would not find even one of the Maoshan Taoist teachings that I share.",
+          "也找不到我所傳授的茅山道教學問中的任何一項。"
+        ]
+      },
+      {
+        "start": 33.08,
+        "end": 37.2,
+        "text": [
+          "เนื่องจากศาสตร์ความเชื่อเหล่านี้ถูกเก็บงำเอาไว้สำหรับ",
+          "These teachings were kept in reserve for",
+          "因為這些學問一直只保留給"
+        ]
+      },
+      {
+        "start": 37.3,
+        "end": 42,
+        "text": [
+          "เจ้าสำนัก หรือผู้ที่จะเป็นผู้คุมวิทยาการจีนทั้งห้า",
+          "heads of schools, or those overseeing the five Chinese disciplines,",
+          "掌門，或掌管中華五術的人，"
+        ]
+      },
+      {
+        "start": 42.1,
+        "end": 44.05,
+        "text": [
+          "ในสมัยอดีตเท่านั้น",
+          "in former times.",
+          "在過去的時代，只有他們才能掌握。"
+        ]
+      }
+    ],
+    "context": [
+      "คำอธิบายของ อ.แขก มันตระสยาม เกี่ยวกับสายวิชาของตน",
+      "The teacher's account of his own lineage",
+      "老師對自身傳承的說明"
+    ]
+  },
+  {
+    "id": "temple-family-story",
+    "articleIds": [
+      "muntra-siam-thirty-million-story"
+    ],
+    "title": [
+      "ลูกสาวเล่าความยินดีของครอบครัว",
+      "A daughter shares her family's joy",
+      "女兒分享一家人的喜悅"
+    ],
+    "duration": 20.35,
+    "date": "2025-11-19",
+    "video": "/assets/teachings-v29/temple-family-story.mp4",
+    "poster": "/assets/teachings-v29/temple-family-story.webp",
+    "tracks": {
+      "th": "/assets/teachings-v29/temple-family-story.th.vtt",
+      "en": "/assets/teachings-v29/temple-family-story.en.vtt",
+      "zh-Hant": "/assets/teachings-v29/temple-family-story.zh-Hant.vtt"
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=HqPMff5AFe8",
+        "date": "2025-11-19",
+        "start": 43.3,
+        "end": 63.65
+      }
+    ],
+    "cues": [
+      {
+        "start": 0.08,
+        "end": 1.5,
+        "text": [
+          "เราถูก 30 ล้าน",
+          "We won 30 million baht.",
+          "我們中了三千萬泰銖。"
+        ]
+      },
+      {
+        "start": 1.62,
+        "end": 3.8,
+        "text": [
+          "เงินจริง ๆ ไปขึ้นเงินสนามบินน้ำ",
+          "Real money. We went to claim it at Sanambin Nam.",
+          "是真正的獎金。我們到 Sanambin Nam 兌獎。"
+        ]
+      },
+      {
+        "start": 3.85,
+        "end": 4.8,
+        "text": [
+          "ไปด้วยกันทั้งครอบครัว",
+          "The whole family went together.",
+          "全家人一起去。"
+        ]
+      },
+      {
+        "start": 4.85,
+        "end": 8.68,
+        "text": [
+          "คือดีใจแบบที่สุดในชีวิตแล้ว",
+          "It was the happiest moment of my life.",
+          "那是我一生中最開心的時刻。"
+        ]
+      },
+      {
+        "start": 17.44,
+        "end": 20.3,
+        "text": [
+          "เขาจะเอาทองมาหล่อหัวใจอุปคุต",
+          "They will bring gold to cast Upakut's heart.",
+          "他們會帶黃金來鑄造 Upakut 的心臟。"
+        ]
+      }
+    ],
+    "context": [
+      "ลูกสาวเล่าเรื่องของครอบครัว โดยคุณแม่เป็นเจ้าของสลาก",
+      "The daughter narrates the family's experience; her mother owned the ticket.",
+      "由女兒講述一家人的經歷；彩票持有人是她的母親。"
+    ]
+  }
+]
