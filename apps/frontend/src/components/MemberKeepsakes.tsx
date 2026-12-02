@@ -3,7 +3,7 @@ import {useEffect,useState} from 'react';
 import type {Locale} from '@mujeen/content/types';
 import {api} from '@/lib/api';
 import {useSession} from './SessionProvider';
-type Reading={id:string;ids:number[];at:string};
+type Reading={id:string;ids:number[];at:string;topic:string;deckVersion:string};
 type Preferences={consents:Record<string,boolean>;policyVersion:string};
 const choices=[
  ['editorial_updates',['เรื่องคัดสรรและความรู้ใหม่','New stories and discoveries','精選故事與新知']],
@@ -17,7 +17,7 @@ export function MemberKeepsakes({locale}:{locale:Locale}){
  if(!user)return null;
  return <>
   <section className="surface member-keepsakes"><span className="eyebrow">YOUR PERSONAL COLLECTION</span><h2>{L(['ไพ่ที่เก็บไว้ กลับมาอ่านได้อีก','Keep a reading. Return to it.','收藏一組牌，隨時再回味。'])}</h2><p>{L(['เก็บ 30 ชุดล่าสุดในบัญชีของคุณ เปิดดูข้ามอุปกรณ์ได้เมื่อเข้าสู่บัญชีเดียวกัน','Your latest 30 saved readings stay with your account, available on another device when you sign in.','帳戶保留最近 30 組已收藏牌卡，登入相同帳戶即可跨裝置查看。'])}</p>
-   {!ready?<p>{L(['กำลังโหลดรายการของคุณ…','Loading your collection…','正在載入你的收藏…'])}</p>:!readings.length?<a className="button" href={prefix+'/tarot/'}>{L(['เลือกไพ่ชุดแรกของคุณ','Choose your first reading','選擇第一組牌'])} ↗</a>:<div className="member-readings">{readings.slice(0,6).map(reading=><a className="member-reading" key={reading.id} href={prefix+'/tarot/?cards='+reading.ids.join(',')}><div>{reading.ids.map(id=><img key={id} src={'/assets/tarot-v18/front-'+String(id).padStart(2,'0')+'.webp'} width={108} height={162} alt={'MUJEEN Tarot · '+String(id).padStart(2,'0')} loading="lazy"/>)}</div><time dateTime={reading.at}>{new Date(reading.at).toLocaleDateString(['th-TH','en-GB','zh-TW'][i])}</time><span>{L(['เปิดอ่านอีกครั้ง','Read again','再次閱讀'])} ↗</span></a>)}</div>}
+   {!ready?<p>{L(['กำลังโหลดรายการของคุณ…','Loading your collection…','正在載入你的收藏…'])}</p>:!readings.length?<a className="button" href={prefix+'/tarot/'}>{L(['เลือกไพ่ชุดแรกของคุณ','Choose your first reading','選擇第一組牌'])} ↗</a>:<div className="member-readings">{readings.slice(0,6).map(reading=><a className="member-reading" key={reading.id} href={prefix+'/tarot/?deck=oracle52-v1&topic='+encodeURIComponent(reading.topic)+'&cards='+reading.ids.join(',')}><div>{reading.ids.map(id=><img key={id} src={'/assets/oracle52/front-'+String(id+1).padStart(2,'0')+'.webp'} width={108} height={162} alt={'MUJEEN Oracle 52 · '+String(id).padStart(2,'0')} loading="lazy"/>)}</div><time dateTime={reading.at}>{new Date(reading.at).toLocaleDateString(['th-TH','en-GB','zh-TW'][i])}</time><span>{L(['เปิดอ่านอีกครั้ง','Read again','再次閱讀'])} ↗</span></a>)}</div>}
    {readings.length>6&&<a className="text-link" href={prefix+'/tarot/#tarot-history'}>{L(['ดูไพ่ที่บันทึกทั้งหมด','View all saved readings','查看全部收藏牌卡'])} ↗</a>}
   </section>
   <section className="surface member-preferences"><h2>{L(['เลือกเรื่องที่อยากติดตาม','Choose what you follow','選擇想關注的內容'])}</h2><p>{L(['คุณเลือกได้ว่าจะอนุญาตให้ MUJEEN ส่งข่าวประเภทใด และกลับมาเปลี่ยนใจได้เสมอ','Choose the kinds of MUJEEN updates you consent to receive. You can change these choices at any time.','自行選擇同意接收的 MUJEEN 資訊類型，之後可隨時更改。'])}</p><div className="member-consents">{choices.map(([key,label])=><label key={key}><input type="checkbox" disabled={!ready||busy} checked={!!consents[key]} onChange={e=>setConsents({...consents,[key]:e.target.checked})}/><span>{L(label)}</span></label>)}</div>

@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+const root=path.resolve(import.meta.dirname,'..');
+const require=createRequire(path.join(root,'apps/frontend/package.json'));
+const sharp=require(path.join(root,'node_modules/.pnpm',fs.readdirSync(path.join(root,'node_modules/.pnpm')).find(x=>x.startsWith('sharp@')),'node_modules/sharp'));
+const source=process.argv[2];if(!source)throw Error('Provide the approved generated PNG');
+const folder=path.join(root,'legacy/dist/assets/siam-si');fs.mkdirSync(folder,{recursive:true});
+const target=path.join(folder,'fortune-vessel.webp');
+await sharp(source).resize({width:800,withoutEnlargement:true}).webp({quality:94,alphaQuality:100}).toFile(target);
+const pub=path.join(root,'apps/frontend/public/assets/siam-si');fs.mkdirSync(pub,{recursive:true});fs.copyFileSync(target,path.join(pub,'fortune-vessel.webp'));
+const meta=await sharp(target).metadata();console.log(JSON.stringify({asset:target,width:meta.width,height:meta.height,alpha:meta.hasAlpha}));

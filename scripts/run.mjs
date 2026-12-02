@@ -3,7 +3,7 @@ import {createRequire} from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
 const root=path.resolve(import.meta.dirname,'..');
-if(fs.existsSync(path.join(root,'.env')))process.loadEnvFile(path.join(root,'.env'));
+if(process.env.MUJEEN_SKIP_ENV_FILE!=='1'&&fs.existsSync(path.join(root,'.env')))process.loadEnvFile(path.join(root,'.env'));
 const mode=process.argv[2]||'dev';
 if(!['dev','start'].includes(mode))throw Error('Use dev or start.');
 const frontPort=process.env.FRONTEND_PORT||'3000',backPort=process.env.BACKEND_PORT||'3101';

@@ -42,6 +42,8 @@ const {addPeopleStories}=await import('./people-v26.mjs');
 addPeopleStories();
 const {addTarotSharePages}=await import('./tarot-share-v26.mjs');
 addTarotSharePages();
+const {addOracle52SharePages}=await import('./oracle52-share.mjs');
+addOracle52SharePages();
 const {finalizeLanguages}=await import('./traditional-v15.mjs');
 const {enhanceCalendar}=await import('./almanac-page-v27.mjs');
 enhanceCalendar();
@@ -94,3 +96,6 @@ const {applySeo}=await import('./seo-v8.mjs');
 applySeo();
 const {addLlmsIndex}=await import('./llms-v44.mjs');
 addLlmsIndex();
+
+const {refineUxV46}=await import('./ux-refinements-v46.mjs');
+refineUxV46();

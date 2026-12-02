@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./types": "./types.ts",
+    "./journeys": "./journeys.ts",
     "./i18n": "./i18n.ts",
     "./catalog": "./catalog.json",
     "./pages": "./pages.json",

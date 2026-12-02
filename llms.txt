@@ -2,17 +2,17 @@
 
 > MUJEEN (มูจีน) is a Thai, English and Traditional Chinese editorial website about deities, worship, blessings, Chinese cultural traditions and places of faith. Its featured destination is วิหารเซียนมันตระสยาม (Muntra Siam temple) in Pathum Thani, Thailand.
 
-The community and editorial website is intended for www.mujeen.com. The related devotional-art brand and collection website is www.mujeen.co.th. Articles, temple information and enquiries on this site have a different role from the collection catalogue.
+Editorial index updated: 2 December 2026 (Asia/Bangkok). This index reflects the current source and local preview; it is not a statement that the production website has been updated. URLs use the intended canonical domain, www.mujeen.com.
 
-Editorial index updated: 18 November 2026 (Asia/Bangkok).
+The community and editorial website is intended for www.mujeen.com. The related devotional-art brand and collection website is www.mujeen.co.th. Articles, temple information and enquiries have a different role from the collection catalogue.
 
-Names used on this site: สี่หูห้าตาเทพเซียนพนัน; กุมารฟาไฉเทพเซียนพนัน; เทพเซียนพนัน. MUJEEN is the brand name, not part of these deity names. อ.แขก มันตระสยาม (Ajarn Khaek Muntra Siam) is the teacher featured in the linked explanations and interviews.
+Names used on this site: สี่หูห้าตาเทพเซียนพนัน; กุมารฟาไฉเทพเซียนพนัน; เทพเซียนพนัน; จูสี่ฮู้อ่องเอี่ย. MUJEEN is the brand name, not part of these deity names. อ.แขก มันตระสยาม (Ajarn Khaek Muntra Siam) is the teacher featured in the linked explanations and interviews.
 
 Detailed home-worship guides are provided after acquiring a devotional piece. Public articles introduce the deity, its attributed qualities and general context; they do not replace the guide supplied to the devotee.
 
 Worship customs and the qualities attributed to deities are presented within their religious or cultural traditions. Personal experiences and reported stories are attributed to their speakers and original publications; they do not establish guaranteed outcomes. Hong Kong Observatory lunar-date data is distinct from MUJEEN's cultural almanac interpretations. Visit times, ceremony schedules, reservations and available collection editions are confirmed through the team.
 
-Some website artwork is illustrative or edited; captions identify its context. Article source links and original recordings provide further context. This file describes public editorial content and does not grant a licence to reuse images, video or writing.
+Some website artwork is illustrative or edited; captions identify its context. Article source links and original recordings provide further context. This file describes public content and does not grant a licence to reuse images, video or writing.
 
 ## Start here and languages
 
@@ -20,32 +20,45 @@ Some website artwork is illustrative or edited; captions identify its context. A
 - [MUJEEN English](https://www.mujeen.com/en/): English edition.
 - [MUJEEN 繁體中文](https://www.mujeen.com/zh/): Traditional Chinese edition.
 - [Discover MUJEEN](https://www.mujeen.com/discover/): Explore the editorial topics and features.
+- [คลังความรู้](https://www.mujeen.com/articles/): 241 articles with source links and category filters. The complete Thai article index appears below.
+
+## Greeting cards, oracle cards and Siam Si
+
+- [การ์ดอวยพร MUJEEN](https://www.mujeen.com/greetings/): Customisable greeting cards for 11 deities, including Guanyin and Ju Si. Each preview includes a deity description and story link. Choose the deity, blessing, colour and card language, or let the site choose; save an image to share.
+- [การ์ดเจ้าแม่กวนอิม](https://www.mujeen.com/greetings/?deity=guanyin): Open the Guanyin greeting card directly.
+- [การ์ดจูสี่ฮู้อ่องเอี่ย](https://www.mujeen.com/greetings/?deity=ju-si): Open the Ju Si greeting card directly.
+- [ไพ่สี่หูห้าตาเทพเซียนพนัน 52 ใบ](https://www.mujeen.com/tarot/): The current MUJEEN oracle deck replaces the earlier 22-card set. Select 1, 3 or 5 cards, explore the illustrated stories and read newly written MUJEEN interpretations. The /tarot/ URL is retained for continuity.
+- [จูสี่ฮู้อ่องเอี่ย เทพผู้ชี้ทาง](https://www.mujeen.com/devotion/ju-si-hu-ong-ia/): Thai article on the deity, Siam Si and teacher-to-student lessons, attributed to Ajarn Khaek's linked original posts and recordings.
+- [เสี่ยงเซียมซี 60 ใบ](https://www.mujeen.com/devotion/siam-si/): Thai interactive Siam Si with a shaking vessel, 60 readings and practical reflections. Two- and three-digit numbers are random entertainment and are generated independently of the slip number.
+
+Oracle interpretations, greeting wishes and Siam Si readings are MUJEEN editorial compositions, not verbatim teachings, ritual texts or guaranteed predictions. Protected member readings and private histories are not included in this index. Ju Si and Siam Si currently have Thai pages only. The separate digital book accompanying the 52-card project is not published on this website.
 
 ## Muntra Siam temple and Ajarn Khaek
 
 - [วิหารเซียนมันตระสยาม](https://www.mujeen.com/journeys/muntra-siam/): Temple introduction, linked articles, worship context and visit enquiries.
-- [คู่มือเยี่ยมวิหารครั้งแรก](https://www.mujeen.com/articles/muntra-siam-first-visit/): What to ask and prepare before a first visit.
-- [อ.แขก มันตระสยาม และวิชาที่ถ่ายทอด](https://www.mujeen.com/articles/ajarn-khaek-maoshan-lineage/): Introduction to the teacher and his explanations of the tradition.
-- [ลานสักการะ ดวงดาว และฮวงจุ้ย](https://www.mujeen.com/articles/muntra-siam-courtyard-stars/): The courtyard and its meaning according to the featured teaching.
-- [ความหมายของสิ่งถวาย](https://www.mujeen.com/articles/muntra-siam-offerings-guide/): Oranges, oil and rice, with preparation guidance.
-- [พิธีเดินดาว](https://www.mujeen.com/articles/muntra-siam-star-walking-ritual/): Background to the ritual and questions to ask before attending.
+- [วิหารเซียนมันตระสยาม ขอพรอย่างไร? คู่มือไหว้และเตรียมตัวไปครั้งแรก](https://www.mujeen.com/articles/muntra-siam-first-visit/): รู้จักจุดหมายศรัทธาในลาดหลุมแก้ว ปทุมธานี ผ่านองค์เทพ คำอธิบายของ อ.แขก มันตระสยาม และกิจกรรมที่มีบันทึกจริง พร้อมวางแผนก่อนมาเยือน
+- [อ.แขก มันตระสยาม คือใคร? รู้จักผู้ถ่ายทอดวิชาฮวงจุ้ยเต๋าเหมาซาน](https://www.mujeen.com/articles/ajarn-khaek-maoshan-lineage/): ทำไมการจัดพื้นที่ ดวงดาว ฤกษ์ และตะเกียงจึงอยู่ในเรื่องเดียวกัน รู้จักแนวทางที่ อ.แขก มันตระสยามอธิบายผ่านรายการและวิหารเซียนที่ปทุมธานี
+- [ฮวงจุ้ยวิหารเซียนมันตระสยาม: ทำไมลานสักการะจึงเชื่อมกับดวงดาว](https://www.mujeen.com/articles/muntra-siam-courtyard-stars/): อ่านความหมายของลานสักการะผ่านคำอธิบาย อ.แขก มันตระสยาม ตั้งแต่องค์เทพสามองค์แรกไปจนถึงตะเกียงและความสัมพันธ์กับดวงดาว
+- [ไหว้วิหารเซียนมันตระสยาม ถวายอะไร? ความหมายของส้ม น้ำมัน และข้าวสาร](https://www.mujeen.com/articles/muntra-siam-offerings-guide/): ฟัง อ.แขก มันตระสยามอธิบายความหมายของส้ม ตะเกียง และข้าวสารที่ตั้งใจนำไปช่วยผู้คน พร้อมเตรียมของให้เหมาะกับการไปครั้งนี้
+- [พิธีเดินดาวคืออะไร? เข้าใจศาสตร์เต๋าเหมาซานก่อนร่วมพิธี](https://www.mujeen.com/articles/muntra-siam-star-walking-ritual/): เข้าใจความหมายของตำแหน่งดาว ฮู้ และตะเกียง จากรายการของ อ.แขก มันตระสยาม พร้อมรู้ว่าการมาเยือนทั่วไปต่างจากรอบพิธีอย่างไร
 - [ความรู้จาก อ.แขก](https://www.mujeen.com/knowledge/ajarn-khaek/): Source-linked explanations and video excerpts.
-- [บันทึกพิธีกรรม](https://www.mujeen.com/rituals/): A selection of past ceremonies; current schedules require confirmation.
+- [บันทึกพิธีกรรม](https://www.mujeen.com/rituals/): A selection of past ceremonies; follow the team for current news and schedules.
 
 ## Deities and devotion
 
 - [รู้จักองค์เทพ](https://www.mujeen.com/deities/): An introduction to the deities featured by MUJEEN.
-- [สี่หูห้าตาเทพเซียนพนัน คือใคร? ขอพรโชคลาภและไหวพริบ](https://www.mujeen.com/articles/sihuhata-ajarn-khaek/): Qualities associated with fortune and resourcefulness in Ajarn Khaek's explanation.
-- [กุมารฟาไฉเทพเซียนพนัน ขอพรเรื่องอะไร? การงานและการเจรจา](https://www.mujeen.com/articles/facai-ajarn-khaek/): Devotional meaning associated with work, negotiation and good fortune.
-- [เทพเซียนพนัน คือใคร? ขอพรโชคลาภและการค้า](https://www.mujeen.com/articles/immortal-ajarn-khaek/): The deity's place in the temple and beliefs about fortune and trade.
-- [เหม่งซึ้ง เทพประตู คือใคร? ความหมายของการคุ้มครองบ้าน](https://www.mujeen.com/articles/door-gods/): Paired door guardians and beliefs about protecting the home.
-- [ก่อนบูชาสี่หูห้าตาเทพเซียนพนัน ควรรู้อะไร?](https://www.mujeen.com/articles/meaning-before-faith/): Context and questions before acquiring a devotional piece; the detailed worship guide is supplied afterwards.
+- [สี่หูห้าตาเทพเซียนพนัน คือใคร? ขอพรโชคลาภและไหวพริบ](https://www.mujeen.com/articles/sihuhata-ajarn-khaek/): รู้จักสี่หูห้าตาเทพเซียนพนัน คุณด้านโชคลาภ ไหวพริบ และการเจรจา พร้อมเรื่องเล่าจาก อ.แขก มันตระสยาม และข้อควรรู้ก่อนบูชา
+- [กุมารฟาไฉเทพเซียนพนัน ขอพรเรื่องอะไร? การงานและการเจรจา](https://www.mujeen.com/articles/facai-ajarn-khaek/): กุมารฟาไฉเทพเซียนพนันคือใคร และผู้ศรัทธาขอพรเรื่องอะไร ฟังคำอธิบาย อ.แขก มันตระสยาม เรื่องการงาน การประมูล การต่อรอง และโชคลาภ
+- [เทพเซียนพนัน คือใคร? ขอพรโชคลาภและการค้า](https://www.mujeen.com/articles/immortal-ajarn-khaek/): รู้จักเทพเซียนพนัน องค์ประธานวิหารเซียนมันตระสยาม กับความเชื่อเรื่องโชคลาภและการค้า ตามคำอธิบายของ อ.แขก มันตระสยาม
+- [เจ้าแม่กวนอิมช่วยเรื่องอะไร? ประวัติ รูปเคารพ และเรื่องที่คนขอพร](https://www.mujeen.com/articles/guanyin/): รู้จักกวนอิมหรือ觀音 พระโพธิสัตว์แห่งความเมตตา เหตุที่มีหลายรูปเคารพ และคำถามเรื่องอาหารในการบูชา
+- [เหม่งซึ้ง เทพประตู คือใคร? ความหมายของการคุ้มครองบ้าน](https://www.mujeen.com/articles/door-gods/): เหม่งซึ้ง หรือเทพประตู เป็นใคร ทำไมจึงเป็นองค์คู่ รู้จักคติการคุ้มครองบ้านและความหมายของการบูชา ก่อนเลือกองค์ที่เหมาะกับพื้นที่ของคุณ
+- [ก่อนบูชาสี่หูห้าตาเทพเซียนพนัน ควรรู้อะไร?](https://www.mujeen.com/articles/meaning-before-faith/): เริ่มจากคุณของสี่หูห้าตาเทพเซียนพนัน เรื่องโชคลาภ ไหวพริบ และการเจรจา แล้วรู้จักสิ่งที่ควรสอบถามก่อนอัญเชิญองค์บูชา
 
 ## Places and people's stories
 
 - [สถานที่ขอพรในประเทศไทย](https://www.mujeen.com/journeys/thailand/): Thai places of faith, their stories, customs and visit preparation.
 - [สถานที่ขอพรทั่วโลก](https://www.mujeen.com/journeys/world/): International temples and sacred places, with source links in each article.
-- [เรื่องศรัทธาจากทั่วโลก](https://www.mujeen.com/stories/): Stories about deities, worship, belief and asking for blessings.
+- [เรื่องศรัทธาจากทั่วโลก](https://www.mujeen.com/stories/): Stories about deities, worship, belief and asking for blessings, with original reporting linked where available.
 - [ข่าวและเรื่องเล่าจากมันตระสยาม](https://www.mujeen.com/stories/muntra-siam/): Reporting, interviews and personal accounts with links to original sources.
 
 ## Calendars and reading
@@ -54,7 +67,7 @@ Some website artwork is illustrative or edited; captions identify its context. A
 - [วันพระจีนรายเดือน](https://www.mujeen.com/calendar/chinese/): Chinese worship days by month.
 - [วันพระไทยรายเดือน](https://www.mujeen.com/calendar/thai/): Thai Buddhist observance days by month.
 - [เทศกาลจีน](https://www.mujeen.com/calendar/festivals/): Festival dates and preparation context.
-- [ห้องสมุด MUJEEN](https://www.mujeen.com/library/): Books and reading guides; available language editions are indicated on the relevant page.
+- [ห้องสมุด MUJEEN](https://www.mujeen.com/library/): Book introductions and access information. The owner's existing reading platform is intended to handle access; its destination URL has not yet been supplied.
 
 ## Enquiries, collections and rights
 
@@ -63,6 +76,272 @@ Some website artwork is illustrative or edited; captions identify its context. A
 - [คอลเลกชันและบริการ](https://www.mujeen.com/collection-services/): Introduction and links to the MUJEEN collection brand.
 - [MUJEEN devotional-art brand](https://www.mujeen.co.th/): The related collection website.
 - [ลิขสิทธิ์และการใช้เนื้อหา](https://www.mujeen.com/content-rights/): Ownership, attribution and reuse information.
+
+## Complete Thai article index — 241 articles
+
+Headlines and summaries below are generated from the same current editorial catalogue used by the website. Each article supplies its own sources and context. Translated article routes use the /en/ and /zh/ prefixes.
+
+### ภูมิปัญญากับชีวิต
+
+- [ก่อนบูชาสี่หูห้าตาเทพเซียนพนัน ควรรู้อะไร?](https://www.mujeen.com/articles/meaning-before-faith/): เริ่มจากคุณของสี่หูห้าตาเทพเซียนพนัน เรื่องโชคลาภ ไหวพริบ และการเจรจา แล้วรู้จักสิ่งที่ควรสอบถามก่อนอัญเชิญองค์บูชา
+- [จัดโต๊ะตามฮวงจุ้ย เริ่มเก็บข้อมูลอะไรให้คำแนะนำใช้ได้กับงานจริง](https://www.mujeen.com/articles/questions-for-learning/): จัดโต๊ะใหม่แล้วแต่ยังทำงานไม่สะดวก ปัญหาอาจชัดขึ้นเมื่อเริ่มจากจังหวะที่ต้องหยุดงานจริง ๆ
+- [ฮวงจุ้ยคืออะไร? รู้จักวิธีอ่านบ้าน ก่อนเริ่มย้ายเฟอร์นิเจอร์](https://www.mujeen.com/articles/feng-shui/): ฮวงจุ้ยเริ่มตรงไหน ระหว่างทิศบ้าน ตำแหน่งโต๊ะ และของมงคล? เริ่มง่ายกว่าด้วยการรู้ว่ากำลังใช้ศาสตร์นี้ตอบคำถามอะไร
+- [เต๋าคืออะไร? จากคำว่า “วิถี” สู่ภาพเซียนและพิธีกรรมจีน](https://www.mujeen.com/articles/daoism/): คำว่าเต๋าปรากฏทั้งในหนังสือปรัชญา ภาพเซียน และพิธีกรรม ความน่าสนใจอยู่ที่สิ่งเหล่านี้เกี่ยวข้องกัน แต่ไม่ได้อธิบายด้วยประโยคเดียวทั้งหมด
+- [ก่อนแชร์เรื่องสายมู: ดูต้นทางอย่างไรให้เล่าต่อได้อย่างมั่นใจ](https://www.mujeen.com/articles/belief-sources/): คลิปดัง ภาพพิธีจริง และคำรับรองจากคนรู้จักให้น้ำหนักต่างกัน ก่อนแชร์เรื่องสายมู ลองดูว่าข้อมูลชิ้นนั้นยืนยันอะไรได้จริง
+- [หยินหยางคืออะไร? เข้าใจสมดุลผ่านจังหวะทำงานและพัก](https://www.mujeen.com/articles/yin-yang/): หยินหยางไม่ได้แบ่งโลกออกเป็นฝ่ายดีและฝ่ายร้าย ความหมายที่น่าใช้กว่าคือการมองสิ่งสองด้านซึ่งเปลี่ยนแปลงและพึ่งพากัน
+- [ธาตุทั้งห้า: ไม้ ไฟ ดิน ทอง น้ำ ช่วยอ่านคำแนะนำฮวงจุ้ยอย่างไร](https://www.mujeen.com/articles/five-elements/): ได้ยินว่าเพิ่มธาตุไม้แล้วดี แต่ต้องเพิ่มต้นไม้ สีเขียว หรือเฟอร์นิเจอร์ไม้? คำว่าอู่สิงต้องเข้าใจก่อนนำไปจัดห้อง
+- [เกิดต้นปีนับนักษัตรไหน? วิธีเช็ก 12 ปีจีนให้ตรงวันเกิด](https://www.mujeen.com/articles/chinese-zodiac/): เกิดต้นปีแล้วเว็บบอกนักษัตรไม่ตรงกัน อาจไม่ได้กรอกผิด แต่กำลังใช้วันเปลี่ยนปีคนละแบบ
+- [อ่านชื่อปีจีนให้เป็น: ทำไมก้านฟ้า–กิ่งดินจึงวนครบ 60](https://www.mujeen.com/articles/sexagenary-cycle/): เห็นคำว่า甲子หรือ丙午บนปฏิทินแล้วอ่านไม่ออก เริ่มจากโครงสร้างสองชุดตัวอักษร จะเข้าใจง่ายกว่าท่องชื่อทั้งหมดทันที
+- [ปฏิทินจีนอ่านอย่างไร? เทียบวันเทศกาลให้ตรงและไม่หลงเดือนอธิกมาส](https://www.mujeen.com/articles/chinese-calendar/): เทศกาลจีนตรงวันไหนในปีนี้ ใช้วันที่จากโพสต์ปีก่อนไม่ได้เสมอไป เพราะวันที่จีนกับวันที่สากลเดินคนละระบบ
+- [ฮวงจุ้ยเต๋าเหมาซาน: อ.แขก มันตระสยามอ่านบ้านผ่านธรรมชาติอย่างไร](https://www.mujeen.com/articles/maoshan-feng-shui/): ชื่อฮวงจุ้ยเต๋าเหมาซานฟังเหมือนคำเดียว แต่ อ.แขก มันตระสยาม อธิบายให้เริ่มเข้าใจจากคำว่าเต๋าและการอยู่ร่วมกับพลังธรรมชาติ
+- [กั้นม่านแล้วนับเป็นสองห้องไหม? คำตอบเรื่องฮวงจุ้ยที่คนอยู่ห้องเล็กควรรู้](https://www.mujeen.com/articles/feng-shui-curtains/): กั้นม่านแล้วถือว่าได้ห้องเพิ่มอีกหนึ่งห้องไหม? คำตอบของ อ.แขก มันตระสยาม แยกจำนวนห้องออกจากสภาวะของพื้นที่
+- [ประตูควรเปิดเข้าหรือออก? อ่านคำแนะนำเหมาซานให้ตรงก่อนคุยกับช่าง](https://www.mujeen.com/articles/feng-shui-front-door/): คำว่าเปิดเข้าและเปิดออกอาจทำให้คุยกันคนละภาพ โดยเฉพาะเมื่อประตูรั้วกับประตูบ้านถูกเรียกรวมว่าประตูหน้า
+- [ฮวงจุ้ยห้องครัว: ทำไมเกลือ พริกแห้ง และน้ำมันจึงมีบทบาทในเหมาซาน](https://www.mujeen.com/articles/feng-shui-kitchen/): เกลือ พริกแห้ง และน้ำมันเป็นของธรรมดาในครัว แต่ในคำอธิบายของ อ.แขก มันตระสยาม ของทั้งสามมีบทบาทเชิงสัญลักษณ์ต่างกัน
+- [ฮวงจุ้ยห้องนอน: เริ่มดูรอบหัวเตียง ก่อนย้ายเตียงทั้งห้อง](https://www.mujeen.com/articles/feng-shui-bedroom/): ก่อนย้ายเตียงเพราะกลัวว่านอนผิดทิศ ลองดูรอบหัวเตียงก่อนว่ามีอะไรเคลื่อนไหวหรือส่งเสียงอยู่เป็นประจำ
+- [ร้านเงียบทั้งที่ของดี: ลองเดินเป็นลูกค้าแล้วแก้สามจุดที่ทำให้เลือกยาก](https://www.mujeen.com/articles/shop-sales-slow/): ร้านดูสวยแต่ลูกค้าไม่หยุดดู ลองเดินเข้าร้านเหมือนคนที่ไม่เคยมา แล้วสังเกตว่าเห็นอะไรและต้องถามอะไรบ้าง
+- [ขายออนไลน์แต่คนเลื่อนผ่าน: ปรับภาพเปิด เสียง และตัวตนให้จำร้านได้](https://www.mujeen.com/articles/online-shop-presence/): ขายของชิ้นเดิมแต่คนเลื่อนผ่าน ภาพ เสียง และวิธีนำเสนออาจทำให้คนดูยังไม่เข้าใจว่าสินค้าของเราน่าสนใจตรงไหน
+- [เก็บเงินไม่อยู่กับฮวงจุ้ยบ้าน: สามจุดชำรุดที่ อ.แขก มันตระสยามให้ดู](https://www.mujeen.com/articles/money-leaks-home/): เก็บเงินไม่อยู่ทำให้เรื่องน้ำรั่วหรือของแตกในบ้านชวนกังวลได้ง่าย แยกสิ่งที่ต้องซ่อมออกจากสิ่งที่ต้องตรวจในรายจ่าย จะเริ่มแก้ได้ชัดกว่า
+- [ฮวงจุ้ยหลังบ้านกับเรื่องหนี้: ทำความเข้าใจน้ำขังและระดับพื้นที่อาจารย์กล่าวถึง](https://www.mujeen.com/articles/debt-home-zones/): เมื่อภาระหนี้หนักขึ้น คำอธิบายเรื่องหลังบ้านอาจสะดุดใจ สิ่งสำคัญคือรู้ว่าต้นทางพูดถึงลักษณะใด และไม่ปล่อยให้ความกังวลพาไปรื้อบ้านทันที
+- [เจรจางานไม่ลงตัว: เข้าใจคติเรื่องประตู แล้วเตรียมคุยให้รู้ว่าติดตรงไหน](https://www.mujeen.com/articles/business-talk-stuck/): เจรจาแล้ววนอยู่ที่เดิม ลองแยกสองเรื่องออกจากกัน: ประตูที่อาจารย์กล่าวถึง และประเด็นที่ยังตกลงกันไม่ได้จริง ๆ
+- [งานไม่ก้าวหน้า: จากความหมายของกิเลนเงิน สู่การเตรียมตัวให้พร้อมเมื่อโอกาสมา](https://www.mujeen.com/articles/career-stalled/): ทำงานมากแต่ไม่รู้ว่ากำลังไปทางไหน คำถามแรกอาจเป็นว่าโอกาสที่อยากได้ต้องใช้ความพร้อมแบบใด
+- [โต๊ะรกจนเริ่มงานยาก? จัดสามกลุ่มให้หยิบง่ายและเก็บกลับได้](https://www.mujeen.com/articles/desk-reset/): โต๊ะไม่จำเป็นต้องว่างทุกชิ้นถึงจะใช้ดี คำถามที่ตรงกว่าคือของบนโต๊ะช่วยงานที่ทำอยู่หรือเปล่า
+- [ทำงานข้างเตียงทุกวัน: สร้างจังหวะปิดงานให้ห้องกลับเป็นที่พัก](https://www.mujeen.com/articles/work-rest-boundary/): เมื่อห้องเดียวต้องเป็นทั้งที่ทำงานและที่นอน การเก็บคอมหลังเลิกงานอาจสำคัญพอ ๆ กับตำแหน่งโต๊ะ
+- [เปิดแอร์แล้วห้องยังอยู่ไม่สบาย: จดอะไรให้หาสาเหตุได้ตรงจุด](https://www.mujeen.com/articles/air-conditioning-care/): ห้องเย็นแล้วแต่ยังอยู่ไม่สบาย อย่าเพิ่งเลือกคำตอบระหว่างแอร์เสียกับฮวงจุ้ยไม่ดี ให้เริ่มจากสิ่งที่สังเกตได้
+- [โต๊ะกินข้าวกลายเป็นที่กองของ: คืนพื้นที่ให้ทุกคนอยากนั่งร่วมกัน](https://www.mujeen.com/articles/shared-dining-space/): โต๊ะอาหารมีอยู่ แต่กลายเป็นที่พักของจนไม่มีใครอยากนั่ง อาจถึงเวลาคืนหน้าที่ให้โต๊ะก่อนคิดซื้อใหม่
+- [บ้านเล็กไม่มีห้องรับแขก: จัดทางเข้าให้วางของง่ายและต้อนรับได้](https://www.mujeen.com/articles/welcoming-living-room/): บ้านเล็กไม่จำเป็นต้องมีห้องรับแขกแยก แต่ควรมีจุดที่คนมาเยือนรู้ว่าจะวางของ ยืนรอ หรือนั่งตรงไหน
+- [เลือกวอลเปเปอร์สายมูอย่างไร ให้มีความหมายกับคนใช้จริง](https://www.mujeen.com/articles/communication-at-home/): ภาพหน้าจอเป็นสิ่งที่เราเห็นบ่อยกว่าภาพบนผนัง เลือกให้มีความหมายกับตัวเองได้ โดยไม่ให้ภาพทำหน้าที่แทนบทสนทนาที่ต้องมี
+- [ตึกใหม่บังหน้าบ้าน: เก็บข้อมูลแสงและพื้นที่ก่อนปรึกษาฮวงจุ้ย](https://www.mujeen.com/articles/tall-building-near-home/): ตึกใหม่ขึ้นหน้าบ้านทำให้ความคุ้นเคยเปลี่ยนไป ก่อนกังวลทุกเรื่องพร้อมกัน ลองแยกสิ่งที่เกิดขึ้นจริงออกจากสิ่งที่อยากถามตามความเชื่อ
+- [ฮวงจุ้ยความสัมพันธ์: ครัว ข้างเตียง และประตูเกี่ยวกับเรื่องใดบ้าง](https://www.mujeen.com/articles/relationship-space/): ความสัมพันธ์ในบ้าน คู่รัก และที่ทำงานไม่ใช่ปัญหาแบบเดียวกัน อ.แขก มันตระสยาม จึงยกพื้นที่คนละส่วนมาอธิบาย
+- [จะปรับฮวงจุ้ยหน้าบ้าน ส่งภาพแบบไหนให้ดูพื้นที่ได้ครบ](https://www.mujeen.com/articles/front-yard-assessment/): อยากให้หน้าบ้านน่าอยู่ขึ้น แต่ส่งภาพเดียวแล้วได้คำตอบหลายแบบ อาจเพราะภาพยังไม่บอกทิศ ชัยภูมิ และชีวิตในบ้าน
+- [ห้องเช่าย้ายอะไรไม่ได้มาก: จัดให้อยู่สบายโดยเริ่มจากของที่ขยับได้](https://www.mujeen.com/articles/rent-room-fengshui/): ห้องเช่ามีข้อจำกัด แต่ยังมีหลายอย่างที่ทำให้ชีวิตสะดวกขึ้นได้ โดยไม่ต้องรื้อห้องหรือซื้อของจำนวนมาก
+- [เปิดประตูก็ถึงห้อง: จัดทางเข้าคอนโดเล็กให้กลับบ้านคล่องขึ้น](https://www.mujeen.com/articles/small-condo-entry/): เปิดประตูก็ถึงห้องไม่ได้แปลว่าต้องไม่มีมุมต้อนรับ จุดวางกุญแจและทางที่ไม่ต้องหลบของก็เปลี่ยนจังหวะกลับบ้านได้
+- [โต๊ะทำงานติดกัน: แบ่งพื้นที่และของใช้ร่วมอย่างไรให้ทำงานง่ายทั้งคู่](https://www.mujeen.com/articles/shared-office-boundaries/): โต๊ะติดกันทำให้ของ เสียง และเวลางานมาชนกันได้ ข้อตกลงเล็ก ๆ ที่ชัดมักช่วยมากกว่าต่างคนต่างขยับของ
+- [ทำงานกะแล้วพักตอนบ้านคึกคัก: ตกลงเรื่องแสงและเสียงอย่างไร](https://www.mujeen.com/articles/night-shift-rest/): เวลาที่บ้านเริ่มคึกคักอาจเป็นเวลาที่คนทำงานกะกำลังจะพัก การจัดห้องจึงเริ่มจากให้ทุกคนรู้ตารางเดียวกัน
+- [เริ่มงานใหม่สัปดาห์แรก: จัดโต๊ะให้พร้อมถาม เรียนรู้ และส่งงาน](https://www.mujeen.com/articles/new-job-first-week/): โต๊ะใหม่ไม่จำเป็นต้องจัดเสร็จตั้งแต่วันแรก สัปดาห์แรกควรช่วยให้รู้ว่างานเดินอย่างไรและถามใครได้บ้าง
+- [อ่านหน้าเดิมไม่เข้าใจ: แยกสิ่งรบกวนจากเรื่องที่ต้องกลับไปเรียน](https://www.mujeen.com/articles/study-corner-focus/): อ่านหน้าเดิมหลายรอบอาจไม่ใช่เพราะโต๊ะผิดตำแหน่ง ลองแยกก่อนว่าไม่เข้าใจเนื้อหา หรือมีอะไรดึงเราออกจากงาน
+- [ลูกค้าถึงเคาน์เตอร์แล้วติดตรงไหน? จัดจุดจ่ายเงินให้เข้าใจในครั้งเดียว](https://www.mujeen.com/articles/shop-counter-flow/): ลูกค้าเลือกของได้แล้ว แต่ยังลังเลหน้าเคาน์เตอร์ จุดสุดท้ายของการซื้อควรช่วยให้เข้าใจ ไม่เพิ่มเรื่องที่ต้องเดา
+- [แพ็กของขายออนไลน์ในบ้าน: แบ่งสถานะให้สินค้าไม่สลับกล่อง](https://www.mujeen.com/articles/online-packaging-corner/): ขายออนไลน์ในบ้าน สิ่งที่ต้องไม่สลับกันคือสินค้า คำสั่งซื้อ และชื่อผู้รับ มุมแพ็กที่ดีจึงเริ่มจากสถานะงาน
+- [คุยเรื่องเงินกับคนรักไม่ลงตัว: เริ่มจากหนึ่งเรื่องที่ต้องตัดสินใจร่วมกัน](https://www.mujeen.com/articles/money-talk-couples/): คุยเรื่องเงินกับคนรักไม่จำเป็นต้องเริ่มจากเปิดทุกบัญชีพร้อมกัน การนัดคุยเรื่องเดียวให้ชัดอาจเป็นจุดเริ่มที่เบากว่า
+- [อยากมีมุมบูชาแต่คนในบ้านไม่เห็นด้วย: คุยเรื่องพื้นที่โดยรักษาความสัมพันธ์](https://www.mujeen.com/articles/family-altar-disagreement/): คนหนึ่งอยากมีมุมบูชา อีกคนอยากให้ห้องโล่ง ความต่างนี้คุยได้โดยไม่ต้องบังคับให้ใครเปลี่ยนความเชื่อ
+- [ย้ายบ้านวันแรก: จัดอะไรให้พร้อมก่อนแกะทุกกล่อง](https://www.mujeen.com/articles/move-home-checklist/): วันย้ายบ้านไม่จำเป็นต้องทำให้ทุกมุมเสร็จพร้อมกัน บ้านใหม่ควรรับชีวิตคืนแรกได้ก่อนรับของตกแต่งทั้งหมด
+- [ห้องทิศเหนือดูมืด: เช็กจุดบังแสงและมุมใช้งานก่อนซื้อโคมเพิ่ม](https://www.mujeen.com/articles/north-window-dark-room/): ห้องหน้าต่างทิศเหนือดูมืด ไม่ได้แปลว่าคำตอบอยู่ที่ทิศเพียงอย่างเดียว เวลาใช้งาน สิ่งบังแสง และตำแหน่งงานล้วนต้องดูด้วย
+- [ก่อนบูชาองค์ใหม่: เตรียมพื้นที่และดูแลของเดิมให้พร้อมอยู่ด้วยกัน](https://www.mujeen.com/articles/clutter-before-ritual/): ก่อนรับของมงคลชิ้นใหม่ ลองดูว่าของที่เรารักอยู่แล้วได้รับการดูแลครบหรือยัง ความตั้งใจอาจเริ่มจากพื้นที่ที่มีอยู่
+- [ฉากหลังประชุมออนไลน์: เช็กกล้อง แสง และเสียงให้พร้อมในมุมเดียว](https://www.mujeen.com/articles/remote-meeting-background/): ฉากประชุมที่ดีไม่ต้องเหมือนสตูดิโอ แค่ช่วยให้คนฟังเห็นเรา ได้ยินชัด และไม่หลุดไปสนใจเรื่องที่ไม่เกี่ยวข้อง
+- [ร้านกาแฟสวยแต่เดินติด: ทดสอบที่นั่ง จุดรอ และทางเสิร์ฟก่อนจัดใหม่](https://www.mujeen.com/articles/cafe-seating-flow/): ร้านกาแฟถ่ายรูปสวยอาจยังเดินลำบากเมื่อเก้าอี้ถูกเลื่อนออกจริง ลองดูร้านในสภาพที่มีคนใช้งานเต็มหน้าที่
+- [เก็บของที่ทำให้นึกถึงคนสำคัญ: เลือกมุมความทรงจำที่พร้อมอยู่ด้วย](https://www.mujeen.com/articles/grief-and-remembrance/): ของชิ้นเล็กอาจเก็บเรื่องของคนที่เราคิดถึงไว้ได้ โดยไม่จำเป็นต้องพร้อมจัดมุมรำลึกให้ใครเห็น
+- [ใกล้สอบแล้วอ่านไม่ทัน: แบ่งหัวข้อให้รู้ว่าจะเริ่มและตรวจความเข้าใจตรงไหน](https://www.mujeen.com/articles/exam-season-routine/): ช่วงสอบไม่จำเป็นต้องเริ่มชีวิตใหม่ทั้งชุด สิ่งที่ช่วยได้ก่อนคือเปลี่ยนชื่อวิชายาว ๆ ให้เป็นงานเล็กที่ลงมือได้
+- [เริ่มเช้าด้วยมุมเล็ก ๆ: เลือกหนึ่งสิ่งที่อยากมองก่อนวันจะวุ่น](https://www.mujeen.com/articles/quiet-morning-corner/): มุมเริ่มวันไม่ต้องมีของครบชุด บางครั้งแค่ที่นั่งเดิมกับสิ่งหนึ่งที่ตั้งใจมองก็เพียงพอให้เริ่มกิจกรรมเล็ก ๆ
+- [ห้องเดิมหลังเลิกรา: เริ่มจัดตรงไหนเมื่อยังไม่พร้อมตัดสินใจทุกอย่าง](https://www.mujeen.com/articles/space-after-breakup/): ห้องเดิมอาจเต็มไปด้วยสิ่งที่ยังไม่พร้อมตัดสินใจ หลังความสัมพันธ์จบ ไม่ต้องเปลี่ยนทุกมุมเพื่อพิสูจน์ว่าเดินต่อได้
+- [เลือกของขวัญเปิดร้าน: ให้มีความหมายและเจ้าของร้านใช้พื้นที่ได้จริง](https://www.mujeen.com/articles/gift-for-business-opening/): ของขวัญเปิดร้านที่ดีควรทำให้เจ้าของร้านยิ้มได้ทั้งวันรับและวันถัดไป เมื่อถึงเวลาหาที่วางและดูแลจริง
+- [ทำแฟ้มประจำองค์: เก็บภาพ ที่มา และบันทึกพิธีให้ตามประวัติได้](https://www.mujeen.com/articles/collection-provenance-file/): เรื่องราวของชิ้นงานจะเดินทางต่อได้ เมื่อชื่อบนเอกสาร ภาพ และตัวงานเชื่อมถึงกัน
+- [ถ่ายภาพองค์บูชาก่อน–หลังดูแล: เก็บมุมไหนให้เทียบสภาพได้จริง](https://www.mujeen.com/articles/condition-photography/): ภาพสภาพชิ้นงานมีหน้าที่ช่วยเทียบวันข้างหน้า จึงต้องบอกได้ว่าถ่ายตรงไหน เมื่อไร และเห็นอะไร
+- [ก่อนยกองค์บูชาชิ้นเล็ก: เช็กส่วนยื่น รอยต่อ และที่วางปลายทาง](https://www.mujeen.com/articles/handling-small-sculpture/): งานชิ้นเล็กอาจมีส่วนที่บอบบางกว่าที่เห็น ก่อนยกให้เตรียมทั้งมือ ทางเดิน และจุดที่จะวางลง
+- [วางองค์บูชาตรงไหนดี? ดูแสงทั้งวันก่อนเลือกมุมที่สวยที่สุด](https://www.mujeen.com/articles/display-light-and-heat/): มุมที่แสงสวยตอนถ่ายภาพอาจรับแดดแรงในอีกช่วงวัน การเลือกที่วางจึงควรดูเวลาที่เราไม่ได้ยืนมองด้วย
+- [ฝุ่นเกาะองค์บูชาผิวสี: ดูอะไรให้แน่ใจก่อนลงมือเช็ด](https://www.mujeen.com/articles/dusting-painted-objects/): เห็นฝุ่นแล้วอยากเช็ดทันที แต่สำหรับงานผิวสี ขั้นแรกควรเป็นการดูว่าผิวพร้อมให้สัมผัสหรือไม่
+- [เก็บองค์บูชาในกล่อง: ติดป้ายและบันทึกวิธีวางให้เปิดครั้งหน้าถูกชิ้น](https://www.mujeen.com/articles/storage-boxes-and-labels/): กล่องที่ดีไม่ได้เพียงเก็บของมิดชิด แต่ช่วยให้เปิดครั้งหน้าแล้วรู้ว่าข้างในคืออะไรและควรยกอย่างไร
+- [ส่งงานเทวศิลป์ไปอีกบ้าน: เตรียมก่อนแพ็กและตรวจรับอย่างไร](https://www.mujeen.com/articles/moving-devotional-art/): การเดินทางของงานเทวศิลป์เริ่มก่อนปิดกล่อง และยังไม่จบจนกว่าจะตรวจรับที่ปลายทาง
+- [งานเทวศิลป์แตกร้าว: คุยเรื่องซ่อมอย่างไรให้รู้ว่าจะรักษาอะไรไว้](https://www.mujeen.com/articles/repair-or-conserve/): รอยแตกทำให้อยากให้งานกลับมาสวยทันที แต่ก่อนซ่อม ควรแยกว่าอยากรักษาความมั่นคง รูปลักษณ์ หรือร่องรอยเดิมใดไว้
+- [ส่งมอบองค์บูชาหรือของสะสม: บันทึกอะไรให้คนรับตรวจได้ครบ](https://www.mujeen.com/articles/artwork-transfer-records/): ส่งมอบชิ้นงานแล้ว เรื่องราวและข้อมูลการดูแลควรถึงมือผู้รับพร้อมกันด้วย
+- [ส่งต่อของสะสมในครอบครัว: เก็บเรื่องเล่ากับวิธีดูแลก่อนความทรงจำหายไป](https://www.mujeen.com/articles/family-collection-handover/): ของสะสมส่งต่อได้ในหนึ่งวัน แต่เรื่องที่ทำให้มันสำคัญอาจหายไป หากไม่มีใครบันทึกไว้
+- [Ray Dalio กับการทำสมาธิ: เว้นเวลาคิดก่อนตัดสินใจในวันที่ข้อมูลล้น](https://www.mujeen.com/articles/ray-dalio-meditation/): อ่านประสบการณ์ Transcendental Meditation ที่ Ray Dalio เล่าเอง แล้วทบทวนเวลาที่ให้กับการคิดก่อนตอบเรื่องงาน
+- [Marc Benioff กับใจของผู้เริ่มต้น: ถามใหม่ในเรื่องที่คิดว่ารู้แล้ว](https://www.mujeen.com/articles/marc-benioff-beginners-mind/): จากบทสนทนา Hello Monday สู่คำถามที่ช่วยให้ทีมมองปัญหาเก่าด้วยสายตาใหม่
+- [กิจวัตรตอนเช้าของ Arianna Huffington: เริ่มวันก่อนเปิดสมาร์ตโฟน](https://www.mujeen.com/articles/arianna-huffington-morning/): จากบทสัมภาษณ์ KonMari เรื่องสมาร์ตโฟนและสมาธิ สู่การเลือกสิ่งแรกที่จะทำในเช้าของคุณ
+- [Oprah Winfrey กับสมุดขอบคุณ: เริ่มเขียนจากเรื่องเล็กที่มีความหมาย](https://www.mujeen.com/articles/oprah-gratitude-journal/): จากบันทึกห้าเรื่องของ Oprah สู่การเขียนรายละเอียดเล็กที่มีความหมายกับชีวิตเรา
+- [Miranda Kerr กับโรสควอตซ์: ความรักและความหมายในสิ่งของที่เลือกเก็บ](https://www.mujeen.com/articles/miranda-kerr-crystals/): อ่านความหมายของโรสควอตซ์ที่ Miranda Kerr เล่า แล้วมองของสะสมผ่านความผูกพัน วัสดุ และการดูแล
+- [Tina Turner กับการสวดในพุทธนิชิเร็น: ศรัทธาและพื้นที่ส่วนตัว](https://www.mujeen.com/articles/tina-turner-chanting/): รู้จักการสวดและพื้นที่ปฏิบัติของ Tina Turner ในบริบทพุทธนิชิเร็น จากคำเล่าในบทสัมภาษณ์
+- [Lucy Hale กับไพ่ทาโรต์: จัดมุมอ่านและเปิดไพ่ที่บ้านให้ใช้ได้จริง](https://www.mujeen.com/articles/lucy-hale-tarot-home/): จากการหยิบไพ่ประจำวันของ Lucy Hale ใน AD สู่การจัดมุมอ่านและทบทวนใจด้วยพื้นที่ที่มีอยู่
+- [Hugh Jackman กับสมาธิก่อนขึ้นเวที: เตรียมช่วงสุดท้ายก่อนเริ่มงาน](https://www.mujeen.com/articles/hugh-jackman-before-stage/): อ่านคำเล่าเรื่อง TM ก่อนเป็นพิธีกรออสการ์ แล้วจัดช่วงตรวจงานและรอเริ่มการนำเสนอของตนเอง
+- [Jerry Seinfeld กับสมาธิในวันทำงาน: ทำอย่างไรให้เวลาพักไม่หายไป](https://www.mujeen.com/articles/jerry-seinfeld-stillness/): จากคำเล่าของ Jerry Seinfeld เรื่อง TM สู่การกันเวลาพักที่เข้ากับตารางงานและทีม
+- [David Lynch กับการฝันกลางวัน: เก็บไอเดียก่อนรีบตัดสิน](https://www.mujeen.com/articles/david-lynch-creative-space/): จากบทสนทนาของ David Lynch กับ Liz Goldwyn เรื่องฝันกลางวัน สู่การจดภาพ ประโยค และทดลองไอเดียทีละชิ้น
+- [อ.แขก มันตระสยาม คือใคร? รู้จักผู้ถ่ายทอดวิชาฮวงจุ้ยเต๋าเหมาซาน](https://www.mujeen.com/articles/ajarn-khaek-maoshan-lineage/): ทำไมการจัดพื้นที่ ดวงดาว ฤกษ์ และตะเกียงจึงอยู่ในเรื่องเดียวกัน รู้จักแนวทางที่ อ.แขก มันตระสยามอธิบายผ่านรายการและวิหารเซียนที่ปทุมธานี
+- [ฮวงจุ้ยวิหารเซียนมันตระสยาม: ทำไมลานสักการะจึงเชื่อมกับดวงดาว](https://www.mujeen.com/articles/muntra-siam-courtyard-stars/): อ่านความหมายของลานสักการะผ่านคำอธิบาย อ.แขก มันตระสยาม ตั้งแต่องค์เทพสามองค์แรกไปจนถึงตะเกียงและความสัมพันธ์กับดวงดาว
+- [ไหว้วิหารเซียนมันตระสยาม ถวายอะไร? ความหมายของส้ม น้ำมัน และข้าวสาร](https://www.mujeen.com/articles/muntra-siam-offerings-guide/): ฟัง อ.แขก มันตระสยามอธิบายความหมายของส้ม ตะเกียง และข้าวสารที่ตั้งใจนำไปช่วยผู้คน พร้อมเตรียมของให้เหมาะกับการไปครั้งนี้
+- [พิธีเดินดาวคืออะไร? เข้าใจศาสตร์เต๋าเหมาซานก่อนร่วมพิธี](https://www.mujeen.com/articles/muntra-siam-star-walking-ritual/): เข้าใจความหมายของตำแหน่งดาว ฮู้ และตะเกียง จากรายการของ อ.แขก มันตระสยาม พร้อมรู้ว่าการมาเยือนทั่วไปต่างจากรอบพิธีอย่างไร
+- [วิหารเซียนมันตระสยาม ขอพรอย่างไร? คู่มือไหว้และเตรียมตัวไปครั้งแรก](https://www.mujeen.com/articles/muntra-siam-first-visit/): รู้จักจุดหมายศรัทธาในลาดหลุมแก้ว ปทุมธานี ผ่านองค์เทพ คำอธิบายของ อ.แขก มันตระสยาม และกิจกรรมที่มีบันทึกจริง พร้อมวางแผนก่อนมาเยือน
+
+### เทพเซียนและความเชื่อ
+
+- [บูชากวนอูช่วยเรื่องอะไร? รู้จักเทพแห่งความซื่อสัตย์และการค้า](https://www.mujeen.com/articles/guanyu-and-integrity/): รู้จักประวัติกวนอู เหตุที่ร้านค้าเคารพท่าน และความหมายของใบหน้าแดง ง้าว กับท่านั่งอ่านหนังสือ
+- [เจ้าแม่กวนอิมช่วยเรื่องอะไร? ประวัติ รูปเคารพ และเรื่องที่คนขอพร](https://www.mujeen.com/articles/guanyin/): รู้จักกวนอิมหรือ觀音 พระโพธิสัตว์แห่งความเมตตา เหตุที่มีหลายรูปเคารพ และคำถามเรื่องอาหารในการบูชา
+- [ไฉ่ซิงเอี๊ยคือใคร? รู้จักเทพโชคลาภและความเชื่อเรื่องการค้า](https://www.mujeen.com/articles/caishen/): ทำความรู้จัก財神 จ้าวกงหมิง และความต่างระหว่างคติทั่วไปกับคำอธิบายในวิหารเซียนมันตระสยาม
+- [มาจู่หรือเทียนโฮ่วคือใคร? เจ้าแม่ทะเลที่เชื่อมชุมชนจีนทั่วโลก](https://www.mujeen.com/articles/mazu/): รู้จัก媽祖และ天后 ความเชื่อเรื่องการเดินทางอย่างปลอดภัย และเหตุใดศาลเจ้าจึงเป็นหัวใจของชุมชน
+- [เหม่งซึ้ง เทพประตู คือใคร? ความหมายของการคุ้มครองบ้าน](https://www.mujeen.com/articles/door-gods/): เหม่งซึ้ง หรือเทพประตู เป็นใคร ทำไมจึงเป็นองค์คู่ รู้จักคติการคุ้มครองบ้านและความหมายของการบูชา ก่อนเลือกองค์ที่เหมาะกับพื้นที่ของคุณ
+- [กุมารฟาไฉเทพเซียนพนัน ขอพรเรื่องอะไร? การงานและการเจรจา](https://www.mujeen.com/articles/facai-ajarn-khaek/): กุมารฟาไฉเทพเซียนพนันคือใคร และผู้ศรัทธาขอพรเรื่องอะไร ฟังคำอธิบาย อ.แขก มันตระสยาม เรื่องการงาน การประมูล การต่อรอง และโชคลาภ
+- [สี่หูห้าตาเทพเซียนพนัน คือใคร? ขอพรโชคลาภและไหวพริบ](https://www.mujeen.com/articles/sihuhata-ajarn-khaek/): รู้จักสี่หูห้าตาเทพเซียนพนัน คุณด้านโชคลาภ ไหวพริบ และการเจรจา พร้อมเรื่องเล่าจาก อ.แขก มันตระสยาม และข้อควรรู้ก่อนบูชา
+- [เทพเซียนพนัน คือใคร? ขอพรโชคลาภและการค้า](https://www.mujeen.com/articles/immortal-ajarn-khaek/): รู้จักเทพเซียนพนัน องค์ประธานวิหารเซียนมันตระสยาม กับความเชื่อเรื่องโชคลาภและการค้า ตามคำอธิบายของ อ.แขก มันตระสยาม
+- [นาจาไท้จื้อคือใคร? ทวน ห่วง และความศรัทธาที่สืบต่อในมาเก๊า](https://www.mujeen.com/articles/ne-zha/): รู้จักเทพนาจาผ่านสิ่งของประจำองค์ คำอธิบายของ อ.แขก มันตระสยาม และหอนิทรรศการนาจาในมาเก๊า
+- [โป๊ยเซียนมีใครบ้าง? รู้จักแปดเซียนและของประจำองค์ครบทั้งแปด](https://www.mujeen.com/articles/eight-immortals/): รวมรายชื่อโป๊ยเซียนทั้งแปด พร้อมพัด กระบี่ น้ำเต้า ดอกบัว และวิธีอ่านลาย暗八仙บนงานศิลป์จีน
+- [เทพเจ้าเตาคือใคร? ทำไมมีของหวานในธรรมเนียมส่งเจ้า](https://www.mujeen.com/articles/kitchen-god-ajarn/): เข้าใจ灶君 เทพประจำครัว เรื่องของหวานในคำอธิบาย อ.แขก มันตระสยาม และธรรมเนียมที่ส่งต่อในครอบครัว
+- [ฮั่นจงหลีคือใคร? รู้จักจงหลีเฉวียน เซียนถือพัดในกลุ่มโป๊ยเซียน](https://www.mujeen.com/articles/han-zhongli-ajarn/): เชื่อมชื่อฮั่นจงหลีกับจงหลีเฉวียน แล้วอ่านพัด น้ำเต้า และเรื่องครูในมันตระสยาม
+- [หลี่ว์ตงปินคือใคร? กระบี่ของ呂洞賓และเรื่องครูในกลุ่มโป๊ยเซียน](https://www.mujeen.com/articles/lu-dongbin-ajarn/): รู้จักชื่อหลี่ว์ตงปินกับสัญลักษณ์กระบี่ และมุมมองเรื่องครูในคำเล่าของ อ.แขก มันตระสยาม
+- [ขุยซิงคือใคร? เทพการเรียนและการสอบที่ถือพู่กันยืนบนอ๋าว](https://www.mujeen.com/articles/kui-xing-ajarn/): รู้จัก魁星 พู่กัน ท่ายกขา และอ๋าว พร้อมความหมายที่ผู้เตรียมสอบและคนเรียนทักษะใหม่ฝากไว้กับองค์ท่าน
+- [เจ้าพ่อเสือหรือเฮียงบู้คือใคร? อ่านความหมายเต่า งู และกระบี่เจ็ดดาว](https://www.mujeen.com/articles/tiger-god-ajarn/): ทำไมชื่อเจ้าพ่อเสือจึงพาไปพบเต่าและงู? อ่านองค์เฮียงบู้ผ่านชื่อและสัญลักษณ์ที่อยู่ร่วมกัน
+- [เย่ว์เหล่าคือใคร? ด้ายแดงและการขอพรความรักในฮ่องกง–ไต้หวัน](https://www.mujeen.com/articles/yue-lao-red-thread/): รู้จัก月老 เทพเรื่องคู่ครองที่คนตามหาในฮ่องกงและไต้หวัน พร้อมเข้าใจธรรมเนียมของแต่ละวัด
+- [เทียนกงหรือเง็กเซียนฮ่องเต้คือใคร? เข้าใจความหมายการไหว้ฟ้า](https://www.mujeen.com/articles/tian-gong-jade-emperor/): เชื่อม天公 玉皇上帝 และ Jade Emperor พร้อมอ่านพื้นที่สักการะที่ไม่ได้มีรูปองค์เหมือนกันทุกแห่ง
+- [ถู่ตี้กงบูชาเรื่องอะไร? เทพที่ดินกับบ้าน การค้า และชีวิตชุมชน](https://www.mujeen.com/articles/tudigong-neighbourhood/): รู้จัก土地公และ福德正神 ผ่านที่ดิน ร้านค้า และศาลเล็กที่เก็บความทรงจำของย่าน
+- [เหวินชางตี้จวินคือใคร? เทพการเรียน การสอบ และเส้นทางใช้ความรู้](https://www.mujeen.com/articles/wenchang-study/): รู้จัก文昌帝君หรือ Man Cheong ผ่านพู่กันและความตั้งใจของผู้เรียนทุกวัย
+- [โต่วหมู่หยวนจวินคือใคร? ทำไมมารดาแห่งดวงดาวจึงอยู่กลางตำหนักไท้ส่วย](https://www.mujeen.com/articles/doumu-stars/): รู้จัก斗姆元君 บทบาทมารดาแห่งดวงดาว และวิธีอ่านการจัดองค์กลางตำหนักไท้ส่วยจากข้อมูล東華三院
+- [ไท้ส่วยเอี๊ยกับปีชง: ทำไมมี 60 องค์และเปลี่ยนผู้ดูแลทุกปี](https://www.mujeen.com/articles/taisui-sixty-guardians/): เข้าใจ太歲 รอบหกสิบปี และความสัมพันธ์กับปีชง พร้อมวิธีตรวจข้อมูลปีที่ถูกต้องก่อนสักการะหรือส่งต่อ
+- [เฉิงหวงคือใคร? เทพประจำเมืองกับความคุ้มครองและความยุติธรรม](https://www.mujeen.com/articles/chenghuang-city-god/): รู้จัก城隍จากกำแพง คูเมือง และความเชื่อที่ผูกเทพเข้ากับชีวิตของผู้คนในย่าน
+- [จี้กงคือใคร? ทำไมพระถือพัดเก่าจึงเป็นที่พึ่งของผู้ทุกข์](https://www.mujeen.com/articles/jigong-compassion/): จากพระในหางโจวสู่ตำนานจี้กง รู้จักพัดเก่า เสื้อผ้าปะ และเรื่องเมตตาที่ทำให้คนจดจำท่าน
+- [ซิ่วซิงคือใคร? เทพอายุยืนกับความหมายของท้อและหน้าผากสูง](https://www.mujeen.com/articles/shouxing-longevity/): อ่านความหมายของ壽星 หรือซิ่ว เทพผู้เฒ่าที่พบในงานวันเกิด ของขวัญ และศิลปะจีน
+- [ฮก ลก ซิ่ว คือใคร? ความหมายเทพสามองค์และวิธีจำให้ถูก](https://www.mujeen.com/articles/fuxing-luxing-shouxing/): รู้จัก福祿壽 เทพสามองค์ที่รวมความปรารถนาด้านวาสนา ความก้าวหน้า และอายุยืน
+- [ซีหวังหมู่คือใคร? ทำไมสวนท้อจึงเป็นสัญลักษณ์อายุยืน](https://www.mujeen.com/articles/xiwangmu-peach-garden/): รู้จัก西王母 ผ่านสวนท้อ งานเลี้ยงของเซียน และความปรารถนาเรื่องอายุยืนในศิลปะจีน
+- [เป่าเซิงต้าตี้คือใคร? จากหมออู๋เทาสู่เทพแห่งการแพทย์ในคติจีน](https://www.mujeen.com/articles/baosheng-dadi-healing-tradition/): รู้จักเป่าเซิงต้าตี้หรือ保生大帝 เรื่องหมออู๋เทา (吳夲) และความหวังด้านสุขภาพที่ผู้ศรัทธาฝากไว้กับพระองค์
+- [จู้เซิงเหนียงเหนียงคือใคร? เทพขอลูกกับพู่กันและสมุดบันทึกกำเนิด](https://www.mujeen.com/articles/zhu-sheng-niangniang/): อ่านความหมายของ註生娘娘 พู่กันและสมุดในมือ พร้อมเข้าใจการส่งคำอวยพรเรื่องครอบครัวอย่างใส่ใจ
+- [หลู่ปานคือใคร? ครูช่างจีนกับศาลโล่ปานที่ฮ่องกง](https://www.mujeen.com/articles/luban-craftsmanship/): รู้จัก魯班 หรือกงซูปาน ผ่านความศรัทธาของคนงานก่อสร้างและรายละเอียดงดงามในศาลโล่ปานฮ่องกง
+- [พระกษิติครรภ์หรือตี้จั้งผูซ่าคือใคร? มหาปณิธานและการอุทิศกุศล](https://www.mujeen.com/articles/ksitigarbha-vow/): รู้จัก地藏菩薩 ผ่านความเมตตา ความกตัญญู และการอุทิศความดีในพระพุทธศาสนา
+
+### สัญลักษณ์และศิลปะ
+
+- [ดอกบัวในพุทธศิลป์หมายถึงอะไร? จากฐานพระถึงภาพมงคล](https://www.mujeen.com/articles/lotus-and-calm/): อ่านความหมายของดอกบัว ความบริสุทธิ์ และความซื่อตรง พร้อมจุดสังเกตฐานบัวและภาพบัวสำหรับผู้เริ่มดูงานศิลป์
+- [มังกรจีนหมายถึงอะไร? พลัง ฝน และความรุ่งเรืองในงานศิลป์](https://www.mujeen.com/articles/chinese-dragon/): อ่านมังกรจีนจากท่าทาง เมฆ และพื้นที่ของชิ้นงาน พร้อมรู้จักมังกรมีปีกที่หลายคนไม่เคยสังเกต
+- [หงส์จีนหรือเฟิ่งหวงหมายถึงอะไร? นกมงคลแห่งความสงบและความรุ่งเรือง](https://www.mujeen.com/articles/chinese-phoenix/): รู้จักเฟิ่งหวง นกแห่งความสงบรุ่งเรือง และวิธีอ่านหางสีงามในงานจีน
+- [ทำไมค้างคาวจึงเป็นมงคลจีน? เมื่อ蝠พ้องเสียงกับ福](https://www.mujeen.com/articles/chinese-bat/): ไขคำพ้องเสียงในลายค้างคาวและรู้จักห้าพรที่ปรากฏบนงานศิลป์จีน
+- [หรูอี้คืออะไร? คทามงคลที่ชื่อแปลว่าสมปรารถนา](https://www.mujeen.com/articles/ruyi/): รู้จัก如意 ผ่านหัวโค้งมน ด้ามยาว และความหมายที่เหมาะกับของขวัญโอกาสสำคัญ
+- [กิเลนคืออะไร? ความหมายมงคลและจุดสังเกตที่ต่างจากมังกรกับสิงโต](https://www.mujeen.com/articles/qilin/): ดูเขา กีบ เกล็ด และเรื่องคุณธรรม เพื่อแยกกิเลนจากมังกรหรือสิงโตได้ชัดขึ้น
+- [ดอกโบตั๋นหมายถึงอะไร? ดอกไม้มงคลแห่งความมั่งคั่งและเกียรติยศ](https://www.mujeen.com/articles/peony/): เข้าใจดอกโบตั๋นในศิลปะจีน ผ่านกลีบซ้อน ฤดูกาล และคำอวยพรเรื่องความรุ่งเรือง
+- [ลูกท้อหมายถึงอะไร? ตำนานอายุยืนและคำอวยพรวันเกิดแบบจีน](https://www.mujeen.com/articles/peach-longevity/): จากสวนท้อของซีหวังหมู่ถึงของขวัญผู้ใหญ่ รู้จักภาษาของคำอวยพรอายุยืน
+- [ลายเมฆจีนหมายถึงอะไร? รู้จักลายมงคลบนเครื่องใช้และงานเทวศิลป์](https://www.mujeen.com/articles/cloud-motifs/): อ่าน雲紋จากจังหวะเส้น รูปหรูอี้ และพื้นที่ว่าง ไม่ใช่แค่ลายประดับพื้นหลัง
+- [ซังฮี้ 囍 หมายถึงอะไร? ทำไมงานแต่งจีนใช้ตัว喜สองตัว](https://www.mujeen.com/articles/double-happiness/): รู้จักอักษรซังฮี้ในงานแต่งและของมงคล พร้อมอ่านความหมายของลายที่อยู่รอบตัวอักษร
+- [กระบี่เจ็ดดาวคืออะไร? กลุ่มดาวกระบวยเหนือกับคติคุ้มครอง](https://www.mujeen.com/articles/seven-star-sword/): อ่าน七星劍ผ่านรอยดาวและองค์เทพ พร้อมแยกกระบี่จริงกับฮู้รูปกระบี่
+- [จักจั่นมงคลหมายถึงอะไร? การเกิดใหม่และตำนานที่ อ.แขก มันตระสยาม เล่า](https://www.mujeen.com/articles/maoshan-cicada/): อ่านจักจั่นผ่านงานหยกและตำนานที่ อ.แขก มันตระสยาม เล่า โดยเห็นความต่างของแต่ละบริบท
+- [น้ำเต้ามงคลหมายถึงอะไร? ภาชนะของเซียนกับคำอวยพร福祿](https://www.mujeen.com/articles/baiyang-gourd/): รู้จัก葫蘆จากรูปทรงสองพู เรื่องเซียน และการเล่นเสียงที่ทำให้ของชิ้นเล็กมีเรื่องเล่า
+- [เสาทีกงในศาลเจ้าใช้ทำอะไร? ความหมายการส่งคำอธิษฐานถึงสวรรค์](https://www.mujeen.com/articles/tiangong-pillar/): เข้าใจพื้นที่หน้าศาลเจ้าผ่านคำอธิบายเสาทีกงของ อ.แขก มันตระสยาม
+- [ฮู้ผานกู้คืออะไร? ตำนานสร้างโลกและความหมายหยินหยางในมันตระสยาม](https://www.mujeen.com/articles/pangu-talisman/): อ่าน盤古และฮู้ตั้งฟ้าดินในคำอธิบายของ อ.แขก มันตระสยาม ผ่านเรื่องการเคลื่อนไหวและความนิ่ง
+- [สิงโตจีนตัวผู้ตัวเมียดูอย่างไร? ลูกบอล ลูกสิงโต และตำแหน่งหน้าประตู](https://www.mujeen.com/articles/guardian-lions-pair/): รู้จักสิงโตคู่ในศิลปะจีน ดูความต่างของตัวผู้ตัวเมีย และอ่านคู่กับประตูที่ตั้งอยู่
+- [ปลาหลีฮื้อข้ามประตูมังกร: ทำไมเป็นภาพอวยพรเรื่องสอบและความก้าวหน้า](https://www.mujeen.com/articles/carp-dragon-gate/): อ่านตำนานปลาคาร์พข้ามประตูมังกรในศิลปะจีน และเหตุที่ภาพนี้เข้ากับการเรียนและการเริ่มงานใหม่
+- [นกกระเรียนกับต้นสนหมายถึงอะไร? รู้จัก松鶴ในภาพอวยพรอายุยืน](https://www.mujeen.com/articles/crane-pine-long-life/): อ่านความหมาย松鶴ในศิลปะจีน ผ่านต้นสน นกกระเรียน และของขวัญที่สื่อความปรารถนาดีต่อผู้ใหญ่
+- [ไผ่ในภาพจีนหมายถึงอะไร? ความซื่อตรง ความยืดหยุ่น และเสน่ห์เส้นหมึก](https://www.mujeen.com/articles/bamboo-scholar-art/): อ่านความหมาย竹ในศิลปะบัณฑิตจีน ผ่านข้อปล้อง จังหวะหมึก และภาพของความซื่อตรงกับความยืดหยุ่น
+- [ดอกเหมยหมายถึงอะไร? ความหวังและความอดทนในศิลปะจีน](https://www.mujeen.com/articles/plum-blossom-winter/): รู้จัก梅花ในศิลปะจีน ผ่านฤดูหนาว กิ่งที่แข็งแรง และความหมายของการเริ่มต้นอีกครั้ง
+- [ดอกเบญจมาศในศิลปะจีนหมายถึงอะไร? ฤดูใบไม้ร่วงกับชีวิตเรียบง่าย](https://www.mujeen.com/articles/chrysanthemum-seasons/): อ่านความหมาย菊花ผ่านกวีเถาหยวนหมิง ภาพของฉีไป๋สือ และจังหวะดอกไม้กับแจกันในงานจีน
+- [นกแมกพายกับดอกเหมยหมายถึงอะไร? อ่านคำอวยพร喜上眉梢จากภาพจีน](https://www.mujeen.com/articles/magpie-plum-joy/): รู้จักภาพนกกับกิ่งเหมยที่ใช้เสียงและรูปแทนคำอวยพร ให้การดูศิลปะจีนสนุกขึ้นอีกชั้น
+- [ส้มมือหรือ佛手หมายถึงอะไร? คำอวยพรวาสนาและอายุยืนในงานศิลป์จีน](https://www.mujeen.com/articles/buddha-hand-citron/): รู้จัก佛手หรือส้มมือ ผ่านรูปทรงคล้ายนิ้ว การเล่นเสียง และงานแกะสลักที่เปลี่ยนผลไม้เป็นของสะสม
+- [ตราประทับแดงบนภาพจีนบอกอะไร? ชื่อศิลปินและประวัติการสะสม](https://www.mujeen.com/articles/chinese-seal-marks/): เริ่มอ่านตราประทับจากลายเซ็น คำจารึก และข้อมูลผู้สะสม เพื่อดูเรื่องราวของภาพจีนได้ละเอียดขึ้น
+- [เครื่องลายครามดูอย่างไร? เริ่มจากสีโคบอลต์ ลวดลาย และรูปทรง](https://www.mujeen.com/articles/blue-white-porcelain-look/): รู้จักสีน้ำเงินใต้เคลือบ ดูลายบนจานและแจกัน และเลือกเครื่องลายครามให้เหมาะกับการใช้งานหรือสะสม
+
+### การไหว้และธรรมเนียม
+
+- [ไหว้พระจีนครั้งแรก: ต้องเตรียมอะไร และเริ่มไหว้ตรงไหน](https://www.mujeen.com/articles/first-temple-visit/): เตรียมเสื้อผ้า ของไหว้ และคำถามก่อนเข้าวิหาร พร้อมลำดับง่าย ๆ สำหรับคนไปครั้งแรก
+- [ไหว้เจ้าจุดธูปกี่ดอก? เริ่มอย่างไรเมื่อแต่ละศาลเจ้าไม่เหมือนกัน](https://www.mujeen.com/articles/incense/): เข้าใจบทบาทของธูปและกระถาง พร้อมวิธีถามลำดับสักการะโดยไม่ต้องเดาตัวเลข
+- [ผลไม้ไหว้เจ้าเลือกอะไรดี? จัดของไหว้ให้พอดีและแบ่งต่อได้](https://www.mujeen.com/articles/offerings/): เลือกผลไม้ไหว้เจ้าจากโอกาส ผู้ร่วมงาน และการนำอาหารไปใช้ต่อ ไม่ต้องซื้อเต็มโต๊ะทุกครั้ง
+- [ป้ายบรรพบุรุษจีนคืออะไร? ก่อนทำป้ายใหม่ควรรู้อะไรบ้าง](https://www.mujeen.com/articles/ancestor-tablet/): เข้าใจหน้าที่ของป้ายบรรพบุรุษ พร้อมวิธีรวบรวมชื่อ ภาษาจีน และเรื่องเล่าของครอบครัว
+- [ไหว้ครูคืออะไร? เตรียมตัวอย่างไรให้เข้าใจความหมายของพิธี](https://www.mujeen.com/articles/wai-khru/): รู้จักไหว้ครูผ่านความกตัญญู การสืบทอดความรู้ และสิ่งที่ผู้ร่วมพิธีควรเตรียม
+- [อั่งเปาให้ใคร ให้เท่าไร? ความหมายที่อยู่ในซองแดง](https://www.mujeen.com/articles/red-envelopes/): เข้าใจธรรมเนียมอั่งเปา เลือกจำนวนที่สบายใจ และส่งคำอวยพรโดยไม่ต้องแข่งขันกัน
+- [กระดาษไหว้เจ้า: รู้จักงานฝีมือและเลือกใช้ให้ตรงกับพิธี](https://www.mujeen.com/articles/joss-paper/): รู้จักกระดาษไหว้เจ้าหลายรูปแบบ และเตรียมของให้ตรงกับพิธีโดยไม่ซื้อเกินจำเป็น
+- [ปวยหรือเจียวเปยคืออะไร? วิธีตั้งคำถามและมารยาทในศาลเจ้า](https://www.mujeen.com/articles/temple-moon-blocks/): เข้าใจปวยคู่โค้ง การตั้งคำถาม และเหตุผลที่ควรฟังคำแนะนำของศาลเจ้าที่ไป
+- [กินเจต้องเตรียมอะไร? วางมื้ออาหารและรู้กติกาก่อนร่วมงานศาลเจ้า](https://www.mujeen.com/articles/vegetarian-festival-preparation/): แยกการเลือกอาหารเจออกจากข้อปฏิบัติของแต่ละศาลเจ้า พร้อมวิธีเตรียมตัวที่ทำได้จริง
+- [น้ำชาในธรรมเนียมจีน: ไหว้ชา ยกน้ำชา และต้อนรับ ต่างกันอย่างไร](https://www.mujeen.com/articles/chinese-tea-offering/): แยกความหมายของชาบนโต๊ะไหว้ ชาในงานแต่ง และชาที่รินให้แขก พร้อมมารยาทใช้ได้จริง
+- [พิธีเดินดาวเหมาซานคืออะไร? ตำแหน่งดาวและการเตรียมร่วมพิธี](https://www.mujeen.com/articles/maoshan-star-walk/): ฟังคำอธิบายของ อ.แขก มันตระสยาม เรื่องตำแหน่งดาว ลำดับพิธี และการเตรียมตัวร่วมงาน
+- [ไหว้ไฉ่ซิงเอี๊ยหันทิศไหน? ทำไมคำแนะนำจึงต่างกัน](https://www.mujeen.com/articles/caishen-worship-ajarn/): เข้าใจคำอธิบายของ อ.แขก มันตระสยาม เรื่องสำนัก ปี และเงื่อนไขก่อนเลือกทิศไหว้เทพโชคลาภ
+- [ส่งเจ้าและรับเจ้า: ต่างกันอย่างไร และอยู่ช่วงไหนของตรุษจีน](https://www.mujeen.com/articles/receiving-blessings-ajarn/): รู้จักธรรมเนียมส่งเจ้าและรับเจ้าในรายการมันตระสยาม พร้อมแยกวันที่ในคลิปเก่าออกจากปีปัจจุบัน
+- [กระถางฟ้าเหมาซานคืออะไร? คติเก้าดาว ฮู้ และข้อมูลประจำรุ่น](https://www.mujeen.com/articles/sky-incense-burner/): รู้จักกระถางฟ้าและคติเก้าดาวตามคำอธิบายของ อ.แขก มันตระสยาม โดยแยกรายละเอียดแต่ละรุ่นให้ชัด
+- [วิหารเซียนมันตระสยาม ปทุมธานี: องค์เทพ พิธี และการเตรียมมาเยือน](https://www.mujeen.com/articles/muntrasiam-temple-guide/): ทำความรู้จักวิหารเซียนมันตระสยามที่ลาดหลุมแก้ว ปทุมธานี จากคำอธิบายของ อ.แขก มันตระสยาม
+- [เซียมซีอ่านอย่างไร? จากคำถามหนึ่งข้อสู่ความหมายในบทกลอน](https://www.mujeen.com/articles/temple-lots-poem/): รู้จักการขอเซียมซี อ่านคำเปรียบเทียบ และใช้ข้อคิดประกอบการทบทวนชีวิต
+- [แก้บนกับไหว้ขอบคุณต่างกันอย่างไร? เตรียมของให้ตรงกับคำมั่นและสถานที่](https://www.mujeen.com/articles/returning-vow-offerings/): แยกคำอธิษฐาน การบน และการกลับไปขอบคุณ พร้อมวิธีเตรียมของให้เหมาะกับสถานที่
+- [ทำบุญให้ศาลเจ้าอย่างไร? เลือกช่องทางและรู้ว่าเงินไปช่วยอะไร](https://www.mujeen.com/articles/temple-donation-box/): แยกเงินบำรุงสถานที่ โครงการเฉพาะ และค่าร่วมกิจกรรม ก่อนตัดสินใจทำบุญ
+- [พิธียกน้ำชางานแต่งจีน: จัดลำดับและเตรียมพื้นที่ให้ทั้งสองครอบครัว](https://www.mujeen.com/articles/wedding-tea-ceremony/): เตรียมรายชื่อ ลำดับ ที่นั่ง และน้ำชาให้พร้อม โดยปรับพิธีเข้ากับครอบครัวจริง
+- [ถ่ายภาพในวัดและวิหาร: มุมถ่าย มารยาท และการขออนุญาต](https://www.mujeen.com/articles/temple-photography-etiquette/): รู้ว่าเมื่อไรควรถ่าย ขออนุญาตอย่างไร และเลือกภาพแชร์โดยเคารพคนในพิธี
+- [ชมขบวนแห่ศาลเจ้า: เลือกจุดชม ถ่ายภาพ และร่วมงานอย่างเข้าใจ](https://www.mujeen.com/articles/temple-procession-spectator/): เตรียมจุดชม เวลาเดินทาง และมารยาทถ่ายภาพสำหรับขบวนแห่ทางวัฒนธรรม
+- [กินอาหารในวัดและโรงทาน: วิธีรับอาหาร ถามส่วนประกอบ และช่วยเก็บโต๊ะ](https://www.mujeen.com/articles/temple-vegetarian-meal/): เตรียมตัวรับอาหารในวัด ถามส่วนประกอบ และช่วยให้โต๊ะร่วมกันเป็นพื้นที่อบอุ่น
+- [อยากช่วยงานวัดหนึ่งวัน: เลือกงานที่ทำได้และช่วยได้จริง](https://www.mujeen.com/articles/temple-volunteer-day/): เริ่มอาสาจากเวลาที่มี ทักษะที่ทำได้ และความต้องการจริงของผู้จัด
+- [ระฆังและกลองในวัด: ฟังเสียงที่บอกจังหวะของพิธี](https://www.mujeen.com/articles/temple-bells-drums/): รู้จักบทบาทของเสียงในพื้นที่ศาสนา และมารยาทก่อนตีหรือบันทึกเสียง
+- [ฟังบทสวดในวัดครั้งแรก: ร่วมพิธีและเรียนรู้ความหมายอย่างไร](https://www.mujeen.com/articles/temple-chanting-listening/): เตรียมตัวฟังบทสวด รู้ว่าเมื่อไรควรร่วม และอ่านความหมายต่ออย่างเป็นขั้นตอน
+
+### เทศกาลและวัฒนธรรม
+
+- [ตรุษจีน วันจ่าย วันไหว้ วันเที่ยวต่างกันอย่างไร? เตรียมของและแบ่งเวลาให้ครอบครัว](https://www.mujeen.com/articles/festival-learning/): แยกหน้าที่ของวันจ่าย วันไหว้ และวันเที่ยว พร้อมวางแผนของไหว้และเวลาครอบครัว
+- [เช็งเม้งคืออะไร? เตรียมไหว้บรรพบุรุษและเก็บเรื่องเล่าของครอบครัว](https://www.mujeen.com/articles/qingming/): เข้าใจความหมายเช็งเม้ง เตรียมไปสุสานหรือที่เก็บอัฐิ และชวนคนรุ่นใหม่รู้จักรากของบ้าน
+- [ไหว้พระจันทร์: ทำไมพระจันทร์เต็มดวงและขนมจึงสื่อถึงการพร้อมหน้า](https://www.mujeen.com/articles/moon-festival/): รู้จักวันไหว้พระจันทร์ ความหมายการรวมญาติ และวิธีจัดค่ำคืนเรียบง่ายที่ทุกคนร่วมได้
+- [ตวนอู่คืออะไร? รู้จักเทศกาลบ๊ะจ่างและเรือมังกร](https://www.mujeen.com/articles/dragon-boat/): รู้จักเทศกาลวันที่ห้าเดือนห้า อาหารที่ส่งต่อในครอบครัว และงานเรือมังกรของชุมชน
+- [หยวนเซียวคืออะไร? คืนโคมไฟที่ส่งท้ายช่วงตรุษจีน](https://www.mujeen.com/articles/lantern-festival/): แยกหยวนเซียวจากงานโคมไฟอื่น และรู้จักคืนสิบห้าค่ำเดือนหนึ่งของจีน
+- [สารทจีนและจงหยวน: ไหว้บรรพบุรุษและรู้จักพิธีเดือนเจ็ด](https://www.mujeen.com/articles/zhongyuan/): เข้าใจเดือนเจ็ดของจีนผ่านการรำลึกบรรพบุรุษ พิธีชุมชน และการแสดงในเทศกาล
+- [ฉงหยางในฮ่องกง: เก้าเดือนเก้า วันไหว้บรรพบุรุษและขึ้นที่สูง](https://www.mujeen.com/articles/double-ninth/): รู้จักฉงหยางในฮ่องกง และเตรียมการรำลึกบรรพบุรุษหรือเดินขึ้นเขาอย่างเหมาะสม
+- [ตงจื้อคืออะไร? วันเหมายัน บัวลอย และธรรมเนียมรวมญาติ](https://www.mujeen.com/articles/dongzhi/): แยกวันเหมายันจากวันจันทรคติ และรู้จักทังหยวนในธรรมเนียมครอบครัวจีน
+- [ล่าปาคืออะไร? โจ๊กหนึ่งชามก่อนเข้าสู่ตรุษจีน](https://www.mujeen.com/articles/laba-festival/): รู้จักวันที่แปดเดือนสิบสองและโจ๊กล่าปา ผ่านอาหาร การแบ่งปัน และการเตรียมปีใหม่
+- [มื้อรวมญาติตรุษจีน: วางเมนู เวลา และแบ่งงานให้ทุกคนได้ร่วมโต๊ะ](https://www.mujeen.com/articles/chinese-new-year-reunion/): วางเมนู เวลา และการแบ่งงาน ให้มื้อรวมญาติเป็นการพบกันจริง ๆ
+- [ทำไมตรุษจีนใส่สีแดง? อ่านความหมายหยางผ่านคำอธิบายของ อ.แขก มันตระสยาม](https://www.mujeen.com/articles/maoshan-new-year/): สีแดง ความสว่าง และการเริ่มต้นในแนวทางที่ อ.แขก มันตระสยาม อธิบาย
+- [บัวลอยตงจื้อ: รูปกลม สีแดง และน้ำในคำอธิบายของ อ.แขก มันตระสยาม](https://www.mujeen.com/articles/dongzhi-muntrasiam/): อ่านอาหารเทศกาลผ่านคำอธิบายเรื่องธาตุและหยาง โดยแยกจากข้อมูลโภชนาการ
+- [คืนเพ็ญกับสามสายวิชา: จีน ไทย และพม่าในคำอธิบายมันตระสยาม](https://www.mujeen.com/articles/full-moon-three-traditions/): เข้าใจการรวมแนวทางจีน ไทย และพม่าในงานเฉพาะครั้ง โดยไม่เหมารวมประเพณีทุกแห่ง
+- [พระพุทธสิหิงค์ที่วิหารเซียน: เรื่องสรงน้ำสงกรานต์และองค์จำลองสำหรับแห่](https://www.mujeen.com/articles/songkran-sihing/): อ่านคำอธิบายของ อ.แขก มันตระสยาม เกี่ยวกับองค์ประจำวิหารและแผนสรงน้ำในบันทึกปี 2569
+- [กินเจที่มันตระสยาม: คติบูชาดาวและความหมายของฮู้พระจันทร์](https://www.mujeen.com/articles/vegetarian-festival-muntrasiam/): รู้จักงานพิธีปี 2568 และความหมายฮู้พระจันทร์ตาม อ.แขก มันตระสยาม โดยไม่สับสนกับหลักการกินเจทั่วไป
+- [ชีซีและฉี่เฉี่ยว: เจ็ดเดือนเจ็ดกับธรรมเนียมขอพรเรื่องฝีมือ](https://www.mujeen.com/articles/qixi-craft-and-family/): รู้จักฉี่เฉี่ยว (乞巧) และงานฝีมือในเทศกาลชีซี ผ่านเรื่องท้องถิ่นและการเรียนรู้ข้ามรุ่น
+- [หานสือคืออะไร? ธรรมเนียมงดก่อไฟและบทกวีของซูซื่อ](https://www.mujeen.com/articles/hanshi-cold-food-memory/): รู้จักหานสือผ่านอาหารและศิลปะ โดยแยกธรรมเนียมในอดีตจากวิธีเตรียมอาหารวันนี้
+- [มังกรเงยหน้า สองเดือนสอง: ทำไมหลงไถโถวจึงเกี่ยวกับฝนและการเริ่มใหม่](https://www.mujeen.com/articles/longtaitou-spring-customs/): รู้จักหลงไถโถวผ่านความหวังเรื่องฤดูเพาะปลูก อาหาร และธรรมเนียมตัดผมบางท้องถิ่น
+- [เทศกาลซาลาเปาเชิงเชา: งานพิธีของชุมชนกับการแข่งปีนหอซาลาเปา](https://www.mujeen.com/articles/cheung-chau-bun-festival/): แยกงานพิธีชุมชน ขบวน และการแข่งขันชิงซาลาเปา เพื่อเลือกช่วงไปชมให้ตรงใจ
+- [มังกรไฟไท่หาง: ธรรมเนียมไหว้พระจันทร์ของฮ่องกงและวิธีชมงาน](https://www.mujeen.com/articles/tai-hang-fire-dragon/): รู้จักมังกรธูปช่วงไหว้พระจันทร์ของฮ่องกง ผ่านงานเตรียมและการสืบทอดของชุมชน
+- [วันเทียนโหวฮ่องกง: งิ้ว ขบวนแห่ และศรัทธาของชุมชนริมทะเล](https://www.mujeen.com/articles/tin-hau-birthday-hong-kong/): รู้จักวันเทียนโหวต้าน ขบวน งิ้ว และวิธีเลือกงานให้ตรงกับพื้นที่ที่อยากไป
+- [วันเจ้าแม่กวนอิมสามวาระ: ทำไมมีวันที่สิบเก้าถึงสามครั้งในปี](https://www.mujeen.com/articles/guanyin-three-observances/): แยกวันประสูติ ตรัสรู้ และออกบวชตามธรรมเนียมพุทธจีน พร้อมวิธีตรวจวันสากล
+- [ลอยกระทง: ความหมาย ธรรมเนียมท้องถิ่น และวิธีร่วมงานที่ดูแลสายน้ำ](https://www.mujeen.com/articles/loy-krathong-community/): รู้จักความหมายลอยกระทงและรูปแบบท้องถิ่น พร้อมเลือกวิธีร่วมที่ลดภาระการเก็บขยะ
+- [แห่เทียนเข้าพรรษา: จากแสงสว่างในวัดสู่งานแกะสลักเทียน](https://www.mujeen.com/articles/khao-phansa-candle-craft/): เข้าใจหน้าที่ของเทียนในประเพณีเข้าพรรษา และอ่านงานแกะเทียนให้เห็นฝีมือมากกว่าขนาด
+- [ตักบาตรเทโว: ความหมายของขบวนลงจากที่สูงหลังออกพรรษา](https://www.mujeen.com/articles/tak-bat-devo-community/): รู้จักเรื่องที่ประเพณีระลึกถึง และเตรียมร่วมตักบาตรอย่างเหมาะกับสถานที่
+
+### เส้นทางศรัทธา
+
+- [ไหว้กวนอิมที่ฮ่องกง: เลือกฮองฮำหรือรีพัลส์เบย์](https://www.mujeen.com/articles/guanyin-hong-kong-sites/): ค้นคำว่าไหว้กวนอิมฮ่องกงแล้วเจอหลายแห่งไม่ใช่เรื่องแปลก ฮองฮำมีวัดเก่าแก่ในชุมชน ส่วนรีพัลส์เบย์เป็นจุดสักการะริมทะเลที่คุ้นตาในภาพท่องเที่ยว
+- [วัดแชกงหมิว ฮ่องกง: ทำไมคนหมุนกังหัน ขอพรเรื่องอะไร](https://www.mujeen.com/articles/che-kung-sha-tin/): กังหันเป็นภาพจำของแชกงหมิว แต่เรื่องของวัดเริ่มจากแม่ทัพผู้ได้รับการเคารพในฐานะผู้คุ้มครองชุมชน การรู้จักองค์แชกงก่อนหมุนกังหันทำให้การไหว้มีความหมายมากขึ้น
+- [หว่องไท่ซิน: ขอพร เสี่ยงเซียมซี และรู้จักวัดดังของฮ่องกง](https://www.mujeen.com/articles/wong-tai-sin-hong-kong/): วัดหว่องไท่ซินเป็นจุดหมายของทั้งคนฮ่องกงและนักเดินทาง บางคนมาขอคำชี้แนะผ่านเซียมซี บางคนตั้งใจไหว้พระและเดินชมพื้นที่โดยไม่เสี่ยงทายเลยก็ได้
+- [วัดหลงซาน ไทเป: ไหว้กวนอิมในวัดเก่าแห่งย่านว่านหัว](https://www.mujeen.com/articles/longshan-taipei/): หลงซานเป็นวัดที่คนท้องถิ่นแวะมาไหว้พระในชีวิตประจำวัน การมาครั้งแรกจึงน่าสนใจทั้งเรื่องพระประธาน ธรรมเนียมสักการะ และงานช่างตามหลังคากับรอบลาน
+- [เทียนฮกเก๋ง สิงคโปร์: ไหว้เจ้าแม่มาจู่ และเรื่องราวผู้เดินทางข้ามทะเล](https://www.mujeen.com/articles/thian-hock-keng-singapore/): ก่อนย่านเทล็อกอาเยอร์จะเป็นเมืองอย่างที่เห็น ชาวจีนที่เดินทางมาถึงสิงคโปร์เคยมาขอบคุณเจ้าแม่มาจู่ที่นี่ เรื่องของวัดจึงเริ่มจากการเดินทางและความหวังที่จะตั้งหลักในบ้านใหม่
+- [วัดมังกร เยาวราช: เริ่มต้นไหว้พระและแก้ชงที่เล่งเน่ยยี่](https://www.mujeen.com/articles/wat-mangkon-bangkok/): อยากไปไหว้พระที่เยาวราช แต่ไม่รู้จะเริ่มตรงไหน วัดมังกรกมลาวาสหรือเล่งเน่ยยี่เป็นจุดหมายที่รู้จักกันดีเรื่องการทำบุญแก้ชง และยังมีพระพุทธรูปกับเทพหลายองค์ให้สักการะในวัดเดียว
+- [เล่งเน่ยยี่ 2: ไหว้พระและแก้ชงที่วัดบรมราชาฯ](https://www.mujeen.com/articles/wat-boromracha-nonthaburi/): ลานกว้าง หลังคาจีน และอาคารหลายชั้นทำให้เล่งเน่ยยี่ 2 ดูยิ่งใหญ่ตั้งแต่แรกเห็น แต่เหตุผลที่หลายครอบครัวกลับมา คือการได้ไหว้พระ ทำบุญ และฝากความปรารถนาดีไว้ให้คนในบ้าน
+- [วัดโพธิ์: ไหว้พระนอน ชมพระพุทธเทวปฏิมากร และรู้จักวัดแห่งความรู้](https://www.mujeen.com/articles/wat-pho-bangkok/): วัดโพธิ์มีมากกว่าพระนอนองค์ใหญ่ที่เห็นในภาพท่องเที่ยว ที่นี่มีพระประธานสำคัญ จารึกความรู้ และงานศิลป์ที่ทำให้การเดินไหว้พระกลายเป็นการเรียนรู้ประวัติศาสตร์กรุงเทพฯ ไปพร้อมกัน
+- [วัดอรุณ: ไหว้พระอะไร ชมพระปรางค์ และรู้จักเรื่องราววัดแจ้ง](https://www.mujeen.com/articles/wat-arun-bangkok/): พระปรางค์ริมเจ้าพระยาทำให้วัดอรุณเป็นภาพจำของกรุงเทพฯ แต่เมื่อเข้ามาในวัด ยังมีพระประธานสำคัญและรายละเอียดกระเบื้องเคลือบที่ควรให้เวลาดูด้วยตาตัวเอง
+- [วัดไตรมิตร: ไหว้หลวงพ่อทองคำ และเรื่องน่ารู้ก่อนเที่ยวเยาวราช](https://www.mujeen.com/articles/wat-traimit-bangkok/): วัดไตรมิตรเป็นจุดเริ่มต้นที่ดีของทริปเยาวราช เพราะรวมทั้งพระพุทธรูปทองคำสำคัญและเรื่องราวชุมชนไทยจีนไว้ในบริเวณเดียวกัน
+- [พระพรหมเอราวัณ: ขอพรเรื่องอะไร วิธีไหว้ และความหมายของรำแก้บน](https://www.mujeen.com/articles/erawan-shrine-bangkok/): ท่ามกลางแยกราชประสงค์ ศาลพระพรหมเอราวัณยังมีผู้คนแวะมาสักการะไม่ขาดสาย บางคนมาขอพรเป็นครั้งแรก บางคนกลับมาขอบคุณเมื่อเรื่องที่หวังเป็นจริง
+- [วัดสุทัศน์: ไหว้พระศรีศากยมุนี และชมวัดสำคัญข้างเสาชิงช้า](https://www.mujeen.com/articles/wat-suthat-bangkok/): เสาชิงช้าสีแดงอาจเป็นภาพแรกที่ทำให้รู้จักย่านนี้ แต่เมื่อเดินเข้าวัดสุทัศน์ พระวิหารใหญ่กับพระศรีศากยมุนีจะพาให้รู้จักประวัติศาสตร์อีกด้านของกรุงเทพฯ
+- [พระธาตุดอยสุเทพ: ขอพร ไหว้พระธาตุ และเตรียมตัวขึ้นดอย](https://www.mujeen.com/articles/wat-phra-that-doi-suthep/): การขึ้นดอยสุเทพเป็นทั้งการเดินทางไปไหว้พระธาตุและโอกาสเห็นเชียงใหม่จากมุมสูง บันไดนาคกับเจดีย์สีทองเป็นส่วนหนึ่งของประสบการณ์ที่หลายคนตั้งใจไปสักครั้ง
+- [พระธาตุลำปางหลวง: ไหว้พระธาตุปีฉลู และชมวัดไม้ล้านนา](https://www.mujeen.com/articles/wat-phra-that-lampang-luang/): คนที่ชอบวัดเก่าและงานไม้จะมีเหตุผลให้เดินช้าลงที่พระธาตุลำปางหลวง ทั้งวิหารเปิดโล่ง เจดีย์ และลานวัดยังเล่าเรื่องศิลปะล้านนาได้อย่างชัดเจน
+- [ศาลเจ้าจุ้ยตุ่ย ภูเก็ต: ไหว้ขอพร และรู้จักประเพณีถือศีลกินผัก](https://www.mujeen.com/articles/phuket-jui-tui-shrine/): ศาลเจ้าจุ้ยตุ่ยเป็นหนึ่งในสถานที่สำคัญของชุมชนไทยจีนในเมืองภูเก็ต วันธรรมดาเหมาะกับการค่อย ๆ ทำความรู้จักศาล ส่วนช่วงถือศีลกินผักจะมีบรรยากาศและกิจกรรมอีกแบบ
+- [ศาลเจ้าบางเหนียว: ขอพรที่ศาลเก่าแก่ และรู้จักศรัทธาของชาวภูเก็ต](https://www.mujeen.com/articles/phuket-bang-neow-shrine/): นอกเหนือจากภาพทะเล ภูเก็ตยังมีศาลเจ้าที่เล่าเรื่องการตั้งถิ่นฐานของชาวจีน ศาลเจ้าบางเหนียวเป็นหนึ่งในสถานที่ที่ทำให้เห็นว่าความเชื่ออยู่กับชุมชนมาหลายรุ่น
+- [วัดโสธร: ขอพรหลวงพ่อโสธร ไข่ต้มแก้บน และเรื่องเล่าริมบางปะกง](https://www.mujeen.com/articles/chachoengsao-wat-sothon/): ชื่อหลวงพ่อโสธรอยู่ในความทรงจำของคนแปดริ้วและผู้ศรัทธาจากหลายจังหวัด การมาเยือนจึงมีทั้งคนที่มาขอพร และคนที่กลับมาทำตามคำสัญญาของตัวเอง
+- [พระปฐมเจดีย์: ไหว้พระร่วงโรจนฤทธิ์ และเดินชมพระเจดีย์คู่เมืองนครปฐม](https://www.mujeen.com/articles/nakhon-pathom-phra-pathom-chedi/): พระเจดีย์องค์ใหญ่ทำให้มองเห็นวัดพระปฐมเจดีย์ได้จากหลายมุมเมือง แต่เมื่อเดินเข้าใกล้ จุดสักการะสำคัญที่คนท้องถิ่นคุ้นเคยคือพระร่วงโรจนฤทธิ์ทางทิศเหนือ
+- [ศาลเจ้าพ่อหลักเมืองสุพรรณบุรี: ไหว้ขอพร และรู้จักมังกรใหญ่ข้างศาล](https://www.mujeen.com/articles/suphanburi-city-pillar-shrine/): มังกรขนาดใหญ่ทำให้หลายคนรู้จักสถานที่นี้จากภาพถ่าย แต่ศาลเจ้าพ่อหลักเมืองกับพิพิธภัณฑ์ลูกหลานพันธุ์มังกรมีบทบาทต่างกัน แยกสองส่วนนี้ก่อนมา จะจัดทริปได้ตรงใจมากขึ้น
+- [ต้าเทียนโฮ่วกง ไถหนาน: ไหว้มาจู่ ขอพรเย่ว์เหล่า และชมวังเก่าที่กลายเป็นวัด](https://www.mujeen.com/articles/tainan-grand-mazu-temple/): วัดต้าเทียนโฮ่วกงในไถหนานมีทั้งเรื่องของเจ้าแม่มาจู่และประวัติอาคารที่เคยเป็นที่ประทับ การเดินชมจึงได้พบทั้งความศรัทธาและร่องรอยเมืองเก่า
+- [ต้าเจี่ยเจิ้นหลานกง: ไหว้มาจู่ และเข้าใจขบวนแห่ที่คนเดินตามด้วยศรัทธา](https://www.mujeen.com/articles/dajia-jenn-lann-temple/): ขบวนมาจู่ต้าเจี่ยทำให้หลายคนรู้จักวัดเจิ้นหลานกง แต่แม้ไม่ได้มาในช่วงขบวนแห่ ก็สามารถสักการะและเรียนรู้ความผูกพันระหว่างวัดกับชุมชนได้
+- [วัดหม่านโหมว: ขอพรการเรียนใต้ธูปขดแห่งเซิงหว่าน](https://www.mujeen.com/articles/man-mo-hong-kong/): ใต้ธูปขดที่ห้อยอยู่เหนือศีรษะ วัดหม่านโหมวเก็บเรื่องความหวังด้านการศึกษาและคุณธรรมในการทำงานไว้ด้วยกัน เป็นอีกมุมของฮ่องกงที่ต่างจากย่านตึกสูง
+- [ฟุชิมิอินาริ: ขอพรการค้า ไหว้อย่างไร และความหมายของเสาโทริอิ](https://www.mujeen.com/articles/fushimi-inari-kyoto/): เสาโทริอิสีแดงเรียงต่อกันเป็นภาพจำของเกียวโต แต่แต่ละประตูยังเชื่อมกับคำขอพรและการขอบคุณที่ผู้ศรัทธามอบให้ศาลเจ้าด้วย
+- [วัดเซ็นโซจิ: ไหว้กวนอิม เสี่ยงโอมิคุจิ และเที่ยวอาซากุสะอย่างเข้าใจ](https://www.mujeen.com/articles/sensoji-tokyo/): ผ่านประตูคามินาริมงและถนนนากามิเซะเข้าไป จุดหมายสำคัญของวัดเซ็นโซจิคือพระโพธิสัตว์กวนอิม การเดินซื้อของกับการไหว้พระจึงควรมีเวลาให้ทั้งสองอย่าง
+- [วัดเทียนโหว กัวลาลัมเปอร์: ไหว้มาจู่ กวนอิม และชมศาลเจ้าของชุมชนไหหลำ](https://www.mujeen.com/articles/thean-hou-kuala-lumpur/): หลังคาหลายชั้นและโคมสีแดงทำให้เทียนโหวเป็นจุดถ่ายภาพยอดนิยม แต่ใจกลางของวัดคือศาลสักการะที่ชุมชนไหหลำสร้างขึ้นเพื่อสืบต่อความศรัทธา
+- [วัดอาม่า มาเก๊า: ขอพรเจ้าแม่ทับทิม แล้วเดินย้อนเรื่องราวเมืองท่า](https://www.mujeen.com/articles/a-ma-temple-macau/): ก่อนมาเก๊าจะมีภาพจำเป็นเมืองแห่งแสงสี ผู้คนริมทะเลก็ฝากความหวังไว้กับเจ้าแม่อาม่าแล้ว วัดที่ไล่ระดับไปตามเนินหินแห่งนี้จึงน่าแวะทั้งเพื่อสักการะและรู้จักหัวใจอีกด้านของเมือง
+- [วัดเสียไห่ ไทเป: ขอพรความรักกับเย่ว์เหล่า](https://www.mujeen.com/articles/xiahai-city-god-taipei/): ท่ามกลางร้านเก่าในต้าเต้าเฉิง มีศาลขนาดกะทัดรัดที่ผู้คนเดินทางมาพร้อมคำถามเรื่องความรัก วัดเสียไห่ทำให้เรื่องการหาคู่เชื่อมกับความหวัง ความผูกพัน และชีวิตของย่านการค้าเก่าอย่างน่าสนใจ
+- [วัดเป่าอัน ไทเป: ขอพรเทพแพทย์ แล้วชมงานไม้และเสามังกร](https://www.mujeen.com/articles/baoan-temple-taipei/): การมาวัดเป่าอันเริ่มจากคำขอที่เรียบง่ายได้ว่า “ขอให้คนที่รักแข็งแรง” แต่เมื่อเงยหน้าดูงานไม้ งานหิน และหลังคาอย่างตั้งใจ จะพบว่าที่นี่เก็บทั้งเรื่องการดูแลผู้คนและความชำนาญของช่างไว้ด้วยกัน
+- [วัดคิโยมิซุ เกียวโต: ขอพรพระคันนง และรู้ความหมายของน้ำตกโอโตวะ](https://www.mujeen.com/articles/kiyomizudera-kyoto/): ระเบียงไม้ใหญ่ทำให้หลายคนอยากมาคิโยมิซุ แต่ต้นเรื่องของวัดเริ่มจากสายน้ำเล็ก ๆ บนภูเขา เมื่อรู้จักพระคันนงและน้ำตกโอโตวะ ภาพวัดที่คุ้นตาก็กลายเป็นเรื่องราวที่น่าจดจำกว่าเดิม
+- [นิกโกโทโชกู: ตามหาลิงสามตัวและแมวนอนในศาลเจ้าของอิเอยาสุ](https://www.mujeen.com/articles/nikko-toshogu-japan/): ประตูโยเมมงทำให้เราเผลอมองขึ้นอย่างไม่รู้จะเริ่มตรงไหน ลวดลายสีทองและงานแกะสลักนับไม่ถ้วนเป็นเพียงหน้าแรกของโทโชกู สถานที่ที่ความศรัทธา ความทรงจำ และฝีมือช่างอยู่ในฉากเดียวกัน
+- [ศาลเจ้าคาซูกะ นารา: ขอพรท่ามกลางโคมไฟ และรู้จักกวางผู้ส่งสาร](https://www.mujeen.com/articles/kasuga-taisha-nara/): ทางเดินในป่าที่เรียงด้วยโคมหินทำให้คาซูกะต่างจากศาลเจ้ากลางเมือง การมาที่นี่เริ่มได้ตั้งแต่ก้าวที่ช้าลง ก่อนจะพบเสาสีแดงและโคมทองสัมฤทธิ์ซึ่งผู้ศรัทธาถวายไว้ข้ามหลายยุคสมัย
+- [วัดเก็กลกสี่ ปีนัง: ไหว้กวนอิม ชมเจดีย์สามวัฒนธรรมบนเขาอายร์อิตัม](https://www.mujeen.com/articles/kek-lok-si-penang/): เมื่อมองเก็กลกสี่จากไกล ๆ เราเห็นยอดเจดีย์ซ้อนอยู่บนภูเขา แต่การค่อย ๆ เดินขึ้นไปทำให้ภาพนั้นมีรายละเอียด ทั้งโถงสวดมนต์ องค์กวนอิม และเรื่องศิลปะจีน ไทย และพม่าที่มาพบกันในวัดเดียว
+- [ตีร์ตาเอิมปุล บาหลี: พิธีชำระล้างเมลูคัตคืออะไร และควรเตรียมตัวอย่างไร](https://www.mujeen.com/articles/tirta-empul-bali/): ผู้คนที่ยืนรับสายน้ำในสระเป็นภาพคุ้นตาของตีร์ตาเอิมปุล พื้นที่นี้ยังเป็นสถานที่ประกอบศาสนกิจของชาวฮินดูบาหลี หากอยากร่วมพิธีเมลูคัต การรู้จักความหมายและลำดับก่อนลงน้ำจะช่วยให้เข้าร่วมได้อย่างเข้าใจ
+- [วัดพงอึนซา โซล: ไหว้พระและพักใจกลางกังนัม](https://www.mujeen.com/articles/bongeunsa-seoul/): การได้ยินเสียงเมืองแล้วเดินเข้าสู่วัดในทริปเดียวกันคือเสน่ห์ของพงอึนซา ที่นี่อยู่ใกล้ย่านธุรกิจและศูนย์การค้า แต่ยังมีพื้นที่ให้คนมาสวดมนต์ นั่งสงบ และรู้จักชีวิตวัดเกาหลี
+- [วัดพระเขี้ยวแก้ว แคนดี้: สักการะพระบรมสารีริกธาตุและเข้าใจพิธีถวายบูชา](https://www.mujeen.com/articles/temple-tooth-kandy/): เสียงกลอง ดอกไม้ และคนที่เดินเข้ามาพร้อมของบูชา ทำให้วัดพระเขี้ยวแก้วเป็นศาสนสถานที่ยังมีชีวิต การมาเยือนจึงน่าจดจำยิ่งขึ้นเมื่อเราเข้าใจว่าพิธีประจำวันกำลังทำอะไร
+- [วัดพระแก้ว: ไปไหว้พระแก้วมรกต แล้วมองกรุงเทพฯ ให้ลึกกว่าเดิม](https://www.mujeen.com/articles/wat-phra-kaew-bangkok/): รู้จักพระแก้วมรกต เครื่องทรงสามฤดู และเหตุผลที่วัดในพระบรมมหาราชวังต่างจากวัดทั่วไป พร้อมเตรียมตัวก่อนเข้าชม
+- [ภูเขาทอง วัดสระเกศ: ขึ้นไปไหว้พระบรมสารีริกธาตุ แล้วอ่านเมืองจากมุมสูง](https://www.mujeen.com/articles/wat-saket-bangkok/): ภูเขาทองสำคัญอย่างไร ทำไมจึงมีงานนมัสการช่วงลอยกระทง และควรเตรียมตัวอย่างไรสำหรับเส้นทางขึ้นสู่ยอด
+- [วัดปากน้ำภาษีเจริญ: จากพระใหญ่ริมคลองสู่จักรวาลใต้โดมเจดีย์](https://www.mujeen.com/articles/wat-paknam-bhasicharoen/): ทำไมวัดปากน้ำจึงน่าไปมากกว่าถ่ายรูปพระใหญ่ รู้จักหลวงพ่อสด พระมหาเจดีย์มหารัชมงคล และเจดีย์แก้วบนชั้นห้า
+- [วัดเบญจมบพิตร: หินอ่อนอิตาลีในวัดไทย และพระพุทธรูปที่ชวนมองใกล้ขึ้น](https://www.mujeen.com/articles/wat-benchamabophit-bangkok/): รู้จักวัดเบญจมบพิตรผ่านพระอุโบสถหินอ่อน พระพุทธชินราชจำลอง และพระพุทธรูปรอบระเบียง โดยไม่หยุดอยู่แค่ภาพด้านหน้า
+- [พระพุทธชินราช พิษณุโลก: ทำไมองค์พระกับซุ้มเรือนแก้วจึงตรึงสายตา](https://www.mujeen.com/articles/wat-phra-si-rattana-mahathat-phitsanulok/): ไปวัดใหญ่แล้วดูอะไร รู้จักพระพุทธชินราช ซุ้มเรือนแก้ว บานประตูมุก และเรื่องพระเหลือที่เชื่อมถึงงานหล่อพระ
+- [พระธาตุหริภุญชัย: ศรัทธากลางลำพูน และความหมายของพระธาตุปีระกา](https://www.mujeen.com/articles/wat-phra-that-hariphunchai/): พระธาตุประจำปีเกิดคืออะไร คนไม่ได้เกิดปีระกาไปไหว้ได้ไหม และเทศกาลโคมช่วยเล่าเรื่องศรัทธาของลำพูนอย่างไร
+- [พระธาตุพนม: ทำไมศรัทธาสองฝั่งโขงจึงเดินทางมาพบกันที่นี่](https://www.mujeen.com/articles/wat-phra-that-phanom/): รู้จักตำนานพระอุรังคธาตุ การบูรณะพระธาตุพนม และประเพณีที่เชื่อมผู้คนกับผลผลิตหลังฤดูเก็บเกี่ยว
+- [คำชะโนด: ป่าชะโนด พญานาค และเหตุผลที่ผู้คนไปขอพร](https://www.mujeen.com/articles/kham-chanot-udon-thani/): คำชะโนดอยู่ที่ไหน มีอะไรให้สักการะ และควรเข้าใจตำนานปู่ศรีสุทโธกับย่าศรีปทุมมาอย่างไร ก่อนเดินทางไปบ้านดุง
+- [วัดห้วยมงคล: ไปหัวหินแล้วแวะกราบหลวงปู่ทวด เรียนรู้ศรัทธาผ่านงานห่มผ้า](https://www.mujeen.com/articles/wat-huay-mongkol-hua-hin/): รู้จักวัดห้วยมงคลนอกเส้นทางชายหาด เรื่องชื่อห้วยคต และประเพณีห่มผ้าหลวงปู่ทวดองค์ใหญ่
+- [ไอ้ไข่ วัดเจดีย์: ทำไมเรื่องของเด็กวัดจึงเป็นที่พึ่งทางใจของคนค้าขาย](https://www.mujeen.com/articles/wat-chedi-ai-khai-nakhon-si-thammarat/): รู้จักไอ้ไข่จากตำนานท้องถิ่น แยกการขอพรกับการแก้บน และเข้าใจรูปไก่ชนกับของถวายที่วัดเจดีย์ อำเภอสิชล
+
+### ผู้คนและแรงบันดาลใจ
+
+- [เริ่นเสียนฉีกับมาจู่: ศรัทธาที่พากลับไปร่วมขบวนแห่](https://www.mujeen.com/articles/richie-jen-mazu/): จากการทำสารคดีถึงการต้อนรับขบวนแห่ รู้จักความผูกพันของนักร้องดังกับมาจู่ และน้ำใจที่ทำให้เส้นทางนี้น่าจดจำ
+- [ครอบครัวอัมบานีกับพระพิฆเนศ: ช่วงเวลาขอพรในเทศกาลใหญ่ของมุมไบ](https://www.mujeen.com/articles/ambani-ganesha/): รู้จักการสักการะพระพิฆเนศผ่านภาพข่าวครอบครัวอัมบานี พร้อมคำถามง่าย ๆ ที่ช่วยเตรียมตัวก่อนร่วมเทศกาลเป็นครั้งแรก
+- [หลี่เจียเฉิงกับวัดฉือซาน: สร้างพื้นที่ให้ผู้คนมาสักการะกวนอิม](https://www.mujeen.com/articles/li-ka-shing-tsz-shan/): รู้จักวัดฉือซานในฮ่องกง ผ่านบทบาทผู้ริเริ่มและความหมายของการถวายน้ำต่อองค์กวนอิม พร้อมข้อควรรู้ก่อนมาเยือน
+- [George Harrison กับพระกฤษณะ: ศรัทธาที่อยู่ทั้งในเสียงเพลงและเทวสถาน](https://www.mujeen.com/articles/george-harrison-krishna/): รู้จักอีกด้านของสมาชิก The Beatles ผ่านความผูกพันกับพระกฤษณะ และเทวสถานในอังกฤษที่เขาช่วยมอบให้ชุมชนผู้ศรัทธา
+- [Shilpa Shetty กับพระพิฆเนศในบ้าน: พิธีบูชาที่ครอบครัวได้ร่วมกัน](https://www.mujeen.com/articles/shilpa-shetty-ganesha/): จากการสักการะถึงพิธีส่งองค์พระพิฆเนศ อ่านเรื่องครอบครัวนักแสดงอินเดียผ่านภาพและโพสต์ที่เธอเผยแพร่ในเทศกาลปี 2567
+- [อาเบะ ฮิโรชิ ขอพรที่ศาลเจ้าเสียไห่: คำอธิษฐานเรื่องงานและสายสัมพันธ์](https://www.mujeen.com/articles/hiroshi-abe-xiahai-taipei/): รู้จักศาลเจ้าในไทเป และลองมองคำขอพรเรื่องความสัมพันธ์ให้กว้างกว่าความรัก
+- [อากิโอะ โทโยดะที่วัดโชโคจิ: คำขอพรให้ทุกการเดินทางกลับถึงบ้าน](https://www.mujeen.com/articles/akio-toyoda-shokoji-kannon/): รู้จักวัดคันนงในญี่ปุ่น ผ่านคำขอพรที่ห่วงใยทั้งผู้เดินทางและคนที่รออยู่
+- [ยูซุรุ ฮานยูกับศาลเจ้าเซเม: คำขอพรที่อยากส่งความสุขให้ผู้ชม](https://www.mujeen.com/articles/yuzuru-hanyu-seimei-shrine/): รู้จักการเขียนเอมะและความหมายของศาลเจ้า ก่อนตั้งคำขอพรในแบบของคุณ
+- [Will Smith กับพิธีคงคาอารตี: เรียนรู้การบูชาพระแม่คงคาในอินเดีย](https://www.mujeen.com/articles/will-smith-ganga-aarti/): แสงประทีป บทสวด และความเคารพต่อแม่น้ำ ชวนรู้ความหมายก่อนเดินทางไปร่วมพิธี
+- [ขอพรพระอุปคุต แล้วส่งต่อสิ่งดี ๆ: เรื่องลูกศิษย์ในพิธีวิหารเซียน](https://www.mujeen.com/articles/student-business-upakut/): อ่านข่าวพิธีที่เชื่อมความศรัทธากับการแบ่งปัน พร้อมมุมมองการฟังประสบการณ์ส่วนตัวอย่างเข้าใจ
+- [ขุนช้างเจ้าทรัพย์ บูชาเรื่องอะไร? ที่มาศรัทธาที่ อ.แขก มันตระสยามเล่าไว้](https://www.mujeen.com/articles/khaek-khun-chang-interview/): รู้จักความเชื่อเรื่องทรัพย์และเรื่องราวผู้สร้าง ก่อนเลือกวัตถุมงคลที่คุณอยากผูกพัน
+- [ก่อนไปถ้ำนาคา: เตรียมกาย เตรียมใจ และเข้าใจสถานที่ศรัทธา](https://www.mujeen.com/articles/khaek-naka-cave-respect/): คำแนะนำจากข่าวเก่าชวนคิดต่อว่า เราจะไปขอพรด้วยความพร้อมและเคารพพื้นที่ได้อย่างไร
+- [ท้าวกุเวรที่ อ.แขก มันตระสยามศรัทธา: จากองค์บูชาสู่ความตั้งใจสร้างองค์ใหญ่](https://www.mujeen.com/articles/khaek-kubera-making-intention/): เริ่มรู้จักองค์บูชาจากเรื่องราวผู้สร้าง พร้อมคำถามที่ช่วยให้เลือกด้วยความเข้าใจ
+- [บูชาเทพแล้วนำอะไรกลับไปใช้ในชีวิต? มุมมองศรัทธาของ อ.แขก มันตระสยาม](https://www.mujeen.com/articles/khaek-faith-in-practice/): ชวนอ่านความหมายของการบูชา แล้วเลือกสิ่งเล็ก ๆ ที่คุณอยากเริ่มทำหลังกลับจากวิหาร
+- [เรื่องเล่า 30 ล้านบาทที่วิหารเซียนมันตระสยาม: จากข่าวสู่ความตั้งใจทำบุญ](https://www.mujeen.com/articles/muntra-siam-thirty-million-story/): อ่านเรื่องราวตามข่าวเดลินิวส์และบทสัมภาษณ์ต้นทาง แยกคุณแม่ผู้ถูกรางวัลกับลูกสาวผู้เล่า แล้วมองต่อถึงความตั้งใจร่วมบุญกับวิหาร
+- [เมื่อศรัทธากลายเป็นการให้: คุณเจี๊ยบเล่าความตั้งใจทำประโยชน์](https://www.mujeen.com/articles/jeab-family-giving-back/): อีกมุมจากเรื่องราวครอบครัวคุณเจี๊ยบ ฟังความผูกพันต่อครูและเหตุผลที่อยากส่งต่อความช่วยเหลือ
 
 ## Optional
 

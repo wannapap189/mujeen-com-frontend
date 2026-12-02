@@ -1,0 +1,14 @@
+/* Refinements to the established paper / wine identity. */
+html[data-look=paper] .curiosity .button:hover,html[data-look=paper] .curiosity .button:focus-visible{background:#f5d38d;color:#59152f;border-color:#59152f}
+.book-platform-v46{padding:32px 0;margin:28px 0;border-block:1px solid #d7a1b8;max-width:75ch}.book-platform-v46 h2{font-size:clamp(24px,3vw,34px);line-height:1.5;margin:0 0 14px}.book-platform-v46 p{font-size:16px;line-height:1.9;margin:14px 0}.book-platform-v46 .platform-note{font-size:14px;color:#704755}.book-platform-v46 .button{white-space:normal;min-height:48px;font-size:16px}.world-copy .hero-reading{display:flex;flex-wrap:wrap;gap:12px 24px}.world-copy .hero-actions{flex-wrap:wrap}.world-copy .hero-actions .button{white-space:normal;text-align:center}.world-copy>.eyebrow{display:none}
+@media(max-width:900px){
+ .b-shortcuts strong{font-size:16px}.b-shortcuts small{font-size:14px}.b-shortcuts>a{min-width:0}
+ .b-scene-tabs{display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x proximity;padding-bottom:12px}.b-scene-tabs button{flex:0 0 136px;min-width:136px;max-width:none;white-space:normal}.b-scene-tabs button strong{font-size:16px;line-height:1.6;min-height:0}.b-scene-tabs button small{font-size:14px;line-height:1.5}
+ .mobile-world-nav a{font-size:14px;line-height:1.5;min-height:48px;white-space:normal;text-align:center;padding:10px 6px}.mobile-world-nav{gap:4px}
+ .route-copy strong{font-size:16px}.route-copy small{font-size:14px;line-height:1.65}
+ .world-copy>p,.b-scene-caption p,.curiosity p,.library-teaser .section-head p,.brand-world-intro p,.discovery-card p{font-size:16px;line-height:1.85}
+ .world-copy .hero-actions .button,.world-copy .hero-actions .text-link,.world-copy .hero-reading,.b-scene-cta{font-size:16px;line-height:1.7}.hero-reading a{padding-block:8px}.b-scene-cta{min-height:44px}
+ .interest small,.discovery-card small{font-size:14px;line-height:1.6}.interest{height:auto;min-height:240px}.interest-content{position:relative;inset:auto;padding:14px;width:100%}.interest img{height:145px;position:relative}.interest strong{font-size:18px;line-height:1.6}.interest{display:flex;flex-direction:column}
+ .world-copy h1{letter-spacing:0}.world-routes>a{min-width:0}.route-copy{min-width:0}.book-platform-v46{padding-block:24px}.world-copy .hero-actions{gap:16px}
+}
+@media(max-width:420px){.world-routes{grid-template-columns:1fr}.b-shortcuts{grid-template-columns:1fr}.mobile-world-nav{overflow-x:auto;justify-content:flex-start}.mobile-world-nav a{flex:0 0 auto;min-width:80px}.world-copy .hero-actions .button{width:100%}}

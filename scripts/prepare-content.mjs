@@ -17,7 +17,7 @@ const text=node=>node.type==='text'?node.data:(node.children||[]).map(text).join
 const all=(nodes,test)=>nodes.flatMap(n=>[...(test(n)?[n]:[]),...all(n.children||[],test)]);
 const byTag=(nodes,tag)=>all(nodes,n=>n.name===tag);
 const catalog={},games={},pages={},styles=new Map();
-const {tarotDeck:tarot}=await import(pathToFileURL(path.join(root,'legacy/tarot-content-v18.mjs')).href);
+const {tarotDeck:tarot}=await import(pathToFileURL(path.join(root,'legacy/oracle52-content.mjs')).href);
 for(const lang of ['th','en','zh']){
  const prefix=lang==='th'?'':lang+'/';
  const data=JSON.parse(fs.readFileSync(path.join(source,prefix,'data.json'),'utf8'));
@@ -45,7 +45,7 @@ for(const file of walk(source).filter(f=>f.endsWith('.html'))){
  const imagePath=socialImage?new URL(socialImage).pathname:'/assets/sanctuary-paper-v6.png';
  let body=html.match(/<body[^>]*>([\s\S]*?)<\/body>/)[1].replace(/<script\b(?![^>]*type="application\/(?:ld\+)?json")[^>]*>[\s\S]*?<\/script>/gi,'');
  body+=(html.split('</head>')[0].match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g)||[]).join('');
- body=body.replace(/(<script type="application\/json" id="tarot-data">)[\s\S]*?(<\/script>)/,(_,a,b)=>a+JSON.stringify(tarot.map(({reading,meaning,...publicCard})=>publicCard)).replaceAll('<','\\u003c')+b);
+ body=body.replace(/(<script type="application\/json" id="tarot-data">)[\s\S]*?(<\/script>)/,(_,a,b)=>a+JSON.stringify(tarot.map(({reading,meaning,caution,...publicCard})=>publicCard)).replaceAll('<','\\u003c')+b);
  body=body.replaceAll('https://mujeen-com-design-20261115.enjoyableheath1.chatgpt.site',(process.env.SITE_URL||'https://www.mujeen.com').replace(/\/$/,''));
  const scripts=byTag(nodes,'script').filter(n=>n.attribs.src).map(n=>n.attribs.src);
  for(const n of byTag(nodes,'link').filter(n=>n.attribs.rel==='stylesheet'&&n.attribs.href.startsWith('/')))if(n.attribs.media!=='not all')styles.set(n.attribs.href,n.attribs);
@@ -53,6 +53,9 @@ for(const file of walk(source).filter(f=>f.endsWith('.html'))){
 }
 const out=path.join(root,'packages/content');
 fs.mkdirSync(out,{recursive:true});
-for(const [name,value]of Object.entries({catalog,'game-answers':games,'tarot-readings':tarot,pages,assets:{styles:[...styles.values()]}}))fs.writeFileSync(path.join(out,name+'.json'),JSON.stringify(value,null,2)+'\n');
+const styleList=[...styles.values()];styleList.sort((a,b)=>Number(a.href==='/ux-v46.css')-Number(b.href==='/ux-v46.css'));
+for(const [name,value]of Object.entries({catalog,'game-answers':games,'tarot-readings':tarot,pages,assets:{styles:styleList}}))fs.writeFileSync(path.join(out,name+'.json'),JSON.stringify(value,null,2)+'\n');
 fs.writeFileSync(path.join(target,'membership-settings-v18.json'),JSON.stringify({mode:'account',sessionUrl:'/api/v1/auth/me',readingUrl:'/api/v1/tarot/reading',historyUrl:'/api/v1/tarot/history',registerUrl:'/my-mujeen/',loginUrl:'/my-mujeen/',line:'https://line.me/R/ti/p/%40mujeen'}));
+const {addLlmsIndex}=await import('../legacy/llms-v44.mjs');
+addLlmsIndex();
 console.log('Prepared '+Object.keys(pages).length+' pages in Thai, English and Traditional Chinese with the selected pink design.');

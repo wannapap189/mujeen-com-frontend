@@ -42,8 +42,10 @@ test('MUJEEN backend authorization, persistence and scoring',async t=>{
   assert.equal((await call('auth/me',{cookie})).data.user.id,userId);
  });
  await t.test('tarot interpretations are server-protected and validate the spread',async()=>{
-  const r=await call('tarot/reading?cards=0,17,21',{cookie});assert.equal(r.status,200);assert.deepEqual(r.data.cards.map(c=>c.id),[0,17,21]);assert.ok(r.data.cards.every(c=>c.reading.length===3&&c.meaning.length===3));
-  for(const cards of ['1,2','1,1,1','22','-1','abc'])assert.equal((await call('tarot/reading?cards='+cards,{cookie})).status,400);
+  const r=await call('tarot/reading?deck=oracle52-v1&topic=work&cards=0,17,28,39,51',{cookie});assert.equal(r.status,200);assert.deepEqual(r.data.cards.map(c=>c.id),[0,17,28,39,51]);assert.ok(r.data.cards.every(c=>c.reading.length===3&&c.meaning.length===3&&c.caution.length===3&&c.context[0].includes('งาน')));
+  for(const cards of ['1,2','1,1,1','52','-1','abc'])assert.equal((await call('tarot/reading?deck=oracle52-v1&cards='+cards,{cookie})).status,400);
+  assert.equal((await call('tarot/reading?cards=17',{cookie})).status,400);
+  assert.equal((await call('tarot/reading?deck=oracle52-v1&topic=unknown&cards=51',{cookie})).status,400);
  });
  await t.test('bookmarks are idempotent and persist after reopening the database',async()=>{
   assert.equal((await call('bookmarks/lotus-and-calm',{method:'PUT',cookie})).status,200);
@@ -55,14 +57,22 @@ test('MUJEEN backend authorization, persistence and scoring',async t=>{
  });
  await t.test('saved tarot is private, durable, idempotent and bounded to 30 readings',async()=>{
   assert.equal((await call('tarot/history')).status,401);
-  const send=(ids,key)=>call('tarot/history',{method:'POST',cookie,body:{ids},headers:{'Idempotency-Key':key}});
+  const send=(ids,key)=>call('tarot/history',{method:'POST',cookie,body:{ids,deckVersion:'oracle52-v1',topic:'work'},headers:{'Idempotency-Key':key}});
   assert.equal((await send([17],'reading-test-00000001')).status,201);
   assert.equal((await send([17],'reading-test-00000001')).status,200);
   assert.equal((await send([18],'reading-test-00000001')).status,409);
   assert.equal((await send([1,1,1],'reading-test-invalid1')).status,400);
+  assert.equal((await send([0,17,28,39,51],'reading-test-five-0001')).status,201);
+  assert.equal((await call('tarot/history',{cookie})).data.items[0].topic,'work');
+  // Old IDs are retained but never reinterpreted, pruned or cleared as new cards.
+  database().prepare('INSERT INTO tarot_history(id,user_id,card_ids,created_at,idempotency_key) VALUES(?,?,?,?,?)').run('legacy-reading',userId,'[17]',Date.now(),'legacy-reading-key');
+  assert.ok(!(await call('tarot/history',{cookie})).data.items.some(r=>r.id==='legacy-reading'));
+  await send([17],'reading-test-restore-01');
   closeDatabase();assert.deepEqual((await call('tarot/history',{cookie})).data.items[0].ids,[17]);
   for(let n=0;n<31;n++)await send([n%22],'reading-test-extra-'+String(n).padStart(4,'0'));
   const history=(await call('tarot/history',{cookie})).data.items;assert.equal(history.length,30);assert.deepEqual(history[0].ids,[8]);
+  assert.ok(history.every(r=>r.deckVersion==='oracle52-v1'));
+  assert.ok(database().prepare('SELECT id FROM tarot_history WHERE id=?').get('legacy-reading'));
   assert.equal((await call('tarot/history',{method:'DELETE',cookie,headers:{Origin:'https://untrusted.example'}})).status,403);
  });
  await t.test('marketing choices start off, require booleans, and can be withdrawn',async()=>{

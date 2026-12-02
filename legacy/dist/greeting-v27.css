@@ -12,3 +12,14 @@
 #greeting-controls select:focus-visible{outline:3px solid #284ac5;outline-offset:4px}
 @media(max-width:600px){#greeting-controls select,#greeting-controls select option{font-size:18px!important}#greeting-controls .v8-field{font-size:17px}}
 @media(max-width:600px){.greeting-choose-v27{padding:1rem}.greeting-choose-v27 .button{width:100%}.greeting-choose-v27 p{text-align:center}}
+.greeting-featured{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.greeting-featured .button{min-height:48px;padding:.65rem 1rem;font-size:1rem;line-height:1.6;white-space:normal}
+.greeting-featured .button[aria-pressed="true"]{background:#9f2048;color:#fff8ed;border-color:#9f2048}
+.greeting-featured .button:focus-visible{outline:3px solid #284ac5;outline-offset:4px}
+.v10-greeting-preview .greeting-caption{padding:1.5rem .25rem 0;text-align:left}
+.greeting-caption #greeting-caption{margin:0 0 1.5rem;font-size:1rem;line-height:1.8;color:#75475a}
+.greeting-deity-story{border-top:1px solid #d88cab;padding-top:1.5rem}
+.greeting-deity-story h3{margin:0 0 .65rem;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.55;color:#59152f;overflow-wrap:anywhere}
+.greeting-deity-story p{margin:0 0 .85rem;font-size:1rem;line-height:1.9;color:#602138}
+.greeting-deity-story .text-link{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;line-height:1.7}
+@media(max-width:600px){.greeting-featured{gap:.6rem}.greeting-featured .button{flex:1 1 140px}.v10-greeting-preview .greeting-caption{padding-top:1.25rem}}

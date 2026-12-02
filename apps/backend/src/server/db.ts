@@ -25,8 +25,19 @@ export function database(): DatabaseSync {
     "INSERT OR IGNORE INTO schema_migrations(version) VALUES(2);",
     "CREATE TABLE IF NOT EXISTS tarot_history(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,card_ids TEXT NOT NULL,created_at INTEGER NOT NULL,idempotency_key TEXT NOT NULL,UNIQUE(user_id,idempotency_key));",
     "CREATE INDEX IF NOT EXISTS tarot_history_owner ON tarot_history(user_id,created_at DESC);",
-    "INSERT OR IGNORE INTO schema_migrations(version) VALUES(3);"
+    "INSERT OR IGNORE INTO schema_migrations(version) VALUES(3);",
+    "CREATE TABLE IF NOT EXISTS password_resets(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,expires_at INTEGER NOT NULL);",
+    "CREATE INDEX IF NOT EXISTS reset_owner ON password_resets(user_id);",
+    "INSERT OR IGNORE INTO schema_migrations(version) VALUES(4);"
   ].join("\n"));
+  // Existing records remain explicitly tied to the former 22-card deck.
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    const columns=db.prepare('PRAGMA table_info(tarot_history)').all() as {name:string}[];
+    if(!columns.some(c=>c.name==='deck_version'))db.exec("ALTER TABLE tarot_history ADD COLUMN deck_version TEXT NOT NULL DEFAULT 'rws22'");
+    if(!columns.some(c=>c.name==='topic'))db.exec("ALTER TABLE tarot_history ADD COLUMN topic TEXT NOT NULL DEFAULT 'overview'");
+    db.exec('INSERT OR IGNORE INTO schema_migrations(version) VALUES(5); COMMIT');
+  } catch(error){db.exec('ROLLBACK');throw error}
   connection = db;
   return db;
 }

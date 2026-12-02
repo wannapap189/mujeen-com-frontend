@@ -8,6 +8,7 @@
   },
   "scripts": {
     "prepare": "node scripts/prepare-content.mjs",
+    "llms": "node scripts/update-llms.mjs",
     "dev": "node scripts/run.mjs dev",
     "build": "node scripts/build.mjs",
     "start": "node scripts/run.mjs start",

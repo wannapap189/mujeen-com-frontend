@@ -40,13 +40,15 @@ Keep the CSS, JavaScript and image assets in `legacy/dist` in the repository. HT
 - 241 source-linked magazine articles in three languages, with editorial artwork, category/source filters and sharing.
 - 45 travel destinations (24 in Thailand and 21 abroad), a Muntra Siam temple hub with six dedicated chapters, a reading room and original printable starter guides.
 - 51 authorised teacher-video excerpts connected to 74 articles, with Thai, English and Traditional Chinese subtitle tracks.
-- Twenty-two Major Arcana cards and a MUJEEN back, one- or three-card selection, shuffle/reveal animation, image export and reading history.
+- A 52-card สี่หูห้าตาเทพเซียนพนัน oracle deck with individual story artwork, one-, three- or five-card selection, shuffle/reveal animation, image export and reading history. The established `/tarot/` route is retained.
 - In the Next.js application, full tarot interpretations are served only through the authenticated backend. They are removed from frontend HTML and public JSON during preparation.
 - Password hashing, HttpOnly sessions, account-owned bookmarks, private saved tarot history and explicit marketing preferences.
 - Thirty quiz questions, daily rotation and replay without extra first-answer points. These are learning points, not spendable rewards.
 - Booking requests with idempotency. Requests are not confirmed appointments or payments.
 - LINE authorization with PKCE, state, nonce and verified ID tokens. Connecting an account and following the Official Account are distinct actions.
-- Symbolic online offerings, downloadable greeting cards, a daily Chinese almanac and date-filtered public event data.
+- Symbolic online offerings, a daily Chinese almanac and date-filtered public event data.
+- Greeting cards for 11 deities, including Guanyin and Ju Si, with descriptions and article links beneath the preview, automatic selection and PNG export. Direct links support `/greetings/?deity=guanyin` and `/greetings/?deity=ju-si`.
+- Thai Siam Si with 60 readings at `/devotion/siam-si/`, connected to the Ju Si article at `/devotion/ju-si-hu-ong-ia/`. Random numbers are entertainment and are generated independently of the slip number.
 - Monthly calendars for 2026–2027 with separate Chinese worship-day, Thai observance and festival filters. Chinese dates are checked against 730 Hong Kong Observatory table entries. The 99 Thai observance dates use foreign-published traditional calendars; source tables live in `legacy/calendar-data-v30`.
 
 The static design preview keeps browser-local activity and clearly identifies preview behavior. It is not the deployed Next.js member database. Tarot interpretations remain locked when a real member-session and protected-reading endpoint are not connected; the selected cards are preserved for the sign-in return.
@@ -66,7 +68,7 @@ LINE protocol tests use controlled mock responses. They do not certify the owner
 
 1. Choose a Node.js hosting environment and configure HTTPS, `APP_ORIGIN`, `BACKEND_URL`, `SITE_URL` and secure cookies.
 2. Set `DATABASE_PATH` to persistent storage, restrict backend network access and configure tested backups. This SQLite setup is not for disposable serverless filesystems or several independent database replicas.
-3. Set `REGISTRATION_ENABLED` deliberately. Email verification and password recovery need an email provider and their completion before a broad public password-based launch.
+3. Set `REGISTRATION_ENABLED` deliberately. Configure and test production email delivery before a broad public password-based launch; the password-recovery implementation currently supports local development delivery.
 4. Add backend-only LINE credentials. Register the callback `https://YOUR-ORIGIN/api/v1/auth/line/callback`. Link the intended Official Account before enabling the add-friend option.
 5. Supply the owner's existing lottery, tarot-provider and eBook integrations where required. Original eBook files, payments, physical ritual fulfilment, NFC verification and blockchain registration are not fabricated by this project.
 6. Review the public privacy notice, retention policy, event-source terms and multilingual editorial content before the production domain cutover.
@@ -76,7 +78,13 @@ Taiwan event coverage is limited to the connected source. Old or unavailable dat
 
 ## Secrets and ownership
 
-The public [`llms.txt`](llms.txt) is a curated guide to MUJEEN's editorial pages. Its source is `legacy/llms.txt`; `pnpm prepare` validates its internal routes and copies it into the generated public website. The design import also updates the repository-root copy for review. It follows the [llms.txt proposal](https://llmstxt.org/) and does not control crawler access or guarantee search rankings. The separate workspace `LLMS.txt` is a private project handoff and is excluded from this repository and the website.
+The public [`llms.txt`](llms.txt) includes the latest feature guide and all 241 article headlines and summaries. `legacy/llms-v44.mjs` generates it from the current editorial catalogue and validates its internal routes. `pnpm prepare` refreshes the repository-root, legacy and public copies; `pnpm llms` refreshes only this index after an editorial build. Do not edit the generated copies independently. It follows the [llms.txt proposal](https://llmstxt.org/) and does not control crawler access or guarantee search rankings. The separate workspace `LLMS.txt` is a private project handoff and is excluded from this repository and the website.
+
+## Local review snapshot — 2 December 2026
+
+The owner's running preview uses `http://127.0.0.1:8138` and backend port `8139`; a fresh clone uses the defaults above unless `FRONTEND_PORT` and `BACKEND_PORT` are set. This snapshot updates source only and does not deploy a website. Keep `SITE_INDEXABLE=false` while reviewing.
+
+The book-platform URL has not yet been supplied. Configure it with `node scripts/set-book-platform.mjs https://YOUR-BOOK-PLATFORM` once the owner provides the destination. The separate digital book for the 52-card project remains outside the public website; do not copy `output/` into public assets.
 
 Never commit live credentials, member databases, private customer data or the owner's commercial planning notes. Use `.env.example` only as a blank configuration reference.
 

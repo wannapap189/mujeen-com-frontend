@@ -30,3 +30,6 @@ packages/content/catalog.json
 packages/content/game-answers.json
 packages/content/pages.json
 packages/content/tarot-readings.json
+tmp/
+.impeccable/review/
+.oracle52-qa.mjs

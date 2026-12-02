@@ -1,0 +1,145 @@
+.ju-si-story {
+  --wine: var(--app-ink);
+  --ink: #461d30;
+  --muted: #694b56;
+  --line: var(--app-border);
+  --heading: var(--serif, 'Fahkwang', serif);
+}
+
+.ju-si-hero {
+  background: var(--app-panel);
+  border-block-end: 1px solid var(--line);
+  padding-block: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.ju-si-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+  gap: clamp(2.5rem, 7vw, 6rem);
+  align-items: center;
+  max-inline-size: 69rem;
+}
+
+.ju-si-return {
+  display: inline-block;
+  padding-block: .625rem;
+  margin-block-end: 1.25rem;
+  font-size: .875rem;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+
+.ju-si-hero h1 {
+  font: 400 clamp(2.25rem, 4.7vw, 4.125rem)/1.32 var(--heading);
+  color: var(--wine);
+}
+
+.ju-si-hero-copy p {
+  max-inline-size: 32rem;
+  margin-block-start: 1.25rem;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+.ju-si-figure {
+  inline-size: min(100%, 27rem);
+  justify-self: center;
+}
+
+.ju-si-figure a {
+  display: block;
+}
+
+.ju-si-figure img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.ju-si-figure figcaption {
+  margin-block-start: .75rem;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.65;
+}
+
+.ju-si-body {
+  max-inline-size: 45rem;
+  padding-block: clamp(2.75rem, 7vw, 5.5rem);
+  color: var(--ink);
+  font-size: 1.0625rem;
+  line-height: 1.9;
+}
+
+.ju-si-body > section {
+  margin-block-start: 2.75rem;
+}
+
+.ju-si-body h2 {
+  font: 400 clamp(1.5rem, 2.7vw, 2.125rem)/1.5 var(--heading);
+  margin-block-end: .875rem;
+  color: var(--wine);
+}
+
+.ju-si-body p + p {
+  margin-block-start: .875rem;
+}
+
+.ju-si-body .ju-si-lead {
+  font-size: clamp(1.0625rem, 1.9vw, 1.25rem);
+  line-height: 1.85;
+}
+
+.ju-si-body blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 0 1rem 1.25rem;
+  border-inline-start: 1px solid #aa8053;
+  color: var(--wine);
+  font: 400 clamp(1.25rem, 2.1vw, 1.5rem)/1.7 var(--heading);
+}
+
+@media (max-width: 48rem) {
+  .ju-si-hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ju-si-hero-layout {
+    gap: 1.75rem;
+  }
+
+  .ju-si-return {
+    margin-block-end: .875rem;
+  }
+
+  .ju-si-body > section {
+    margin-block-start: 2.25rem;
+  }
+}
+
+.ju-si-next,
+.ju-si-sources {
+  margin-block-start: 2.75rem;
+  padding-block-start: 1.6rem;
+  border-block-start: 1px solid var(--app-border);
+}
+
+.ju-si-next .button {
+  margin-block-start: 1rem;
+}
+
+.ju-si-sources h2 {
+  font-size: 1.25rem;
+}
+
+.ju-si-sources ul {
+  margin: 0;
+  padding-inline-start: 1.4rem;
+}
+
+.ju-si-sources a {
+  color: var(--app-accent);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}

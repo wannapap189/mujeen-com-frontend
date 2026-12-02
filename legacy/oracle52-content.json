@@ -1,0 +1,2342 @@
+[
+  {
+    "id": 0,
+    "number": 1,
+    "deckVersion": "oracle52-v1",
+    "name": "Hidden Help",
+    "titles": [
+      "พระอินทร์จำแลง",
+      "Hidden Help",
+      "神祇化身"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-01.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความช่วยเหลืออาจมาในรูปแบบที่คุณไม่ได้คาดไว้ ลองฟังคนที่มองต่างจากคุณก่อนปิดประตูโอกาส",
+      "Help may arrive through an unfamiliar person or idea. Listen before dismissing it.",
+      "援助可能來自陌生的人或想法，先聽清楚再決定。"
+    ],
+    "meaning": [
+      "ฟังข้อเสนอหรือความเห็นต่างหนึ่งเรื่อง แล้วจดสิ่งที่ต้องตรวจสอบก่อนตอบรับ",
+      "One next step: Help may arrive through an unfamiliar person or idea. Listen before dismissing it.",
+      "下一步：援助可能來自陌生的人或想法，先聽清楚再決定。"
+    ],
+    "caution": [
+      "อย่าเชื่อคำชวนเพียงเพราะถูกใจ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ประตูคือสิทธิในการเลือก ตะเกียงคือข้อมูลที่ช่วยให้เห็นผู้มาเยือนชัดขึ้น เปิดใจได้พร้อมกับใช้วิจารณญาณ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ฉันปิดโอกาสใดไปเพียงเพราะมันดูไม่คุ้นเคย?"
+  },
+  {
+    "id": 1,
+    "number": 2,
+    "deckVersion": "oracle52-v1",
+    "name": "Gratitude",
+    "titles": [
+      "หัวใจแห่งความกตัญญู",
+      "Gratitude",
+      "感恩之心"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-02.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เรื่องที่ค้างอยู่กับผู้มีพระคุณกำลังเรียกร้องความใส่ใจ การกลับไปดูแลความสัมพันธ์เดิมอาจทำให้คุณรู้ว่าตนเองไม่ได้เดินลำพัง",
+      "Reconnect with someone who supported you, while keeping your own choices.",
+      "重訪曾支持你的人，同時保留自己的選擇。"
+    ],
+    "meaning": [
+      "ติดต่อผู้มีพระคุณหนึ่งคน ถามความเป็นอยู่ และเลือกช่วยสิ่งที่คุณทำไหว",
+      "One next step: Reconnect with someone who supported you, while keeping your own choices.",
+      "下一步：重訪曾支持你的人，同時保留自己的選擇。"
+    ],
+    "caution": [
+      "อย่าให้ความรู้สึกเป็นหนี้บุญคุณแทนการตัดสินใจของคุณ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือที่ประคองชามข้าวสื่อถึงความใส่ใจ ความสัมพันธ์เดิมอาจกลับมาเป็นแรงหนุนเมื่อได้รับการดูแล",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ใครเคยช่วยฉัน และวันนี้ฉันดูแลเขาอย่างไรได้บ้าง?"
+  },
+  {
+    "id": 2,
+    "number": 3,
+    "deckVersion": "oracle52-v1",
+    "name": "Honest Livelihood",
+    "titles": [
+      "ทางแห่งสัมมาอาชีพ",
+      "Honest Livelihood",
+      "正當生計"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-03.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ทางที่ค่อยเป็นค่อยไปอาจพาคุณไปได้มั่นคงกว่าโอกาสที่ดูง่าย ความน่าเชื่อถือที่สะสมไว้คือสิ่งที่ควรรักษาในช่วงนี้",
+      "A steady, honest path can matter more than a tempting shortcut.",
+      "踏實誠懇的道路，可能比誘人的捷徑更重要。"
+    ],
+    "meaning": [
+      "เลือกงานหนึ่งชิ้น ตรวจคุณภาพและข้อตกลงให้ครบก่อนส่งต่อ",
+      "One next step: A steady, honest path can matter more than a tempting shortcut.",
+      "下一步：踏實誠懇的道路，可能比誘人的捷徑更重要。"
+    ],
+    "caution": [
+      "ระวังผลประโยชน์ที่ต้องแลกด้วยความซื่อตรง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "เส้นตอกที่ประสานกันคือทักษะและความซื่อตรง ความก้าวหน้าอาจอยู่ในคุณภาพที่คนกลับมาไว้วางใจ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "งานส่วนไหนที่ฉันทำให้ดีขึ้นได้โดยไม่ต้องขยายให้ใหญ่ขึ้น?"
+  },
+  {
+    "id": 3,
+    "number": 4,
+    "deckVersion": "oracle52-v1",
+    "name": "Kindness Beyond Difference",
+    "titles": [
+      "เมตตาต่อผู้ต่าง",
+      "Kindness Beyond Difference",
+      "善待不同"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-04.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความต่างอาจเปิดมุมที่คุณยังไม่เคยเห็น หากลดการตัดสินลงสักนิด คุณอาจพบพันธมิตรหรือวิธีใหม่ในที่เดิม",
+      "Curiosity about difference can reveal an ally or a new approach.",
+      "對差異保持好奇，可能發現夥伴或新方法。"
+    ],
+    "meaning": [
+      "ถามความต้องการของอีกฝ่ายหนึ่งคำถาม ก่อนเสนอทางช่วยหรือสรุปแทนเขา",
+      "One next step: Curiosity about difference can reveal an ally or a new approach.",
+      "下一步：對差異保持好奇，可能發現夥伴或新方法。"
+    ],
+    "caution": [
+      "เมตตาได้โดยไม่ยอมให้ใครละเมิดขอบเขต",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือที่ยื่นบนสะพานคือการเชื่อมสัมพันธ์โดยไม่บังคับ ความร่วมมือใหม่อาจเกิดจากคนที่ต่างจากคุณ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ฉันตัดสินใครจากภายนอกก่อนรู้จักเขาหรือไม่?"
+  },
+  {
+    "id": 4,
+    "number": 5,
+    "deckVersion": "oracle52-v1",
+    "name": "Quiet Perseverance",
+    "titles": [
+      "ความเพียรที่ยังไม่ผลิดอก",
+      "Quiet Perseverance",
+      "靜默耕耘"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-05.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งที่ทุ่มเทอาจยังไม่แสดงผลชัด แต่ยังมีโอกาสปรับวิธีให้ดีขึ้น ไพ่ชวนให้วัดความก้าวหน้าจากสิ่งที่เรียนรู้ด้วย",
+      "Notice what your effort has taught you, then adjust the method.",
+      "留意努力帶來的學習，再調整方法。"
+    ],
+    "meaning": [
+      "บันทึกความก้าวหน้าหนึ่งอย่าง และปรับวิธีทำงานหนึ่งจุดในสัปดาห์นี้",
+      "One next step: Notice what your effort has taught you, then adjust the method.",
+      "下一步：留意努力帶來的學習，再調整方法。"
+    ],
+    "caution": [
+      "อย่าทำวิธีเดิมซ้ำเพียงเพราะเสียดายเวลาที่ผ่านมา",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "รากที่ซ่อนอยู่ชวนมองความก้าวหน้าที่วัดได้ยาก แต่ต้นอ่อนยังต้องการเงื่อนไขที่เหมาะ ไม่ใช่ความอดทนอย่างเดียว",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "มีสัญญาณเล็กใดบอกว่าสิ่งที่ทำกำลังเติบโต?"
+  },
+  {
+    "id": 5,
+    "number": 6,
+    "deckVersion": "oracle52-v1",
+    "name": "A Winter Visitor",
+    "titles": [
+      "ผู้มาเยือนยามหนาว",
+      "A Winter Visitor",
+      "寒冬來客"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-06.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เรื่องที่เข้ามาโดยไม่ได้วางแผนอาจชวนให้คุณหยุดดูคนรอบตัว คุณไม่จำเป็นต้องแก้ทุกอย่าง แค่เห็นความต้องการที่แท้จริงก็เป็นจุดเริ่มต้น",
+      "An unexpected encounter invites attention, not responsibility for everything.",
+      "意外的相遇值得留心，但不必承擔所有問題。"
+    ],
+    "meaning": [
+      "ขอความช่วยเหลือให้ชัดหนึ่งเรื่อง หรือเสนอความช่วยเหลือเล็ก ๆ ที่ทำได้จริง",
+      "One next step: An unexpected encounter invites attention, not responsibility for everything.",
+      "下一步：意外的相遇值得留心，但不必承擔所有問題。"
+    ],
+    "caution": [
+      "อย่าแบกปัญหาของทุกคนไว้คนเดียว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ถ้วยอุ่นและผ้าคลุมเป็นความช่วยเหลือคนละแบบ คุณอาจมีทั้งสิ่งที่จะให้และสิ่งที่ควรยอมรับจากผู้อื่น",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "วันนี้ฉันต้องการความช่วยเหลือเรื่องใด และใครอาจต้องการฉัน?"
+  },
+  {
+    "id": 6,
+    "number": 7,
+    "deckVersion": "oracle52-v1",
+    "name": "Shelter",
+    "titles": [
+      "ที่พักพิง",
+      "Shelter",
+      "安身之所"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-07.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ช่วงนี้ความมั่นคงทางใจอาจสำคัญกว่าการเร่งไปข้างหน้า จัดพื้นที่หรือหาคนที่คุยแล้วสบายใจ แล้วค่อยกลับมาตัดสินใจเรื่องใหญ่",
+      "A safe place or a trusted conversation can restore your footing.",
+      "安全的空間或可信任的對話，有助重新站穩。"
+    ],
+    "meaning": [
+      "จัดมุมพักเล็ก ๆ หรือคุยกับคนที่ไว้ใจสักช่วงหนึ่งก่อนตัดสินใจเรื่องใหญ่",
+      "One next step: A safe place or a trusted conversation can restore your footing.",
+      "下一步：安全的空間或可信任的對話，有助重新站穩。"
+    ],
+    "caution": [
+      "อย่าฝืนเข้มแข็งจนไม่ขอความช่วยเหลือ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ร่มสื่อถึงพื้นที่ปลอดภัย การพักหรือขอแรงสนับสนุนอาจช่วยให้กลับมาตัดสินใจได้ชัดขึ้น",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "พื้นที่แบบใดทำให้ฉันพักได้โดยไม่ต้องคอยพิสูจน์ตัวเอง?"
+  },
+  {
+    "id": 7,
+    "number": 8,
+    "deckVersion": "oracle52-v1",
+    "name": "The Kindling",
+    "titles": [
+      "กองไฟแห่งน้ำใจ",
+      "The Kindling",
+      "善意之火"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-08.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "การกระทำเล็ก ๆ ที่จริงใจอาจทำให้เรื่องติดขัดเริ่มขยับ คุณมีบางอย่างที่ช่วยให้สถานการณ์อุ่นขึ้นได้โดยไม่ต้องรอให้พร้อมทุกด้าน",
+      "A small sincere gesture can soften a difficult situation.",
+      "一個真誠的小舉動，能讓僵局稍微緩和。"
+    ],
+    "meaning": [
+      "ส่งข้อความที่ค้างไว้ ช่วยงานหนึ่งขั้น หรือเริ่มบทสนทนาด้วยความจริงใจ",
+      "One next step: A small sincere gesture can soften a difficult situation.",
+      "下一步：一個真誠的小舉動，能讓僵局稍微緩和。"
+    ],
+    "caution": [
+      "ให้เท่าที่ไหว ไม่ต้องพิสูจน์คุณค่าด้วยการให้เกินตัว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "กองไฟเล็กคือการเริ่มต้นอย่างจริงใจ บรรยากาศที่ติดขัดอาจคลี่คลายได้จากการกระทำที่จับต้องได้",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ฉันทำอะไรเล็ก ๆ เพื่อให้สถานการณ์นี้ดีขึ้นได้ทันที?"
+  },
+  {
+    "id": 8,
+    "number": 9,
+    "deckVersion": "oracle52-v1",
+    "name": "Hot Coals",
+    "titles": [
+      "ถ่านร้อน",
+      "Hot Coals",
+      "熾熱之炭"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-09.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "มีเรื่องเร่งหรือแรงกดดันที่ต้องรับมือ แยกสิ่งที่ต้องทำทันทีออกจากสิ่งที่รอได้ แล้วจัดการทีละส่วน",
+      "Separate urgent demands from what can wait; take them one at a time.",
+      "分清急事與可等待的事，一次處理一件。"
+    ],
+    "meaning": [
+      "แยกรายการเร่งด่วนออกจากเรื่องที่รอได้ แล้วจัดการเพียงเรื่องแรกก่อน",
+      "One next step: Separate urgent demands from what can wait; take them one at a time.",
+      "下一步：分清急事與可等待的事，一次處理一件。"
+    ],
+    "caution": [
+      "อย่าตัดสินใจตอนอารมณ์ร้อน",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "คีมและถ่านแดงสื่อถึงวิธีรับแรงกดดันอย่างมีระยะ สิ่งเร่งด่วนต้องการลำดับและเครื่องมือที่เหมาะ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "เรื่องใดร้อนจริง และเรื่องใดรอให้ใจสงบก่อนได้?"
+  },
+  {
+    "id": 9,
+    "number": 10,
+    "deckVersion": "oracle52-v1",
+    "name": "Overlooked Gold",
+    "titles": [
+      "ทองจากสิ่งที่มองข้าม",
+      "Overlooked Gold",
+      "被忽略的價值"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-10.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ของเดิม ความรู้เดิม หรือประสบการณ์ที่เคยมองข้ามอาจกลับมามีประโยชน์ ลองใช้สิ่งที่มีให้เต็มที่ก่อนหาเพิ่ม",
+      "An existing skill or resource may be more useful than you realised.",
+      "已有的技能或資源，可能比想像中更有用。"
+    ],
+    "meaning": [
+      "เลือกทักษะหรือของเดิมหนึ่งอย่าง แล้วคิดการใช้งานใหม่ที่ทดลองได้จริง",
+      "One next step: An existing skill or resource may be more useful than you realised.",
+      "下一步：已有的技能或資源，可能比想像中更有用。"
+    ],
+    "caution": [
+      "มองคุณค่าจริงให้ชัดก่อนคาดหวังผลตอบแทน",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ทองท่ามกลางเถ้าเป็นภาพต่อยอดจากตำนานเรื่องถ่านกับทอง ชวนเห็นคุณค่าที่ถูกมองข้าม ไม่ใช่การรับรองลาภลอย",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ฉันมีทรัพยากรใดอยู่แล้วแต่ยังไม่ได้ใช้ให้เป็นประโยชน์?"
+  },
+  {
+    "id": 10,
+    "number": 11,
+    "deckVersion": "oracle52-v1",
+    "name": "A New Opening",
+    "titles": [
+      "โอกาสเปลี่ยนชีวิต",
+      "A New Opening",
+      "新的契機"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-11.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "มีพื้นที่ให้เริ่มต้นใหม่เมื่อคุณพร้อมตอบรับ เลือกโอกาสที่เข้ากับชีวิตจริง และทดลองก้าวเล็กก่อนทุ่มทั้งหมด",
+      "Test a promising opening with a small, practical first step.",
+      "面對新機會，先用小而實際的一步試探。"
+    ],
+    "meaning": [
+      "กำหนดการทดลองระยะสั้นหนึ่งอย่าง พร้อมเกณฑ์ว่าจะเดินต่อหรือปรับเมื่อใด",
+      "One next step: Test a promising opening with a small, practical first step.",
+      "下一步：面對新機會，先用小而實際的一步試探。"
+    ],
+    "caution": [
+      "ความตื่นเต้นไม่ใช่หลักฐานว่าโอกาสนั้นเหมาะกับคุณ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ประตูวงกลมคือทางเลือกที่เปิดออก ก้าวแรกควรมีขนาดที่คุณเรียนรู้และถอยมาปรับได้",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ถ้าลองโอกาสนี้เล็ก ๆ ก่อน ฉันจะเริ่มแบบไหน?"
+  },
+  {
+    "id": 11,
+    "number": 12,
+    "deckVersion": "oracle52-v1",
+    "name": "Prosperity Shared",
+    "titles": [
+      "มั่งมีและแบ่งปัน",
+      "Prosperity Shared",
+      "分享豐盛"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-12.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เมื่อมีพอ การแบ่งปันอาจทำให้ความสำเร็จมีความหมายขึ้น ลองคิดถึงคนที่ร่วมเดินทางและสิ่งที่คุณอยากส่งต่อ",
+      "Let success include others, within what you can comfortably give.",
+      "讓成果惠及他人，也量力而為。"
+    ],
+    "meaning": [
+      "แบ่งเวลา ความรู้ หรือสิ่งของในจำนวนที่คุณให้ได้อย่างสบายใจ",
+      "One next step: Let success include others, within what you can comfortably give.",
+      "下一步：讓成果惠及他人，也量力而為。"
+    ],
+    "caution": [
+      "จัดความจำเป็นของตนเองให้พร้อมก่อนแบ่งปัน",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ตะกร้าเก็บเกี่ยวชวนเห็นผลสำเร็จร่วมกับคนรอบตัว ความมั่งมีมีความหมายต่างกันในแต่ละชีวิต",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "ความสำเร็จครั้งนี้มีใครร่วมสร้าง และฉันพร้อมส่งต่ออะไร?"
+  },
+  {
+    "id": 12,
+    "number": 13,
+    "deckVersion": "oracle52-v1",
+    "name": "Values That Remain",
+    "titles": [
+      "คุณธรรมที่คงอยู่",
+      "Values That Remain",
+      "不變的初心"
+    ],
+    "group": [
+      "รากเรื่องและคุณธรรม",
+      "Origins & values",
+      "故事與初心"
+    ],
+    "art": "/assets/oracle52/front-13.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "คุณอาจกำลังถูกทดสอบว่าจะรักษาหลักของตัวเองได้เพียงใด กลับไปดูว่าเหตุผลใดทำให้คุณเริ่มเรื่องนี้",
+      "Return to the values that made this journey worth beginning.",
+      "回到讓你願意啟程的核心價值。"
+    ],
+    "meaning": [
+      "เขียนหลักสำคัญของคุณสามข้อ แล้วใช้เทียบกับการตัดสินใจที่กำลังค้างอยู่",
+      "One next step: Return to the values that made this journey worth beginning.",
+      "下一步：回到讓你願意啟程的核心價值。"
+    ],
+    "caution": [
+      "อย่าเปลี่ยนหลักสำคัญเพียงเพื่อคำยอมรับระยะสั้น",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือที่อกและต้นอ่อนสื่อถึงหลักที่ยึดถือท่ามกลางการเติบโต คุณอาจต้องเลือกสิ่งที่คุ้มค่าในระยะยาว",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4rvP3j42kK0&t=2586s",
+    "evidenceId": "E01",
+    "reflection": "สิ่งใดที่ฉันไม่อยากแลก แม้โอกาสตรงหน้าจะน่าดึงดูด?"
+  },
+  {
+    "id": 13,
+    "number": 14,
+    "deckVersion": "oracle52-v1",
+    "name": "Four Ears",
+    "titles": [
+      "สี่หู",
+      "Four Ears",
+      "四耳"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-14.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ข้อมูลจากหลายฝ่ายอาจทำให้คุณเห็นเรื่องที่ชัดขึ้น ฟังทั้งสิ่งที่ชอบและสิ่งที่ไม่อยากได้ยิน แล้วค่อยสรุป",
+      "Listen to more than one account before reaching a conclusion.",
+      "先聽取多方說法，再作結論。"
+    ],
+    "meaning": [
+      "ฟังอีกหนึ่งมุมมอง และทวนสิ่งที่ได้ยินให้ผู้พูดยืนยันก่อนสรุป",
+      "One next step: Listen to more than one account before reaching a conclusion.",
+      "下一步：先聽取多方說法，再作結論。"
+    ],
+    "caution": [
+      "อย่าให้เสียงที่ดังที่สุดกลายเป็นคำตอบเดียว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ฉากเงี่ยหูเป็นอุปมาเรื่องการรับฟังที่ MUJEEN สร้างขึ้น ส่วนคำอธิบายสี่หูในคลิปมีบริบทเฉพาะของศาสตร์",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "เสียงของใครยังไม่ได้อยู่ในการตัดสินใจของฉัน?"
+  },
+  {
+    "id": 14,
+    "number": 15,
+    "deckVersion": "oracle52-v1",
+    "name": "Five Eyes",
+    "titles": [
+      "ห้าตา",
+      "Five Eyes",
+      "五眼"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-15.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เรื่องตรงหน้าอาจมีมากกว่าหนึ่งคำตอบ ลองเปลี่ยนจากมุมของตนเองไปมองความต้องการของอีกฝ่าย",
+      "A second viewpoint can reveal a possibility your first missed.",
+      "換個角度，可能看見原先錯過的可能性。"
+    ],
+    "meaning": [
+      "หาข้อเท็จจริงเพิ่มหนึ่งข้อ และลองอธิบายเรื่องเดียวกันจากมุมของอีกฝ่าย",
+      "One next step: A second viewpoint can reveal a possibility your first missed.",
+      "下一步：換個角度，可能看見原先錯過的可能性。"
+    ],
+    "caution": [
+      "อย่าคิดว่าความรู้สึกของตนเท่ากับข้อเท็จจริงทั้งหมด",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "แว่นขยายและเส้นใบสื่อถึงการตรวจรายละเอียด ภาพนี้ต่อยอดเรื่องการมองหลายมุม มิได้กำหนดหน้าที่ให้ดวงตาแต่ละดวง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "เรื่องนี้มีรายละเอียดใดที่ฉันยังไม่ได้ตรวจ?"
+  },
+  {
+    "id": 15,
+    "number": 16,
+    "deckVersion": "oracle52-v1",
+    "name": "Four Seasons",
+    "titles": [
+      "สี่ฤดูกาล",
+      "Four Seasons",
+      "四季"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-16.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ทุกเรื่องมีช่วงเริ่ม เติบโต เก็บเกี่ยว และพัก ลองดูว่างานหรือความสัมพันธ์นี้อยู่ในช่วงใดก่อนเร่งให้ได้ผล",
+      "Match your effort to the season your situation is actually in.",
+      "配合事情當下的階段，調整投入方式。"
+    ],
+    "meaning": [
+      "เลือกงานที่เหมาะกับช่วงปัจจุบันหนึ่งอย่าง แทนการเร่งทุกขั้นพร้อมกัน",
+      "One next step: Match your effort to the season your situation is actually in.",
+      "下一步：配合事情當下的階段，調整投入方式。"
+    ],
+    "caution": [
+      "อย่าวัดช่วงพักของตนด้วยช่วงสำเร็จของคนอื่น",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "สี่ฤดูกาลชวนดูช่วงของสถานการณ์ การเติบโตมีจังหวะที่ต้องสังเกต ไม่ใช่เร่งอย่างเดียว",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "เรื่องที่ฉันสนใจอยู่ในช่วงเริ่ม เติบโต เก็บเกี่ยว หรือพัก?"
+  },
+  {
+    "id": 16,
+    "number": 17,
+    "deckVersion": "oracle52-v1",
+    "name": "Four Pillars",
+    "titles": [
+      "สี่เสา",
+      "Four Pillars",
+      "四柱"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-17.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "แผนที่ดีต้องมีสิ่งรองรับมากกว่าความตั้งใจ สำรวจเวลา คนช่วย ความรู้ และแรงที่คุณมี แล้วเติมจุดที่อ่อนที่สุดก่อน",
+      "Check the supports beneath your plan and strengthen the weakest.",
+      "檢查計畫的支撐條件，先補足最薄弱的一環。"
+    ],
+    "meaning": [
+      "ตรวจเวลา ทักษะ คนช่วย และทรัพยากร แล้วเติมจุดที่จำเป็นที่สุดก่อน",
+      "One next step: Check the supports beneath your plan and strengthen the weakest.",
+      "下一步：檢查計畫的支撐條件，先補足最薄弱的一環。"
+    ],
+    "caution": [
+      "อย่าพึ่งพาทางเลือกเดียวจนไม่มีแผนสำรอง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "เสาในฉากเป็นอุปมาของเงื่อนไขรองรับแผน ความตั้งใจจะเดินต่อได้ดีเมื่อมีทรัพยากรที่เหมาะ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "ฐานด้านไหนของแผนนี้อ่อนที่สุด?"
+  },
+  {
+    "id": 17,
+    "number": 18,
+    "deckVersion": "oracle52-v1",
+    "name": "Five Elements",
+    "titles": [
+      "ห้าธาตุ",
+      "Five Elements",
+      "五行"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-18.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "บางอย่างในชีวิตอาจมากเกินไป ขณะที่อีกด้านขาดการดูแล การปรับสัดส่วนเล็กน้อยอาจช่วยให้เดินต่อได้คล่องขึ้น",
+      "Notice what is overextended and what has been neglected.",
+      "留意哪裡過度消耗，哪裡尚未被照顧。"
+    ],
+    "meaning": [
+      "ลดสิ่งที่ใช้แรงเกินจำเป็นหนึ่งอย่าง แล้วคืนเวลาให้สิ่งที่ขาดการดูแล",
+      "One next step: Notice what is overextended and what has been neglected.",
+      "下一步：留意哪裡過度消耗，哪裡尚未被照顧。"
+    ],
+    "caution": [
+      "ไม่จำเป็นต้องเพิ่มทุกอย่างพร้อมกัน",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ห้าธาตุเป็นแรงบันดาลใจให้สำรวจความสัมพันธ์ขององค์ประกอบ ภาพนี้ใช้เป็นอุปมา ไม่ใช่สูตรปรับธาตุเฉพาะบุคคล",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "ฉันกำลังเพิ่มด้านใดมากไป และละเลยด้านใดอยู่?"
+  },
+  {
+    "id": 18,
+    "number": 19,
+    "deckVersion": "oracle52-v1",
+    "name": "Four Directions",
+    "titles": [
+      "สี่ทิศ",
+      "Four Directions",
+      "四方"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-19.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "หากทางเดิมไม่ขยับ ยังมีมุมให้สำรวจ ลองสอบถามคนต่างสายหรือเปิดทางเลือกที่ยังไม่เคยพิจารณา",
+      "Explore a different route without scattering your attention.",
+      "探索不同路徑，但別讓注意力過於分散。"
+    ],
+    "meaning": [
+      "เขียนทางเลือกเพิ่มหนึ่งทาง แล้วเปรียบเทียบข้อจำกัดกับทางเดิม",
+      "One next step: Explore a different route without scattering your attention.",
+      "下一步：探索不同路徑，但別讓注意力過於分散。"
+    ],
+    "caution": [
+      "อย่ากระจายแรงจนไม่มีเรื่องใดได้ลงมือจริง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ทิศทั้งสี่และแผนที่ชวนเห็นทางเลือกนอกความเคยชิน โดยยังต้องเลือกทิศที่ลงมือได้จริง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=-WcYpVTDPlA&t=7s",
+    "evidenceId": "E11",
+    "reflection": "มีวิธีที่สามนอกจากสองทางที่ฉันกำลังลังเลหรือไม่?"
+  },
+  {
+    "id": 19,
+    "number": 20,
+    "deckVersion": "oracle52-v1",
+    "name": "Passing Time",
+    "titles": [
+      "กาลเวลาที่เคลื่อนมา",
+      "Passing Time",
+      "流轉時光"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-20.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "บางสิ่งเปลี่ยนไปแล้วและไม่จำเป็นต้องทำเหมือนเดิม ยอมรับข้อมูลใหม่ แล้วเลือกสิ่งที่ยังทำได้ในวันนี้",
+      "Accept what has changed and work with what remains possible today.",
+      "接受已發生的變化，把心力放在今天可做的事。"
+    ],
+    "meaning": [
+      "แยกสิ่งที่ควบคุมได้กับไม่ได้ แล้วทำหนึ่งอย่างจากฝั่งที่ยังเปลี่ยนได้",
+      "One next step: Accept what has changed and work with what remains possible today.",
+      "下一步：接受已發生的變化，把心力放在今天可做的事。"
+    ],
+    "caution": [
+      "อย่าใช้เวลาทั้งหมดกับสิ่งที่แก้ย้อนหลังไม่ได้",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "น้ำที่ไหลคือความเปลี่ยนแปลงและเวลา สิ่งที่ผ่านมาอาจเป็นบทเรียน ส่วนการลงมือเกิดขึ้นในปัจจุบัน",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "เรื่องไหนฉันยังเปลี่ยนได้ และเรื่องไหนควรเลิกต่อรองกับอดีต?"
+  },
+  {
+    "id": 20,
+    "number": 21,
+    "deckVersion": "oracle52-v1",
+    "name": "Readiness",
+    "titles": [
+      "จังหวะที่พร้อม",
+      "Readiness",
+      "準備就緒"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-21.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "จังหวะดีมีประโยชน์เมื่อคุณพร้อมใช้ ตรวจรายละเอียดที่ยังค้าง แล้วตัดสินใจจากความพร้อมจริงของคุณ",
+      "Check the unfinished details before saying yes to an opportunity.",
+      "答應機會之前，先確認未完成的細節。"
+    ],
+    "meaning": [
+      "ตรวจรายละเอียดสำคัญที่ยังค้าง และกำหนดก้าวแรกให้ชัด",
+      "One next step: Check the unfinished details before saying yes to an opportunity.",
+      "下一步：答應機會之前，先確認未完成的細節。"
+    ],
+    "caution": [
+      "อย่าตอบรับเพราะกลัวพลาดเพียงอย่างเดียว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "เท้าที่หยุดก่อนสะพานสื่อถึงการตรวจความพร้อม จังหวะดีจะใช้ได้เมื่อเงื่อนไขจริงรองรับ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "ก่อนตอบตกลง ฉันยังต้องรู้หรือเตรียมอะไรอีกหนึ่งเรื่อง?"
+  },
+  {
+    "id": 21,
+    "number": 22,
+    "deckVersion": "oracle52-v1",
+    "name": "A Clear Pause",
+    "titles": [
+      "พักเพื่อเห็นชัด",
+      "A Clear Pause",
+      "停一停看清"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-22.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "คำตอบที่รีบเกินไปอาจทำให้ต้องย้อนแก้ การพักสั้น ๆ จะช่วยแยกความกังวลออกจากปัญหาที่ต้องแก้จริง",
+      "Pause long enough to distinguish worry from the problem itself.",
+      "稍作停頓，分辨焦慮與真正要解決的問題。"
+    ],
+    "meaning": [
+      "เว้นช่วงสั้น ๆ ก่อนตอบ แล้วจดข้อเท็จจริงแยกจากสิ่งที่กังวล",
+      "One next step: Pause long enough to distinguish worry from the problem itself.",
+      "下一步：稍作停頓，分辨焦慮與真正要解決的問題。"
+    ],
+    "caution": [
+      "อย่าใช้การรอเพื่อหลบการตัดสินใจไปเรื่อย ๆ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ม้านั่งและถ้วยชาสื่อถึงระยะพักที่มีขอบเขต ใจที่ช้าลงอาจมองปัญหาได้ตรงขึ้น",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "ถ้าพักสักครู่ ฉันอาจเห็นเรื่องนี้ต่างไปอย่างไร?"
+  },
+  {
+    "id": 22,
+    "number": 23,
+    "deckVersion": "oracle52-v1",
+    "name": "Change with the Season",
+    "titles": [
+      "เปลี่ยนตามฤดู",
+      "Change with the Season",
+      "順時而變"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-23.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "วิธีที่เคยได้ผลอาจไม่เหมาะกับเงื่อนไขใหม่ ลองปรับหนึ่งจุดและสังเกตผล แทนการเปลี่ยนทุกอย่างพร้อมกัน",
+      "Adjust one part of your approach and observe what changes.",
+      "先調整一個環節，再觀察變化。"
+    ],
+    "meaning": [
+      "ทดลองปรับเพียงหนึ่งขั้นของแผน แล้วดูผลก่อนเปลี่ยนทั้งหมด",
+      "One next step: Adjust one part of your approach and observe what changes.",
+      "下一步：先調整一個環節，再觀察變化。"
+    ],
+    "caution": [
+      "ไม่ต้องทิ้งบทเรียนเดิมเมื่อเลือกวิธีใหม่",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ร่มและผ้าคลุมชวนปรับวิธีตามเงื่อนไขใหม่ ความยืดหยุ่นอาจสำคัญกว่าการยืนยันแผนเดิม",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "มีอะไรเปลี่ยนไปจนวิธีเดิมไม่เหมาะแล้ว?"
+  },
+  {
+    "id": 23,
+    "number": 24,
+    "deckVersion": "oracle52-v1",
+    "name": "Listen for Signals",
+    "titles": [
+      "ฟังสัญญาณรอบตัว",
+      "Listen for Signals",
+      "傾聽訊息"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-24.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งเล็ก ๆ ที่เกิดซ้ำอาจบอกว่ามีเรื่องต้องใส่ใจ รวบรวมข้อสังเกตแล้วตรวจสอบกับคนหรือข้อมูลที่เกี่ยวข้อง",
+      "Repeated details deserve a closer look and a reality check.",
+      "重複出現的細節值得留意，也需要核實。"
+    ],
+    "meaning": [
+      "จดสิ่งที่พบซ้ำสามครั้ง แล้วตรวจสอบกับข้อมูลหรือคนที่เกี่ยวข้อง",
+      "One next step: Repeated details deserve a closer look and a reality check.",
+      "下一步：重複出現的細節值得留意，也需要核實。"
+    ],
+    "caution": [
+      "อย่าตีความทุกความบังเอิญว่าเป็นคำยืนยัน",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "กระดิ่งลมสื่อถึงรายละเอียดที่ควรสังเกต ควรตรวจสาเหตุและข้อมูลประกอบก่อนตีความ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=77dR9mq_JTc&t=20s",
+    "evidenceId": "E10",
+    "reflection": "สิ่งที่ฉันเรียกว่าสัญญาณ มีคำอธิบายอื่นได้หรือไม่?"
+  },
+  {
+    "id": 24,
+    "number": 25,
+    "deckVersion": "oracle52-v1",
+    "name": "See the Whole",
+    "titles": [
+      "มองให้ครบ",
+      "See the Whole",
+      "看見全貌"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-25.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "คุณอาจเห็นด้านที่อยากให้เป็นมากกว่าด้านที่เป็นอยู่ ลองเขียนทั้งข้อดี ข้อเสีย และสิ่งที่ยังไม่รู้ก่อนเลือก",
+      "Include drawbacks and unknowns alongside what you hope is true.",
+      "除了期待，也把缺點與未知納入考量。"
+    ],
+    "meaning": [
+      "เขียนข้อดี ข้อเสีย และผู้ได้รับผลกระทบก่อนเลือกทาง",
+      "One next step: Include drawbacks and unknowns alongside what you hope is true.",
+      "下一步：除了期待，也把缺點與未知納入考量。"
+    ],
+    "caution": [
+      "อย่าตัดข้อมูลที่ขัดใจออกจากการพิจารณา",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "จุดชมวิวและแผนที่สื่อถึงการมองภาพรวมควบคู่รายละเอียด ทางที่สั้นที่สุดอาจไม่เหมาะที่สุด",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=77dR9mq_JTc&t=20s",
+    "evidenceId": "E10",
+    "reflection": "มีต้นทุนหรือผลกระทบใดที่ยังอยู่นอกสายตาของฉัน?"
+  },
+  {
+    "id": 25,
+    "number": 26,
+    "deckVersion": "oracle52-v1",
+    "name": "Your Own Rhythm",
+    "titles": [
+      "อยู่กับจังหวะของตน",
+      "Your Own Rhythm",
+      "自己的步調"
+    ],
+    "group": [
+      "การรับรู้และจังหวะ",
+      "Awareness & timing",
+      "覺察與時機"
+    ],
+    "art": "/assets/oracle52/front-26.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความเร็วของคนอื่นไม่จำเป็นต้องเป็นเกณฑ์ของคุณ เลือกจังหวะที่ทำต่อได้จริง แล้วรักษาความสม่ำเสมอ",
+      "Choose a pace you can sustain rather than one borrowed from others.",
+      "選擇能持續的步調，不必照搬他人的速度。"
+    ],
+    "meaning": [
+      "กำหนดจังหวะงานที่ทำต่อได้จริง และเผื่อเวลาพักไว้ในแผน",
+      "One next step: Choose a pace you can sustain rather than one borrowed from others.",
+      "下一步：選擇能持續的步調，不必照搬他人的速度。"
+    ],
+    "caution": [
+      "อย่าเร่งจนเสียสิ่งสำคัญที่คุณตั้งใจดูแล",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "เต่าคือเพื่อนร่วมทางที่ชวนฟังความพร้อมของตน ไม่ใช่คำสั่งให้ชะลอทุกเรื่อง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=42s",
+    "evidenceId": "E08",
+    "reflection": "ฉันกำลังเร่งเพราะจำเป็น หรือเพราะเทียบกับคนอื่น?"
+  },
+  {
+    "id": 26,
+    "number": 27,
+    "deckVersion": "oracle52-v1",
+    "name": "The Art of Negotiation",
+    "titles": [
+      "พลังแห่งการเจรจา",
+      "The Art of Negotiation",
+      "協商之道"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-27.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เรื่องนี้อาจคลี่คลายผ่านบทสนทนาที่ตรงและสุภาพ เตรียมสิ่งที่ต้องการ สิ่งที่ยืดหยุ่นได้ และขอบเขตก่อนคุย",
+      "Prepare your needs, flexibility and limits before the conversation.",
+      "對話前，先釐清需求、彈性與界線。"
+    ],
+    "meaning": [
+      "พูดความต้องการเป็นประโยคสั้น ๆ แล้วถามว่าอีกฝ่ายต้องการอะไรเพื่อเดินหน้าร่วมกัน",
+      "One next step: Prepare your needs, flexibility and limits before the conversation.",
+      "下一步：對話前，先釐清需求、彈性與界線。"
+    ],
+    "caution": [
+      "อย่าสัญญาในสิ่งที่ยังไม่พร้อมทำ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "โต๊ะชาสื่อถึงพื้นที่เจรจา ฉากนี้ต่อยอดคุณด้านการเจรจาตามคำอธิบายต้นทาง มิได้อนุมานคุณจากรูปลักษณ์เพียงอย่างเดียว",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1442s",
+    "evidenceId": "E05",
+    "reflection": "ฉันอยากให้อีกฝ่ายเข้าใจอะไร และฉันเข้าใจความต้องการของเขาหรือยัง?"
+  },
+  {
+    "id": 27,
+    "number": 28,
+    "deckVersion": "oracle52-v1",
+    "name": "A Firm Seat",
+    "titles": [
+      "หางขนด",
+      "A Firm Seat",
+      "穩固立足"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-28.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ก่อนต่อรอง คุณอาจต้องกลับมารู้จุดยืนของตนเองให้ชัด เมื่อรู้ว่าอะไรสำคัญ การเลือกจะไม่ไหลตามแรงกดดันง่ายนัก",
+      "Know where you stand so that pressure does not choose for you.",
+      "清楚自己的立場，別讓壓力替你作選擇。"
+    ],
+    "meaning": [
+      "เขียนขอบเขตหนึ่งข้อ แล้วสื่อสารอย่างสุภาพก่อนรับเงื่อนไขใหม่",
+      "One next step: Know where you stand so that pressure does not choose for you.",
+      "下一步：清楚自己的立場，別讓壓力替你作選擇。"
+    ],
+    "caution": [
+      "ความมั่นคงไม่จำเป็นต้องแข็งกร้าว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือที่แตะพื้นคือการกลับมาตั้งหลัก เมฆเป็นองค์ประกอบเชิงศิลป์ ไม่ได้เพิ่มหรือเปลี่ยนกายลักษณะขององค์เทพ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1442s",
+    "evidenceId": "E05",
+    "reflection": "เรื่องใดปรับได้ และเรื่องใดเป็นขอบเขตสำคัญของฉัน?"
+  },
+  {
+    "id": 28,
+    "number": 29,
+    "deckVersion": "oracle52-v1",
+    "name": "Above the Clouds",
+    "titles": [
+      "เหนือเมฆ",
+      "Above the Clouds",
+      "雲端視野"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-29.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เมื่อถอยออกมามองภาพรวม คุณอาจเห็นทางที่ไม่ต้องปะทะตรง ๆ ใช้ไหวพริบเลือกจังหวะและวิธีที่เหมาะกับสถานการณ์",
+      "Step back to see a route that does not require a direct clash.",
+      "退一步看全局，可能找到不必正面衝突的路。"
+    ],
+    "meaning": [
+      "สรุปปัญหาให้สั้นหนึ่งประโยค แล้วเสนอวิธีที่ไม่ต้องปะทะตรง ๆ",
+      "One next step: Step back to see a route that does not require a direct clash.",
+      "下一步：退一步看全局，可能找到不必正面衝突的路。"
+    ],
+    "caution": [
+      "อย่ามองไกลจนลืมรายละเอียดที่ต้องทำวันนี้",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "เมฆและมุมสูงชวนใช้ไหวพริบมองทางเลือก คุณที่กล่าวถึงอ้างอิงคำอธิบายความเชื่อ ไม่ได้เกิดจากรายละเอียดประติมากรรมเอง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1442s",
+    "evidenceId": "E05",
+    "reflection": "ถ้าถอยมองจากภายนอก ฉันเห็นทางเลือกใหม่อะไร?"
+  },
+  {
+    "id": 29,
+    "number": 30,
+    "deckVersion": "oracle52-v1",
+    "name": "Hands of Opportunity",
+    "titles": [
+      "มือรับโอกาส",
+      "Hands of Opportunity",
+      "接住機會"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-30.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "โอกาสอาจอยู่ใกล้กว่าที่คิด แต่ต้องมีการตอบรับอย่างเป็นรูปธรรม เลือกหนึ่งสิ่งที่พร้อมลงมือและทำให้เห็นผลเล็ก ๆ",
+      "Choose one opportunity you can respond to with concrete action.",
+      "選一個能用實際行動回應的機會。"
+    ],
+    "meaning": [
+      "เลือกโอกาสหนึ่งเรื่อง นัดหมายก้าวแรก และกันเวลาไว้ให้มัน",
+      "One next step: Choose one opportunity you can respond to with concrete action.",
+      "下一步：選一個能用實際行動回應的機會。"
+    ],
+    "caution": [
+      "อย่ารับหลายเรื่องจนทำตามไม่ได้",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือที่เปิดและภาชนะสื่อถึงความพร้อมรับโอกาส คำตอบรับควรมีการลงมือรองรับ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1265s",
+    "evidenceId": "E04",
+    "reflection": "ถ้ารับเรื่องนี้ ฉันมีเวลาและแรงทำให้สำเร็จจริงไหม?"
+  },
+  {
+    "id": 30,
+    "number": 31,
+    "deckVersion": "oracle52-v1",
+    "name": "Steady Ground",
+    "titles": [
+      "เท้าที่ยืนมั่น",
+      "Steady Ground",
+      "站穩腳步"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-31.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "แรงกดดันอาจทำให้คุณอยากยอมทั้งที่ไม่สบายใจ ตั้งขอบเขตให้ชัด และบอกอีกฝ่ายอย่างตรงไปตรงมา",
+      "A clear boundary can protect your footing under pressure.",
+      "清楚的界線，能讓你在壓力下站穩。"
+    ],
+    "meaning": [
+      "บอกสิ่งที่ทำได้และทำไม่ได้อย่างชัดเจนหนึ่งเรื่อง พร้อมเสนอทางเลือกถ้ามี",
+      "One next step: A clear boundary can protect your footing under pressure.",
+      "下一步：清楚的界線，能讓你在壓力下站穩。"
+    ],
+    "caution": [
+      "อย่าใช้การเอาชนะมาแทนการแก้ปัญหา",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ท่ายืนมั่นและฝ่ามือที่ยกสื่อถึงขอบเขตที่ชัด ความสงบช่วยให้ปฏิเสธโดยไม่เพิ่มการปะทะ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1265s",
+    "evidenceId": "E04",
+    "reflection": "ฉันกำลังยอมเรื่องใดทั้งที่ไม่สบายใจ?"
+  },
+  {
+    "id": 31,
+    "number": 32,
+    "deckVersion": "oracle52-v1",
+    "name": "Working in Harmony",
+    "titles": [
+      "ค่ายคาถา",
+      "Working in Harmony",
+      "協力成局"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-32.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งที่มีอาจเพียงพอแล้วแต่ยังไม่เชื่อมกัน จัดลำดับ คน เวลา และหน้าที่ให้สนับสนุนเป้าหมายเดียวกัน",
+      "Connect the resources you already have around one clear aim.",
+      "把已有資源連起來，服務同一個清楚目標。"
+    ],
+    "meaning": [
+      "เลือกเป้าหมายเดียว แล้วแบ่งหน้าที่และลำดับงานให้ชัด",
+      "One next step: Connect the resources you already have around one clear aim.",
+      "下一步：把已有資源連起來，服務同一個清楚目標。"
+    ],
+    "caution": [
+      "ระบบที่ซับซ้อนไม่จำเป็นต้องดีกว่าระบบที่ใช้ได้จริง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ตะเกียงหลายดวงคือทรัพยากรที่เชื่อมกัน การจัดระบบอาจช่วยได้มากกว่าการเพิ่มภาระใหม่",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5douZnzWIM8&t=1458s",
+    "evidenceId": "E06",
+    "reflection": "สิ่งที่ฉันมีอยู่แล้วเชื่อมกันให้เกิดประโยชน์ได้อย่างไร?"
+  },
+  {
+    "id": 32,
+    "number": 33,
+    "deckVersion": "oracle52-v1",
+    "name": "True Treasure",
+    "titles": [
+      "ก้อนทอง",
+      "True Treasure",
+      "真正的珍寶"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-33.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งที่ดูมีราคาอาจไม่ใช่สิ่งที่มีคุณค่าสำหรับคุณ ลองถามว่าสิ่งนี้ตอบความต้องการจริงหรือแค่ทำให้สบายใจชั่วคราว",
+      "Distinguish lasting value from an impressive appearance.",
+      "分辨長久價值與吸引人的表象。"
+    ],
+    "meaning": [
+      "ก่อนตัดสินใจใช้ทรัพยากร เขียนว่ามันจะช่วยชีวิตจริงด้านใด",
+      "One next step: Distinguish lasting value from an impressive appearance.",
+      "下一步：分辨長久價值與吸引人的表象。"
+    ],
+    "caution": [
+      "อย่าให้ภาพภายนอกบดบังต้นทุนที่ต้องจ่าย",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ก้อนทองในสองมือชวนแยกราคาออกจากคุณค่า สิ่งที่เหมาะกับคุณควรตอบความต้องการจริง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5douZnzWIM8&t=1458s",
+    "evidenceId": "E06",
+    "reflection": "สิ่งที่ฉันอยากได้ตอบความจำเป็นหรือความรู้สึกชั่วคราว?"
+  },
+  {
+    "id": 33,
+    "number": 34,
+    "deckVersion": "oracle52-v1",
+    "name": "The Uncertain Throw",
+    "titles": [
+      "ลูกเต๋า",
+      "The Uncertain Throw",
+      "未知的一擲"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-34.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เรื่องนี้มีส่วนที่คุณควบคุมไม่ได้ วางแผนจากหลายความเป็นไปได้ และกันพื้นที่ให้รับมือหากผลไม่เป็นอย่างหวัง",
+      "Plan for more than one outcome where chance is involved.",
+      "有不確定性時，為不只一種結果做好準備。"
+    ],
+    "meaning": [
+      "วางแผนสำหรับผลลัพธ์สองแบบ และกำหนดขอบเขตที่ไม่กระทบความจำเป็น",
+      "One next step: Plan for more than one outcome where chance is involved.",
+      "下一步：有不確定性時，為不只一種結果做好準備。"
+    ],
+    "caution": [
+      "ไม่ใช้ไพ่ตัดสินการเดิมพันหรือรับรองผลเสี่ยงโชค",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ลูกเต๋าสื่อถึงความไม่แน่นอน ไม่มีแต้มในภาพที่ใช้รับรองเลขหรือผลการพนัน",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5douZnzWIM8&t=1458s",
+    "evidenceId": "E06",
+    "reflection": "ถ้าผลไม่เป็นอย่างหวัง ฉันยังมีทางรับมืออะไร?"
+  },
+  {
+    "id": 34,
+    "number": 35,
+    "deckVersion": "oracle52-v1",
+    "name": "The Turning Circle",
+    "titles": [
+      "วงแห่งความเปลี่ยนแปลง",
+      "The Turning Circle",
+      "流轉之輪"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-35.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ผลที่ผ่านมาไม่ได้กำหนดว่ารอบนี้ต้องเหมือนเดิม ดูเงื่อนไขปัจจุบัน แล้วตัดสินใจใหม่จากสิ่งที่รู้จริง",
+      "Judge the present conditions instead of chasing a previous result.",
+      "依據現在的條件判斷，別追逐過去的結果。"
+    ],
+    "meaning": [
+      "หยุดทบทวนผลเดิม แล้วเขียนเงื่อนไขปัจจุบันสามข้อก่อนตัดสินใจ",
+      "One next step: Judge the present conditions instead of chasing a previous result.",
+      "下一步：依據現在的條件判斷，別追逐過去的結果。"
+    ],
+    "caution": [
+      "ระวังไล่ตามผลเดิมเพื่อชดเชยความผิดหวัง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "วงล้อคือภาพของการเปลี่ยนแปลง ผลเก่าไม่รับประกันผลใหม่ ควรพิจารณาเงื่อนไขปัจจุบัน",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5douZnzWIM8&t=1458s",
+    "evidenceId": "E06",
+    "reflection": "ฉันกำลังเลือกเพราะข้อมูลวันนี้ หรือเพราะอยากเอาคืนจากเมื่อวาน?"
+  },
+  {
+    "id": 35,
+    "number": 36,
+    "deckVersion": "oracle52-v1",
+    "name": "The Foundation",
+    "titles": [
+      "ฐานที่รองรับ",
+      "The Foundation",
+      "根基"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-36.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "หากเรื่องใหญ่ยังไม่มั่นคง ลองกลับไปจัดเรื่องพื้นฐาน ความชัดเจนเรื่องบทบาท เวลา หรือข้อตกลงอาจช่วยได้มากกว่าการเร่ง",
+      "Clarify the basics before expanding the plan.",
+      "擴大計畫之前，先釐清基本條件。"
+    ],
+    "meaning": [
+      "ยืนยันบทบาท เวลา และข้อตกลงสำคัญให้ตรงกันก่อนขยายงาน",
+      "One next step: Clarify the basics before expanding the plan.",
+      "下一步：擴大計畫之前，先釐清基本條件。"
+    ],
+    "caution": [
+      "อย่าขยายแผนก่อนรู้ว่าฐานรับไหว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "หินฐานสื่อถึงข้อตกลง ทักษะ และเงื่อนไขรองรับ สิ่งใหญ่ควรเริ่มจากพื้นฐานที่ตรวจได้",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1265s",
+    "evidenceId": "E04",
+    "reflection": "เรื่องพื้นฐานข้อไหนยังคลุมเครืออยู่?"
+  },
+  {
+    "id": 36,
+    "number": 37,
+    "deckVersion": "oracle52-v1",
+    "name": "Gather Your Strength",
+    "titles": [
+      "รวมแรงอย่างมีทิศทาง",
+      "Gather Your Strength",
+      "凝聚力量"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-37.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "การทำหลายเรื่องพร้อมกันอาจใช้แรงมากแต่เห็นผลน้อย เลือกเรื่องที่มีความหมายที่สุดในตอนนี้แล้วให้เวลากับมัน",
+      "Give your best attention to the one thing that matters most now.",
+      "把最好的注意力，留給此刻最重要的一件事。"
+    ],
+    "meaning": [
+      "กันเวลาหนึ่งช่วงให้งานสำคัญ โดยพักเรื่องรองและการแจ้งเตือนไว้ก่อน",
+      "One next step: Give your best attention to the one thing that matters most now.",
+      "下一步：把最好的注意力，留給此刻最重要的一件事。"
+    ],
+    "caution": [
+      "ไม่จำเป็นต้องตอบรับทุกคำขอ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "เรือและไม้พายสื่อถึงแรงที่มีทิศทาง การลดสิ่งรบกวนอาจทำให้เห็นความก้าวหน้าชัดขึ้น",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5douZnzWIM8&t=1458s",
+    "evidenceId": "E06",
+    "reflection": "เรื่องใดควรได้แรงที่ดีที่สุดของฉันในช่วงนี้?"
+  },
+  {
+    "id": 37,
+    "number": 38,
+    "deckVersion": "oracle52-v1",
+    "name": "The Field of Challenge",
+    "titles": [
+      "สนามแข่งขัน",
+      "The Field of Challenge",
+      "迎向挑戰"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-38.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "คุณอาจกำลังเข้าใกล้ช่วงที่ต้องแสดงความสามารถ ใช้เวลาซ้อม ตรวจข้อมูล และเตรียมทางเลือกให้พร้อม",
+      "Prepare your skills and alternatives for the challenge ahead.",
+      "為眼前的挑戰準備技能，也保留替代方案。"
+    ],
+    "meaning": [
+      "ทดลองรับมือโจทย์ยากหนึ่งรอบ แล้วจดจุดที่ต้องเตรียมเพิ่ม",
+      "One next step: Prepare your skills and alternatives for the challenge ahead.",
+      "下一步：為眼前的挑戰準備技能，也保留替代方案。"
+    ],
+    "caution": [
+      "อย่าประเมินตนเองจากการเทียบกับคู่แข่งเพียงด้านเดียว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "กระดานคือสนามท้าทายที่ต้องใช้การเตรียมตัว ไหวพริบทำงานร่วมกับข้อมูลและการฝึกฝน",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ฉันควรซ้อมหรือเตรียมทางเลือกใดก่อนเข้าสถานการณ์จริง?"
+  },
+  {
+    "id": 38,
+    "number": 39,
+    "deckVersion": "oracle52-v1",
+    "name": "Know Your Limits",
+    "titles": [
+      "รู้ขอบเขตตนเอง",
+      "Know Your Limits",
+      "知所止"
+    ],
+    "group": [
+      "คุณแห่งเทพและการเผชิญสถานการณ์",
+      "Wisdom & decisions",
+      "智慧與抉擇"
+    ],
+    "art": "/assets/oracle52/front-39.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งที่ต้องการอาจชวนให้คุณทุ่มเกินกำลัง กำหนดเวลา แรง และทรัพยากรที่ยอมใช้ได้ ก่อนตัดสินใจต่อ",
+      "Set your limits before desire makes the decision for you.",
+      "在渴望主導之前，先訂好自己的界線。"
+    ],
+    "meaning": [
+      "กำหนดเวลา แรง หรือทรัพยากรสูงสุดที่จะใช้กับเรื่องนี้ และทำตามขอบเขตนั้น",
+      "One next step: Set your limits before desire makes the decision for you.",
+      "下一步：在渴望主導之前，先訂好自己的界線。"
+    ],
+    "caution": [
+      "การหยุดตามแผนไม่ใช่ความพ่ายแพ้",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "รั้วที่ปิดคือขอบเขตที่ดูแลชีวิต การหยุดอย่างรู้ตัวรักษาโอกาสในวันข้างหน้า",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ฉันจะรู้ได้อย่างไรว่าถึงเวลาพอแล้ว?"
+  },
+  {
+    "id": 39,
+    "number": 40,
+    "deckVersion": "oracle52-v1",
+    "name": "The Temple Gate",
+    "titles": [
+      "ประตูวิหาร",
+      "The Temple Gate",
+      "仙殿之門"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-40.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "คุณอาจพร้อมเรียนรู้สิ่งที่ไม่คุ้นเคย เริ่มด้วยการถามและสังเกต แล้วเลือกเข้าร่วมในระดับที่สบายใจ",
+      "Enter an unfamiliar experience with questions and curiosity.",
+      "帶著問題與好奇，走進不熟悉的體驗。"
+    ],
+    "meaning": [
+      "เตรียมคำถามหนึ่งข้อและตรวจข้อมูลกับผู้ดูแลสถานที่",
+      "One next step: Enter an unfamiliar experience with questions and curiosity.",
+      "下一步：帶著問題與好奇，走進不熟悉的體驗。"
+    ],
+    "caution": [
+      "ไม่ต้องฝืนทำสิ่งที่ยังไม่เข้าใจ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ประตูวิหารสื่อถึงการเปิดรับประสบการณ์ด้วยความเคารพ ควรถามธรรมเนียมของสถานที่ก่อนเข้าร่วม",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ฉันอยากเข้าใจอะไร ก่อนทำตามสิ่งที่เห็น?"
+  },
+  {
+    "id": 40,
+    "number": 41,
+    "deckVersion": "oracle52-v1",
+    "name": "A Clear Intention",
+    "titles": [
+      "ตั้งใจสักการะ",
+      "A Clear Intention",
+      "清楚的心願"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-41.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความปรารถนาอาจยังมีหลายเรื่องปนกัน เลือกเรื่องเดียวที่อยากเข้าใจให้ชัด แล้วกำหนดว่าความเปลี่ยนแปลงแบบใดมีความหมาย",
+      "Choose one intention and define what progress would look like.",
+      "選定一個心願，說清楚怎樣才算有進展。"
+    ],
+    "meaning": [
+      "เขียนความตั้งใจหนึ่งประโยค พร้อมการกระทำเล็กหนึ่งอย่างที่เริ่มได้วันนี้",
+      "One next step: Choose one intention and define what progress would look like.",
+      "下一步：選定一個心願，說清楚怎樣才算有進展。"
+    ],
+    "caution": [
+      "อย่าขอทุกอย่างจนไม่รู้ว่าจะเริ่มตรงไหน",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือประนมคือการรวบรวมใจ ภาพนี้เป็นฉากเล่าเรื่อง ไม่ได้กำหนดบทสวดหรือวิธีประกอบพิธี",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "สิ่งที่ฉันขอมีความหมายอย่างไร และฉันทำส่วนไหนได้เอง?"
+  },
+  {
+    "id": 41,
+    "number": 42,
+    "deckVersion": "oracle52-v1",
+    "name": "A Bag of Rice",
+    "titles": [
+      "ข้าวสารหนึ่งถุง",
+      "A Bag of Rice",
+      "一袋米"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-42.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งเล็กที่ใช้ได้จริงอาจมีค่ากับใครบางคน ความอุดมสมบูรณ์เริ่มจากเห็นสิ่งจำเป็น และแบ่งปันเท่าที่ทำได้",
+      "A small, practical gift can matter more than a grand gesture.",
+      "實用的小小付出，可能比盛大的表示更有意義。"
+    ],
+    "meaning": [
+      "สอบถามความต้องการก่อนแบ่งปัน และเลือกสิ่งที่พร้อมใช้ได้จริง",
+      "One next step: A small, practical gift can matter more than a grand gesture.",
+      "下一步：實用的小小付出，可能比盛大的表示更有意義。"
+    ],
+    "caution": [
+      "อย่ามองข้ามคุณค่าของสิ่งธรรมดา",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ข้าวสารชวนเห็นคุณค่าของสิ่งจำเป็น มีแรงบันดาลใจจากคำอธิบายการนำข้าวสารที่วิหารไปบริจาค",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ความช่วยเหลือแบบใดใช้ประโยชน์ได้จริงในตอนนี้?"
+  },
+  {
+    "id": 42,
+    "number": 43,
+    "deckVersion": "oracle52-v1",
+    "name": "The Lamp",
+    "titles": [
+      "ตะเกียง",
+      "The Lamp",
+      "明燈"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-43.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เมื่อทางข้างหน้ายังไม่ชัด ให้มองเพียงก้าวที่พอเห็นก่อน คนหนึ่งคนหรือข้อมูลหนึ่งชิ้นอาจช่วยให้เริ่มขยับ",
+      "You only need enough light for the next practical step.",
+      "不必看清整條路，先照亮下一步就好。"
+    ],
+    "meaning": [
+      "ทำหนึ่งขั้นที่ปลอดภัยและย้อนมาปรับได้ แล้วใช้สิ่งที่เรียนรู้วางขั้นต่อไป",
+      "One next step: You only need enough light for the next practical step.",
+      "下一步：不必看清整條路，先照亮下一步就好。"
+    ],
+    "caution": [
+      "ไม่จำเป็นต้องรู้ทุกคำตอบก่อนเริ่มก้าวเล็ก",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ตะเกียงคือความเข้าใจที่พอสำหรับก้าวถัดไป ไม้เท้าคือแรงพยุงที่ยอมใช้โดยไม่ต้องอาย",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ก้าวเล็กที่สุดที่ฉันมองเห็นและทำได้ตอนนี้คืออะไร?"
+  },
+  {
+    "id": 43,
+    "number": 44,
+    "deckVersion": "oracle52-v1",
+    "name": "Replenish the Flame",
+    "titles": [
+      "เติมน้ำมัน",
+      "Replenish the Flame",
+      "添油續光"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-44.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความตั้งใจต้องมีแรงรองรับ ดูว่าคุณใช้พลังไปกับอะไร และเติมสิ่งที่ช่วยให้กลับมามีสมาธิ",
+      "Restore the energy that your commitments depend on.",
+      "補回承諾所需的精力，不必等到耗盡。"
+    ],
+    "meaning": [
+      "จัดเวลาพักหรือกิจกรรมที่ช่วยฟื้นแรงไว้ในวันนี้ ก่อนเพิ่มงานใหม่",
+      "One next step: Restore the energy that your commitments depend on.",
+      "下一步：補回承諾所需的精力，不必等到耗盡。"
+    ],
+    "caution": [
+      "อย่ารอให้หมดแรงจึงยอมพัก",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "น้ำมันและเปลวไฟเป็นอุปมาของพลังที่ต้องดูแล ไม่ใช่สูตรพิธีหรือคำรับรองผลจากการเติมน้ำมัน",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "อะไรทำให้แรงของฉันลดลง และอะไรช่วยเติมกลับได้จริง?"
+  },
+  {
+    "id": 44,
+    "number": 45,
+    "deckVersion": "oracle52-v1",
+    "name": "Prepare for the Journey",
+    "titles": [
+      "เตรียมตัวก่อนเดินทาง",
+      "Prepare for the Journey",
+      "行前準備"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-45.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "รายละเอียดเล็กอาจทำให้เรื่องที่ตั้งใจราบรื่นขึ้น ตรวจเวลา สถานที่ และสิ่งที่ต้องเตรียมกับผู้เกี่ยวข้องอีกครั้ง",
+      "Check the practical details with the people involved.",
+      "向相關的人確認行程與實際細節。"
+    ],
+    "meaning": [
+      "ตรวจเวลา สถานที่ สิ่งจำเป็น และผู้ติดต่อให้ครบหนึ่งรอบ",
+      "One next step: Check the practical details with the people involved.",
+      "下一步：向相關的人確認行程與實際細節。"
+    ],
+    "caution": [
+      "อย่าถือว่าข้อมูลเก่ายังใช้ได้เสมอ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ย่ามและปมเชือกสื่อถึงรายละเอียดก่อนเดินทาง ความเรียบร้อยเล็ก ๆ ช่วยลดภาระระหว่างทาง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "มีอะไรที่ควรยืนยันใหม่ก่อนออกเดินหรือเริ่มงาน?"
+  },
+  {
+    "id": 45,
+    "number": 46,
+    "deckVersion": "oracle52-v1",
+    "name": "Wish into Action",
+    "titles": [
+      "คำขอกับการลงมือ",
+      "Wish into Action",
+      "心願化行動"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-46.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "สิ่งที่หวังมีโอกาสขยับเมื่อคุณทำให้เป็นงานที่เริ่มได้วันนี้ เลือกก้าวที่เล็กพอจะทำจริง แล้วให้เวลาต่อเนื่อง",
+      "Turn a wish into a step small enough to begin today.",
+      "把心願化成今天就能開始的一小步。"
+    ],
+    "meaning": [
+      "เลือกงานที่ทำจบได้ในวันนี้ และกำหนดเวลาติดตามผลครั้งถัดไป",
+      "One next step: Turn a wish into a step small enough to begin today.",
+      "下一步：把心願化成今天就能開始的一小步。"
+    ],
+    "caution": [
+      "อย่าให้การวางแผนแทนการเริ่มลงมือ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ต้นอ่อนที่ลงดินคือความปรารถนาที่มีการลงมือ ความต่อเนื่องสำคัญกว่าความตื่นเต้นวันแรก",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "สิ่งที่หวังจะแปลงเป็นงานเล็กขนาดไหนได้บ้าง?"
+  },
+  {
+    "id": 46,
+    "number": 47,
+    "deckVersion": "oracle52-v1",
+    "name": "Beyond the Offering",
+    "titles": [
+      "ส่งต่อจากแท่นบูชา",
+      "Beyond the Offering",
+      "供奉之後"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-47.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "การกระทำของคุณอาจส่งผลต่อคนที่อยู่ถัดออกไป ลองมองว่าความตั้งใจดีจะถูกส่งต่ออย่างไรให้เกิดประโยชน์จริง",
+      "Consider where your contribution goes and whom it helps.",
+      "想一想付出會流向哪裡，又能幫到誰。"
+    ],
+    "meaning": [
+      "ตรวจปลายทางหรือวิธีใช้ประโยชน์ของสิ่งที่จะมอบ ก่อนส่งต่อ",
+      "One next step: Consider where your contribution goes and whom it helps.",
+      "下一步：想一想付出會流向哪裡，又能幫到誰。"
+    ],
+    "caution": [
+      "ตรวจให้แน่ใจว่าความช่วยเหลือตรงกับความต้องการ",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ตะกร้าที่ส่งต่อชวนมองผลของการให้ตลอดทาง แรงบันดาลใจส่วนนี้เชื่อมกับเรื่องการบริจาคในคำอธิบายต้นทาง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "หลังจากฉันให้ไปแล้ว สิ่งนั้นเกิดประโยชน์ต่ออย่างไร?"
+  },
+  {
+    "id": 47,
+    "number": 48,
+    "deckVersion": "oracle52-v1",
+    "name": "An Unseen Recipient",
+    "titles": [
+      "ผู้รับที่มองไม่เห็น",
+      "An Unseen Recipient",
+      "未見的受助者"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-48.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "บางความดีไม่มีเสียงตอบกลับทันที แต่ยังมีความหมายได้ ทำสิ่งที่เหมาะสมโดยไม่ต้องรอให้ทุกคนรับรู้",
+      "A worthwhile act need not receive immediate recognition.",
+      "值得做的事，不一定立刻得到回應。"
+    ],
+    "meaning": [
+      "ทำสิ่งดีเล็ก ๆ ที่ตรงกับความต้องการจริง โดยไม่ตั้งเงื่อนไขเรื่องคำตอบแทน",
+      "One next step: A worthwhile act need not receive immediate recognition.",
+      "下一步：值得做的事，不一定立刻得到回應。"
+    ],
+    "caution": [
+      "ไม่จำเป็นต้องให้จนเกินกำลังเพื่อให้ได้รับการเห็นคุณค่า",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ตะกร้าหน้าประตูสื่อถึงประโยชน์ที่เกิดขึ้นแม้ไม่มีคนเห็น การยอมรับคุณค่าตนเองไม่จำเป็นต้องรอคำชมทุกครั้ง",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ถ้าไม่มีใครรับรู้ ฉันยังเห็นคุณค่าของสิ่งนี้หรือไม่?"
+  },
+  {
+    "id": 48,
+    "number": 49,
+    "deckVersion": "oracle52-v1",
+    "name": "Giving with Balance",
+    "titles": [
+      "ทำบุญควบคู่ทำทาน",
+      "Giving with Balance",
+      "量力布施"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-49.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความเต็มใจจะอยู่ได้นานเมื่อไม่ฝืนตนเอง แบ่งสิ่งที่พร้อมให้ และยอมรับว่าขอบเขตของแต่ละคนต่างกัน",
+      "Sustainable generosity includes care for your own needs.",
+      "長久的慷慨，也包括照顧自己的需要。"
+    ],
+    "meaning": [
+      "กำหนดส่วนที่พร้อมแบ่งปัน และสื่อสารขอบเขตนั้นตรงไปตรงมา",
+      "One next step: Sustainable generosity includes care for your own needs.",
+      "下一步：長久的慷慨，也包括照顧自己的需要。"
+    ],
+    "caution": [
+      "อย่ารับภาระเพราะความเกรงใจอย่างเดียว",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ดอกบัวและภาชนะข้าวเชื่อมความหมายทางใจกับการแบ่งปันที่ใช้ได้จริง ขอบเขตช่วยรักษาความเต็มใจในระยะยาว",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "ฉันพร้อมให้เท่าไร โดยยังดูแลสิ่งจำเป็นของตนได้?"
+  },
+  {
+    "id": 49,
+    "number": 50,
+    "deckVersion": "oracle52-v1",
+    "name": "Return to the Source",
+    "titles": [
+      "เรียนรู้จากต้นทาง",
+      "Return to the Source",
+      "回到源頭"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-50.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "เมื่อคำอธิบายหลายทางทำให้สับสน ให้กลับไปหาผู้รู้หรือหลักฐานต้นทาง คำถามที่ตรงอาจช่วยลดความเข้าใจคลาดเคลื่อน",
+      "Seek the original explanation when retellings become confusing.",
+      "轉述令人困惑時，回到原始說明。"
+    ],
+    "meaning": [
+      "เปิดแหล่งข้อมูลต้นฉบับหนึ่งแห่ง และแยกสิ่งที่ยืนยันได้ออกจากสิ่งที่ยังสงสัย",
+      "One next step: Seek the original explanation when retellings become confusing.",
+      "下一步：轉述令人困惑時，回到原始說明。"
+    ],
+    "caution": [
+      "อย่าคิดว่าข้อความที่ถูกแชร์บ่อยย่อมถูกต้อง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ม้วนบันทึกคือการกลับไปหาผู้รู้หรือข้อมูลต้นทาง คำถามที่ชัดช่วยแยกคำอธิบายออกจากการตีความต่อ",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1201s",
+    "evidenceId": "E03",
+    "reflection": "เรื่องใดที่ฉันควรตรวจต้นทางก่อนบอกต่อ?"
+  },
+  {
+    "id": 50,
+    "number": 51,
+    "deckVersion": "oracle52-v1",
+    "name": "Faith with Understanding",
+    "titles": [
+      "ศรัทธาที่มีความเข้าใจ",
+      "Faith with Understanding",
+      "理解中的信念"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-51.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "ความเชื่ออาจช่วยให้ใจมั่นคงได้ เมื่อเดินคู่กับการรู้ขอบเขตของข้อมูล เลือกสิ่งที่มีความหมายกับคุณโดยไม่ละทิ้งการพิจารณา",
+      "Let belief support you while leaving room for questions and evidence.",
+      "讓信念支持自己，也為問題與證據留出空間。"
+    ],
+    "meaning": [
+      "เลือกสิ่งที่ยึดเหนี่ยวใจหนึ่งอย่าง พร้อมตรวจข้อมูลที่จำเป็นต่อการลงมือ",
+      "One next step: Let belief support you while leaving room for questions and evidence.",
+      "下一步：讓信念支持自己，也為問題與證據留出空間。"
+    ],
+    "caution": [
+      "อย่าให้คำรับรองผลลัพธ์แทนการไตร่ตรอง",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "มือที่อกและบันทึกสื่อถึงความหมายทางใจกับความเข้าใจที่เดินร่วมกัน ความเชื่อยังเปิดพื้นที่ให้ตรวจสอบได้",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6y6YkaTsCas&t=1201s",
+    "evidenceId": "E03",
+    "reflection": "อะไรให้กำลังใจฉัน และข้อมูลใดช่วยให้ตัดสินใจได้ดีขึ้น?"
+  },
+  {
+    "id": 51,
+    "number": 52,
+    "deckVersion": "oracle52-v1",
+    "name": "Your Next Step",
+    "titles": [
+      "ก้าวถัดไปของคุณ",
+      "Your Next Step",
+      "你的下一步"
+    ],
+    "group": [
+      "ศรัทธาและการลงมือ",
+      "Faith & action",
+      "信念與行動"
+    ],
+    "art": "/assets/oracle52/front-52.webp",
+    "deity": [
+      "สี่หูห้าตาเทพเซียนพนัน",
+      "Sihuhata Thep Sian Phanan",
+      "四耳五眼"
+    ],
+    "reading": [
+      "คำตอบสำคัญอาจอยู่ในสิ่งที่คุณเลือกทำหลังจากนี้ ไม่ต้องเปลี่ยนทั้งชีวิต เลือกหนึ่งเรื่องที่ทำให้วันนี้ต่างจากเมื่อวาน",
+      "Choose one action that makes today different from yesterday.",
+      "選一個行動，讓今天與昨天有所不同。"
+    ],
+    "meaning": [
+      "เลือกก้าวเล็กหนึ่งก้าว กำหนดเวลาลงมือ และกลับมาทบทวนสิ่งที่ได้เรียนรู้",
+      "One next step: Choose one action that makes today different from yesterday.",
+      "下一步：選一個行動，讓今天與昨天有所不同。"
+    ],
+    "caution": [
+      "อย่ารอความมั่นใจเต็มร้อยจนไม่ได้เริ่ม",
+      "Keep your choices grounded in the facts and limits of your situation.",
+      "請依據實際情況與自身界線作選擇。"
+    ],
+    "symbols": [
+      "ก้าวที่ยื่นพ้นความคุ้นเคยสื่อถึงการลงมือด้วยตนเอง คำอ่านมีประโยชน์เมื่อช่วยให้เห็นทางเลือกที่นำไปใช้ได้",
+      "Inspired by the source story; the reading is a new MUJEEN interpretation.",
+      "靈感來自原始故事；解讀由 MUJEEN 重新編寫。"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pXbgP4HF2Dc&t=130s",
+    "evidenceId": "E09",
+    "reflection": "วันนี้ฉันจะทำอะไรให้ต่างจากเมื่อวานเพียงหนึ่งอย่าง?"
+  }
+]

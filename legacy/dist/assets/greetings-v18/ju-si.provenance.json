@@ -1,0 +1,10 @@
+{
+  "type": "AI illustration",
+  "tool": "built-in image_gen",
+  "references": [
+    "../editorial/ju-si-hu-ong-ia-teaching.jpg",
+    "guanyin.webp"
+  ],
+  "created": "2026-12-02",
+  "prompt": "Create one portrait 4:5 devotional greeting-card illustration for MUJEEN. Reference image 1 is the ONLY character-identity reference: Ju Si Hu Ong Ia (จูสี่ฮู้อ่องเอี่ย), the seated dignified Chinese deity with dark jade GREEN face and hands, long straight black beard and moustache, elaborate gold imperial crown with red pom-pom and jewel, red/gold embroidered robes, holding a round bronze-gold engraved mirror, other hand resting on an open teaching book. Preserve those identifying traits accurately. Reference image 2 supplies ONLY the established MUJEEN layered cut-paper artistic style and color palette, not its subject. Create Ju Si seated alone, centered, elegant and benevolent, on an ornate throne with small open book on a low desk and round mirror clearly visible. Deep burgundy background, cobalt blue mountains, pink cloud scrolls, subtle gold sun disk, exquisite real paper fibers and sculpted stacked paper depth, intricate gold trims, warm luminous craft, beautiful red-pink-blue-gold harmony. Fit the whole crown, face, hands and mirror within the central area between 18% and 73% of the image height. Top 15% quiet plain burgundy, bottom 23% light ivory layered clouds kept calm for later typeset text. Not a screenshot, no people, no written characters, no text, no brand, no watermark, no border. Do not replace him with Guan Yu, Guanyin or another deity; do not change green complexion, crown or mirror. A single coherent production-quality artwork in the same series as reference image 2."
+}

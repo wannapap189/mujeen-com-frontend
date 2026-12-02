@@ -1,0 +1,75 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const root=path.resolve(import.meta.dirname,'..');
+const research=JSON.parse(fs.readFileSync(path.join(root,'../research/sihuhata-deck52-20261201/deliverables/research-and-52-card-outline.json'),'utf8'));
+// New editorial readings. Sources support the inspiration, not these predictions.
+const lines=`
+Hidden Help|神祇化身|ความช่วยเหลืออาจมาในรูปแบบที่คุณไม่ได้คาดไว้ ลองฟังคนที่มองต่างจากคุณก่อนปิดประตูโอกาส|อย่าเชื่อคำชวนเพียงเพราะถูกใจ|Help may arrive through an unfamiliar person or idea. Listen before dismissing it.|援助可能來自陌生的人或想法，先聽清楚再決定。
+Gratitude|感恩之心|เรื่องที่ค้างอยู่กับผู้มีพระคุณกำลังเรียกร้องความใส่ใจ การกลับไปดูแลความสัมพันธ์เดิมอาจทำให้คุณรู้ว่าตนเองไม่ได้เดินลำพัง|อย่าให้ความรู้สึกเป็นหนี้บุญคุณแทนการตัดสินใจของคุณ|Reconnect with someone who supported you, while keeping your own choices.|重訪曾支持你的人，同時保留自己的選擇。
+Honest Livelihood|正當生計|ทางที่ค่อยเป็นค่อยไปอาจพาคุณไปได้มั่นคงกว่าโอกาสที่ดูง่าย ความน่าเชื่อถือที่สะสมไว้คือสิ่งที่ควรรักษาในช่วงนี้|ระวังผลประโยชน์ที่ต้องแลกด้วยความซื่อตรง|A steady, honest path can matter more than a tempting shortcut.|踏實誠懇的道路，可能比誘人的捷徑更重要。
+Kindness Beyond Difference|善待不同|ความต่างอาจเปิดมุมที่คุณยังไม่เคยเห็น หากลดการตัดสินลงสักนิด คุณอาจพบพันธมิตรหรือวิธีใหม่ในที่เดิม|เมตตาได้โดยไม่ยอมให้ใครละเมิดขอบเขต|Curiosity about difference can reveal an ally or a new approach.|對差異保持好奇，可能發現夥伴或新方法。
+Quiet Perseverance|靜默耕耘|สิ่งที่ทุ่มเทอาจยังไม่แสดงผลชัด แต่ยังมีโอกาสปรับวิธีให้ดีขึ้น ไพ่ชวนให้วัดความก้าวหน้าจากสิ่งที่เรียนรู้ด้วย|อย่าทำวิธีเดิมซ้ำเพียงเพราะเสียดายเวลาที่ผ่านมา|Notice what your effort has taught you, then adjust the method.|留意努力帶來的學習，再調整方法。
+A Winter Visitor|寒冬來客|เรื่องที่เข้ามาโดยไม่ได้วางแผนอาจชวนให้คุณหยุดดูคนรอบตัว คุณไม่จำเป็นต้องแก้ทุกอย่าง แค่เห็นความต้องการที่แท้จริงก็เป็นจุดเริ่มต้น|อย่าแบกปัญหาของทุกคนไว้คนเดียว|An unexpected encounter invites attention, not responsibility for everything.|意外的相遇值得留心，但不必承擔所有問題。
+Shelter|安身之所|ช่วงนี้ความมั่นคงทางใจอาจสำคัญกว่าการเร่งไปข้างหน้า จัดพื้นที่หรือหาคนที่คุยแล้วสบายใจ แล้วค่อยกลับมาตัดสินใจเรื่องใหญ่|อย่าฝืนเข้มแข็งจนไม่ขอความช่วยเหลือ|A safe place or a trusted conversation can restore your footing.|安全的空間或可信任的對話，有助重新站穩。
+The Kindling|善意之火|การกระทำเล็ก ๆ ที่จริงใจอาจทำให้เรื่องติดขัดเริ่มขยับ คุณมีบางอย่างที่ช่วยให้สถานการณ์อุ่นขึ้นได้โดยไม่ต้องรอให้พร้อมทุกด้าน|ให้เท่าที่ไหว ไม่ต้องพิสูจน์คุณค่าด้วยการให้เกินตัว|A small sincere gesture can soften a difficult situation.|一個真誠的小舉動，能讓僵局稍微緩和。
+Hot Coals|熾熱之炭|มีเรื่องเร่งหรือแรงกดดันที่ต้องรับมือ แยกสิ่งที่ต้องทำทันทีออกจากสิ่งที่รอได้ แล้วจัดการทีละส่วน|อย่าตัดสินใจตอนอารมณ์ร้อน|Separate urgent demands from what can wait; take them one at a time.|分清急事與可等待的事，一次處理一件。
+Overlooked Gold|被忽略的價值|ของเดิม ความรู้เดิม หรือประสบการณ์ที่เคยมองข้ามอาจกลับมามีประโยชน์ ลองใช้สิ่งที่มีให้เต็มที่ก่อนหาเพิ่ม|มองคุณค่าจริงให้ชัดก่อนคาดหวังผลตอบแทน|An existing skill or resource may be more useful than you realised.|已有的技能或資源，可能比想像中更有用。
+A New Opening|新的契機|มีพื้นที่ให้เริ่มต้นใหม่เมื่อคุณพร้อมตอบรับ เลือกโอกาสที่เข้ากับชีวิตจริง และทดลองก้าวเล็กก่อนทุ่มทั้งหมด|ความตื่นเต้นไม่ใช่หลักฐานว่าโอกาสนั้นเหมาะกับคุณ|Test a promising opening with a small, practical first step.|面對新機會，先用小而實際的一步試探。
+Prosperity Shared|分享豐盛|เมื่อมีพอ การแบ่งปันอาจทำให้ความสำเร็จมีความหมายขึ้น ลองคิดถึงคนที่ร่วมเดินทางและสิ่งที่คุณอยากส่งต่อ|จัดความจำเป็นของตนเองให้พร้อมก่อนแบ่งปัน|Let success include others, within what you can comfortably give.|讓成果惠及他人，也量力而為。
+Values That Remain|不變的初心|คุณอาจกำลังถูกทดสอบว่าจะรักษาหลักของตัวเองได้เพียงใด กลับไปดูว่าเหตุผลใดทำให้คุณเริ่มเรื่องนี้|อย่าเปลี่ยนหลักสำคัญเพียงเพื่อคำยอมรับระยะสั้น|Return to the values that made this journey worth beginning.|回到讓你願意啟程的核心價值。
+Four Ears|四耳|ข้อมูลจากหลายฝ่ายอาจทำให้คุณเห็นเรื่องที่ชัดขึ้น ฟังทั้งสิ่งที่ชอบและสิ่งที่ไม่อยากได้ยิน แล้วค่อยสรุป|อย่าให้เสียงที่ดังที่สุดกลายเป็นคำตอบเดียว|Listen to more than one account before reaching a conclusion.|先聽取多方說法，再作結論。
+Five Eyes|五眼|เรื่องตรงหน้าอาจมีมากกว่าหนึ่งคำตอบ ลองเปลี่ยนจากมุมของตนเองไปมองความต้องการของอีกฝ่าย|อย่าคิดว่าความรู้สึกของตนเท่ากับข้อเท็จจริงทั้งหมด|A second viewpoint can reveal a possibility your first missed.|換個角度，可能看見原先錯過的可能性。
+Four Seasons|四季|ทุกเรื่องมีช่วงเริ่ม เติบโต เก็บเกี่ยว และพัก ลองดูว่างานหรือความสัมพันธ์นี้อยู่ในช่วงใดก่อนเร่งให้ได้ผล|อย่าวัดช่วงพักของตนด้วยช่วงสำเร็จของคนอื่น|Match your effort to the season your situation is actually in.|配合事情當下的階段，調整投入方式。
+Four Pillars|四柱|แผนที่ดีต้องมีสิ่งรองรับมากกว่าความตั้งใจ สำรวจเวลา คนช่วย ความรู้ และแรงที่คุณมี แล้วเติมจุดที่อ่อนที่สุดก่อน|อย่าพึ่งพาทางเลือกเดียวจนไม่มีแผนสำรอง|Check the supports beneath your plan and strengthen the weakest.|檢查計畫的支撐條件，先補足最薄弱的一環。
+Five Elements|五行|บางอย่างในชีวิตอาจมากเกินไป ขณะที่อีกด้านขาดการดูแล การปรับสัดส่วนเล็กน้อยอาจช่วยให้เดินต่อได้คล่องขึ้น|ไม่จำเป็นต้องเพิ่มทุกอย่างพร้อมกัน|Notice what is overextended and what has been neglected.|留意哪裡過度消耗，哪裡尚未被照顧。
+Four Directions|四方|หากทางเดิมไม่ขยับ ยังมีมุมให้สำรวจ ลองสอบถามคนต่างสายหรือเปิดทางเลือกที่ยังไม่เคยพิจารณา|อย่ากระจายแรงจนไม่มีเรื่องใดได้ลงมือจริง|Explore a different route without scattering your attention.|探索不同路徑，但別讓注意力過於分散。
+Passing Time|流轉時光|บางสิ่งเปลี่ยนไปแล้วและไม่จำเป็นต้องทำเหมือนเดิม ยอมรับข้อมูลใหม่ แล้วเลือกสิ่งที่ยังทำได้ในวันนี้|อย่าใช้เวลาทั้งหมดกับสิ่งที่แก้ย้อนหลังไม่ได้|Accept what has changed and work with what remains possible today.|接受已發生的變化，把心力放在今天可做的事。
+Readiness|準備就緒|จังหวะดีมีประโยชน์เมื่อคุณพร้อมใช้ ตรวจรายละเอียดที่ยังค้าง แล้วตัดสินใจจากความพร้อมจริงของคุณ|อย่าตอบรับเพราะกลัวพลาดเพียงอย่างเดียว|Check the unfinished details before saying yes to an opportunity.|答應機會之前，先確認未完成的細節。
+A Clear Pause|停一停看清|คำตอบที่รีบเกินไปอาจทำให้ต้องย้อนแก้ การพักสั้น ๆ จะช่วยแยกความกังวลออกจากปัญหาที่ต้องแก้จริง|อย่าใช้การรอเพื่อหลบการตัดสินใจไปเรื่อย ๆ|Pause long enough to distinguish worry from the problem itself.|稍作停頓，分辨焦慮與真正要解決的問題。
+Change with the Season|順時而變|วิธีที่เคยได้ผลอาจไม่เหมาะกับเงื่อนไขใหม่ ลองปรับหนึ่งจุดและสังเกตผล แทนการเปลี่ยนทุกอย่างพร้อมกัน|ไม่ต้องทิ้งบทเรียนเดิมเมื่อเลือกวิธีใหม่|Adjust one part of your approach and observe what changes.|先調整一個環節，再觀察變化。
+Listen for Signals|傾聽訊息|สิ่งเล็ก ๆ ที่เกิดซ้ำอาจบอกว่ามีเรื่องต้องใส่ใจ รวบรวมข้อสังเกตแล้วตรวจสอบกับคนหรือข้อมูลที่เกี่ยวข้อง|อย่าตีความทุกความบังเอิญว่าเป็นคำยืนยัน|Repeated details deserve a closer look and a reality check.|重複出現的細節值得留意，也需要核實。
+See the Whole|看見全貌|คุณอาจเห็นด้านที่อยากให้เป็นมากกว่าด้านที่เป็นอยู่ ลองเขียนทั้งข้อดี ข้อเสีย และสิ่งที่ยังไม่รู้ก่อนเลือก|อย่าตัดข้อมูลที่ขัดใจออกจากการพิจารณา|Include drawbacks and unknowns alongside what you hope is true.|除了期待，也把缺點與未知納入考量。
+Your Own Rhythm|自己的步調|ความเร็วของคนอื่นไม่จำเป็นต้องเป็นเกณฑ์ของคุณ เลือกจังหวะที่ทำต่อได้จริง แล้วรักษาความสม่ำเสมอ|อย่าเร่งจนเสียสิ่งสำคัญที่คุณตั้งใจดูแล|Choose a pace you can sustain rather than one borrowed from others.|選擇能持續的步調，不必照搬他人的速度。
+The Art of Negotiation|協商之道|เรื่องนี้อาจคลี่คลายผ่านบทสนทนาที่ตรงและสุภาพ เตรียมสิ่งที่ต้องการ สิ่งที่ยืดหยุ่นได้ และขอบเขตก่อนคุย|อย่าสัญญาในสิ่งที่ยังไม่พร้อมทำ|Prepare your needs, flexibility and limits before the conversation.|對話前，先釐清需求、彈性與界線。
+A Firm Seat|穩固立足|ก่อนต่อรอง คุณอาจต้องกลับมารู้จุดยืนของตนเองให้ชัด เมื่อรู้ว่าอะไรสำคัญ การเลือกจะไม่ไหลตามแรงกดดันง่ายนัก|ความมั่นคงไม่จำเป็นต้องแข็งกร้าว|Know where you stand so that pressure does not choose for you.|清楚自己的立場，別讓壓力替你作選擇。
+Above the Clouds|雲端視野|เมื่อถอยออกมามองภาพรวม คุณอาจเห็นทางที่ไม่ต้องปะทะตรง ๆ ใช้ไหวพริบเลือกจังหวะและวิธีที่เหมาะกับสถานการณ์|อย่ามองไกลจนลืมรายละเอียดที่ต้องทำวันนี้|Step back to see a route that does not require a direct clash.|退一步看全局，可能找到不必正面衝突的路。
+Hands of Opportunity|接住機會|โอกาสอาจอยู่ใกล้กว่าที่คิด แต่ต้องมีการตอบรับอย่างเป็นรูปธรรม เลือกหนึ่งสิ่งที่พร้อมลงมือและทำให้เห็นผลเล็ก ๆ|อย่ารับหลายเรื่องจนทำตามไม่ได้|Choose one opportunity you can respond to with concrete action.|選一個能用實際行動回應的機會。
+Steady Ground|站穩腳步|แรงกดดันอาจทำให้คุณอยากยอมทั้งที่ไม่สบายใจ ตั้งขอบเขตให้ชัด และบอกอีกฝ่ายอย่างตรงไปตรงมา|อย่าใช้การเอาชนะมาแทนการแก้ปัญหา|A clear boundary can protect your footing under pressure.|清楚的界線，能讓你在壓力下站穩。
+Working in Harmony|協力成局|สิ่งที่มีอาจเพียงพอแล้วแต่ยังไม่เชื่อมกัน จัดลำดับ คน เวลา และหน้าที่ให้สนับสนุนเป้าหมายเดียวกัน|ระบบที่ซับซ้อนไม่จำเป็นต้องดีกว่าระบบที่ใช้ได้จริง|Connect the resources you already have around one clear aim.|把已有資源連起來，服務同一個清楚目標。
+True Treasure|真正的珍寶|สิ่งที่ดูมีราคาอาจไม่ใช่สิ่งที่มีคุณค่าสำหรับคุณ ลองถามว่าสิ่งนี้ตอบความต้องการจริงหรือแค่ทำให้สบายใจชั่วคราว|อย่าให้ภาพภายนอกบดบังต้นทุนที่ต้องจ่าย|Distinguish lasting value from an impressive appearance.|分辨長久價值與吸引人的表象。
+The Uncertain Throw|未知的一擲|เรื่องนี้มีส่วนที่คุณควบคุมไม่ได้ วางแผนจากหลายความเป็นไปได้ และกันพื้นที่ให้รับมือหากผลไม่เป็นอย่างหวัง|ไม่ใช้ไพ่ตัดสินการเดิมพันหรือรับรองผลเสี่ยงโชค|Plan for more than one outcome where chance is involved.|有不確定性時，為不只一種結果做好準備。
+The Turning Circle|流轉之輪|ผลที่ผ่านมาไม่ได้กำหนดว่ารอบนี้ต้องเหมือนเดิม ดูเงื่อนไขปัจจุบัน แล้วตัดสินใจใหม่จากสิ่งที่รู้จริง|ระวังไล่ตามผลเดิมเพื่อชดเชยความผิดหวัง|Judge the present conditions instead of chasing a previous result.|依據現在的條件判斷，別追逐過去的結果。
+The Foundation|根基|หากเรื่องใหญ่ยังไม่มั่นคง ลองกลับไปจัดเรื่องพื้นฐาน ความชัดเจนเรื่องบทบาท เวลา หรือข้อตกลงอาจช่วยได้มากกว่าการเร่ง|อย่าขยายแผนก่อนรู้ว่าฐานรับไหว|Clarify the basics before expanding the plan.|擴大計畫之前，先釐清基本條件。
+Gather Your Strength|凝聚力量|การทำหลายเรื่องพร้อมกันอาจใช้แรงมากแต่เห็นผลน้อย เลือกเรื่องที่มีความหมายที่สุดในตอนนี้แล้วให้เวลากับมัน|ไม่จำเป็นต้องตอบรับทุกคำขอ|Give your best attention to the one thing that matters most now.|把最好的注意力，留給此刻最重要的一件事。
+The Field of Challenge|迎向挑戰|คุณอาจกำลังเข้าใกล้ช่วงที่ต้องแสดงความสามารถ ใช้เวลาซ้อม ตรวจข้อมูล และเตรียมทางเลือกให้พร้อม|อย่าประเมินตนเองจากการเทียบกับคู่แข่งเพียงด้านเดียว|Prepare your skills and alternatives for the challenge ahead.|為眼前的挑戰準備技能，也保留替代方案。
+Know Your Limits|知所止|สิ่งที่ต้องการอาจชวนให้คุณทุ่มเกินกำลัง กำหนดเวลา แรง และทรัพยากรที่ยอมใช้ได้ ก่อนตัดสินใจต่อ|การหยุดตามแผนไม่ใช่ความพ่ายแพ้|Set your limits before desire makes the decision for you.|在渴望主導之前，先訂好自己的界線。
+The Temple Gate|仙殿之門|คุณอาจพร้อมเรียนรู้สิ่งที่ไม่คุ้นเคย เริ่มด้วยการถามและสังเกต แล้วเลือกเข้าร่วมในระดับที่สบายใจ|ไม่ต้องฝืนทำสิ่งที่ยังไม่เข้าใจ|Enter an unfamiliar experience with questions and curiosity.|帶著問題與好奇，走進不熟悉的體驗。
+A Clear Intention|清楚的心願|ความปรารถนาอาจยังมีหลายเรื่องปนกัน เลือกเรื่องเดียวที่อยากเข้าใจให้ชัด แล้วกำหนดว่าความเปลี่ยนแปลงแบบใดมีความหมาย|อย่าขอทุกอย่างจนไม่รู้ว่าจะเริ่มตรงไหน|Choose one intention and define what progress would look like.|選定一個心願，說清楚怎樣才算有進展。
+A Bag of Rice|一袋米|สิ่งเล็กที่ใช้ได้จริงอาจมีค่ากับใครบางคน ความอุดมสมบูรณ์เริ่มจากเห็นสิ่งจำเป็น และแบ่งปันเท่าที่ทำได้|อย่ามองข้ามคุณค่าของสิ่งธรรมดา|A small, practical gift can matter more than a grand gesture.|實用的小小付出，可能比盛大的表示更有意義。
+The Lamp|明燈|เมื่อทางข้างหน้ายังไม่ชัด ให้มองเพียงก้าวที่พอเห็นก่อน คนหนึ่งคนหรือข้อมูลหนึ่งชิ้นอาจช่วยให้เริ่มขยับ|ไม่จำเป็นต้องรู้ทุกคำตอบก่อนเริ่มก้าวเล็ก|You only need enough light for the next practical step.|不必看清整條路，先照亮下一步就好。
+Replenish the Flame|添油續光|ความตั้งใจต้องมีแรงรองรับ ดูว่าคุณใช้พลังไปกับอะไร และเติมสิ่งที่ช่วยให้กลับมามีสมาธิ|อย่ารอให้หมดแรงจึงยอมพัก|Restore the energy that your commitments depend on.|補回承諾所需的精力，不必等到耗盡。
+Prepare for the Journey|行前準備|รายละเอียดเล็กอาจทำให้เรื่องที่ตั้งใจราบรื่นขึ้น ตรวจเวลา สถานที่ และสิ่งที่ต้องเตรียมกับผู้เกี่ยวข้องอีกครั้ง|อย่าถือว่าข้อมูลเก่ายังใช้ได้เสมอ|Check the practical details with the people involved.|向相關的人確認行程與實際細節。
+Wish into Action|心願化行動|สิ่งที่หวังมีโอกาสขยับเมื่อคุณทำให้เป็นงานที่เริ่มได้วันนี้ เลือกก้าวที่เล็กพอจะทำจริง แล้วให้เวลาต่อเนื่อง|อย่าให้การวางแผนแทนการเริ่มลงมือ|Turn a wish into a step small enough to begin today.|把心願化成今天就能開始的一小步。
+Beyond the Offering|供奉之後|การกระทำของคุณอาจส่งผลต่อคนที่อยู่ถัดออกไป ลองมองว่าความตั้งใจดีจะถูกส่งต่ออย่างไรให้เกิดประโยชน์จริง|ตรวจให้แน่ใจว่าความช่วยเหลือตรงกับความต้องการ|Consider where your contribution goes and whom it helps.|想一想付出會流向哪裡，又能幫到誰。
+An Unseen Recipient|未見的受助者|บางความดีไม่มีเสียงตอบกลับทันที แต่ยังมีความหมายได้ ทำสิ่งที่เหมาะสมโดยไม่ต้องรอให้ทุกคนรับรู้|ไม่จำเป็นต้องให้จนเกินกำลังเพื่อให้ได้รับการเห็นคุณค่า|A worthwhile act need not receive immediate recognition.|值得做的事，不一定立刻得到回應。
+Giving with Balance|量力布施|ความเต็มใจจะอยู่ได้นานเมื่อไม่ฝืนตนเอง แบ่งสิ่งที่พร้อมให้ และยอมรับว่าขอบเขตของแต่ละคนต่างกัน|อย่ารับภาระเพราะความเกรงใจอย่างเดียว|Sustainable generosity includes care for your own needs.|長久的慷慨，也包括照顧自己的需要。
+Return to the Source|回到源頭|เมื่อคำอธิบายหลายทางทำให้สับสน ให้กลับไปหาผู้รู้หรือหลักฐานต้นทาง คำถามที่ตรงอาจช่วยลดความเข้าใจคลาดเคลื่อน|อย่าคิดว่าข้อความที่ถูกแชร์บ่อยย่อมถูกต้อง|Seek the original explanation when retellings become confusing.|轉述令人困惑時，回到原始說明。
+Faith with Understanding|理解中的信念|ความเชื่ออาจช่วยให้ใจมั่นคงได้ เมื่อเดินคู่กับการรู้ขอบเขตของข้อมูล เลือกสิ่งที่มีความหมายกับคุณโดยไม่ละทิ้งการพิจารณา|อย่าให้คำรับรองผลลัพธ์แทนการไตร่ตรอง|Let belief support you while leaving room for questions and evidence.|讓信念支持自己，也為問題與證據留出空間。
+Your Next Step|你的下一步|คำตอบสำคัญอาจอยู่ในสิ่งที่คุณเลือกทำหลังจากนี้ ไม่ต้องเปลี่ยนทั้งชีวิต เลือกหนึ่งเรื่องที่ทำให้วันนี้ต่างจากเมื่อวาน|อย่ารอความมั่นใจเต็มร้อยจนไม่ได้เริ่ม|Choose one action that makes today different from yesterday.|選一個行動，讓今天與昨天有所不同。
+`.trim().split('\n').map(s=>s.split('|'));
+if(lines.length!==52)throw Error('Need 52 readings');
+const groups=[['รากเรื่องและคุณธรรม','Origins & values','故事與初心'],['การรับรู้และจังหวะ','Awareness & timing','覺察與時機'],['คุณแห่งเทพและการเผชิญสถานการณ์','Wisdom & decisions','智慧與抉擇'],['ศรัทธาและการลงมือ','Faith & action','信念與行動']];
+const cards=research.cards.map((c,id)=>{const [en,zh,th,caution,enRead,zhRead]=lines[id];return {id,number:id+1,deckVersion:'oracle52-v1',name:en,titles:[c.name,en,zh],group:groups[Math.floor(id/13)],art:`/assets/oracle52/front-${String(id+1).padStart(2,'0')}.webp`,deity:['สี่หูห้าตาเทพเซียนพนัน','Sihuhata Thep Sian Phanan','四耳五眼'],reading:[th,enRead,zhRead],meaning:[c.editorialPrompt,'One next step: '+enRead,'下一步：'+zhRead],caution:[caution,'Keep your choices grounded in the facts and limits of your situation.','請依據實際情況與自身界線作選擇。'],symbols:[research.evidence.find(e=>e.id===c.evidenceId).summary,'Inspired by the source story; the reading is a new MUJEEN interpretation.','靈感來自原始故事；解讀由 MUJEEN 重新編寫。'],sourceUrl:c.sourceUrl,evidenceId:c.evidenceId};});
+const stories=JSON.parse(fs.readFileSync(path.join(root,'legacy/oracle52-stories.json'),'utf8'));
+if(stories.length!==52)throw Error('Need 52 story chapters');
+for(const c of cards){
+ const s=stories.find(x=>x.number===c.number);
+ if(!s)throw Error('Missing story for '+c.number);
+ c.meaning[0]=s.practice;
+ c.symbols[0]=s.imageMeaning;
+ c.reflection=s.reflection;
+}
+fs.writeFileSync(path.join(root,'legacy/oracle52-content.json'),JSON.stringify(cards,null,2));
+fs.writeFileSync(path.join(root,'legacy/oracle52-content.mjs'),`import cards from './oracle52-content.json' with {type:'json'};\nexport const tarotDeck=cards;\nexport const tarotSource='https://www.youtube.com/watch?v=pXbgP4HF2Dc';\n`);
+
+console.log('Created 52 readings with individual image meanings and practical next steps. Artwork is managed separately by prepare-oracle52-art.mjs.');

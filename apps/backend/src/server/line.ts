@@ -3,11 +3,13 @@ import type {Locale} from '@mujeen/content/types';
 import {database,transaction} from './db.ts';
 import {currentUser,newSession,revokeSession} from './auth.ts';
 import {fail,publicOrigin,rateLimit} from './http.ts';
+import {taskReturnTo} from '@mujeen/content/journeys';
 const hash=(s:string)=>createHash('sha256').update(s).digest('hex'),FLOW_COOKIE='mujeen_line_flow';
 type Flow={cookie_hash:string;nonce:string;verifier:string;user_id:string|null;locale:Locale;return_to:string;expires_at:number};
 export const lineAvailable=()=>!!process.env.LINE_CHANNEL_ID&&!!process.env.LINE_CHANNEL_SECRET;
 export function safeReturnTo(input:string|null,locale:Locale){
  const fallback=(locale==='th'?'':'/'+locale)+'/my-mujeen/';
+ const task=taskReturnTo(input);if(task)return task;
  if(!input||!/^\/(?:en\/|zh\/)?(?:my-mujeen|tarot)\/(?:\?[^#\\]*)?(?:#[^\\]*)?$/.test(input))return fallback;
  const url=new URL(input,publicOrigin());return url.origin===publicOrigin()?url.pathname+url.search+url.hash:fallback;
 }

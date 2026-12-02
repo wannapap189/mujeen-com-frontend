@@ -1,4 +1,6 @@
 :root{--app-ink:#59152f;--app-accent:#a51f45;--app-panel:#fff8ee;--app-border:#decab7}
+.form-error{color:#7b1839;background:#fce6ec;border:1px solid #bd6a85;padding:16px 20px;border-radius:12px;line-height:1.8;overflow-wrap:anywhere}
+.field-help{font-size:14px;line-height:1.8;color:#704755}.booking-form{scroll-margin-top:100px}.booking-form code,.booking-list code{font-size:14px;overflow-wrap:anywhere}.booking-actions{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.booking-list p{margin:8px 0}.booking-list>li>div{min-width:0}.account-panel .field input,.booking-form .field input,.booking-form .field textarea{font-size:16px}.account-aside button.text-link{background:transparent;border:0;padding:14px 0;align-self:flex-start;color:#fff8ee}.recovery-panel{max-width:720px}.recovery-panel .button-row{margin-top:24px;display:flex;flex-wrap:wrap;gap:24px}.app-toast.visible{pointer-events:auto}.app-toast button{color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px;padding:8px 14px;margin-inline-start:16px}
 html[data-look=jade]{--app-ink:#123b3d;--app-accent:#bd3d21;--app-panel:#fff8e8;--app-border:#c3d5ae}
 html[data-look=classic]{--app-ink:#402f2c;--app-accent:#882b3c;--app-panel:#fffdf7;--app-border:#dacfc1}
 *{box-sizing:border-box}button,input,textarea{font:inherit}button:disabled{cursor:wait;opacity:.65}
